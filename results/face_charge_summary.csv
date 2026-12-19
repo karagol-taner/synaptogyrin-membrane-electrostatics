@@ -1,0 +1,33 @@
+iso,part,pKa_source,groups,groups_pKa_in_window,charge_pH_5.5,charge_pH_7.25,change
+SYNGR1,luminal face,PROPKA,16,0,-2.48,-3.0,-0.52
+SYNGR1,luminal face,model pKa,16,0,-2.51,-3.02,-0.51
+SYNGR1,cytosolic face,PROPKA,21,1,2.77,2.02,-0.76
+SYNGR1,cytosolic face,model pKa,21,1,3.1,2.13,-0.97
+SYNGR1,cytosolic C-terminal tail,PROPKA,14,0,-7.68,-8.0,-0.32
+SYNGR1,cytosolic C-terminal tail,model pKa,14,0,-7.72,-8.01,-0.29
+SYNGR1,whole protein,PROPKA,51,1,-7.39,-8.98,-1.6
+SYNGR1,whole protein,model pKa,51,1,-7.13,-8.9,-1.77
+SYNGR2,luminal face,PROPKA,18,1,0.21,-0.82,-1.03
+SYNGR2,luminal face,model pKa,18,1,0.24,-0.89,-1.13
+SYNGR2,cytosolic face,PROPKA,21,0,1.53,1.01,-0.52
+SYNGR2,cytosolic face,model pKa,21,0,1.21,0.98,-0.23
+SYNGR2,cytosolic C-terminal tail,PROPKA,12,0,-5.73,-6.0,-0.27
+SYNGR2,cytosolic C-terminal tail,model pKa,12,0,-5.75,-6.01,-0.25
+SYNGR2,whole protein,PROPKA,51,1,-3.99,-5.82,-1.83
+SYNGR2,whole protein,model pKa,51,1,-4.31,-5.92,-1.61
+SYNGR3,luminal face,PROPKA,10,0,0.25,-0.0,-0.25
+SYNGR3,luminal face,model pKa,10,0,0.22,-0.02,-0.24
+SYNGR3,cytosolic face,PROPKA,18,0,7.59,7.01,-0.57
+SYNGR3,cytosolic face,model pKa,18,0,7.17,6.99,-0.18
+SYNGR3,cytosolic C-terminal tail,PROPKA,13,0,-5.5,-6.0,-0.5
+SYNGR3,cytosolic C-terminal tail,model pKa,13,0,-5.59,-6.0,-0.41
+SYNGR3,whole protein,PROPKA,41,0,2.34,1.01,-1.33
+SYNGR3,whole protein,model pKa,41,0,1.8,0.97,-0.83
+SYNGR4,luminal face,PROPKA,9,2,1.05,-0.41,-1.46
+SYNGR4,luminal face,model pKa,9,2,1.02,-0.71,-1.73
+SYNGR4,cytosolic face,PROPKA,21,1,4.77,2.93,-1.85
+SYNGR4,cytosolic face,model pKa,21,1,3.35,1.99,-1.36
+SYNGR4,cytosolic C-terminal tail,PROPKA,11,0,0.18,-0.01,-0.19
+SYNGR4,cytosolic C-terminal tail,model pKa,11,0,0.13,-0.02,-0.15
+SYNGR4,whole protein,PROPKA,41,3,6.0,2.5,-3.5
+SYNGR4,whole protein,model pKa,41,3,4.5,1.25,-3.25

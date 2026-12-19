@@ -1,0 +1,7 @@
+run,iso,build,frames_post_burn,cyto_sops_hbonds_per_frame,chem_Arg_sidechain_per_frame,chem_Lys_sidechain_per_frame,chem_AspGlu_sidechain_per_frame,chem_polar_sidechain_per_frame,chem_backbone_per_frame,moiety_serine_carboxylate_per_frame,moiety_phosphate_per_frame,moiety_serine_ammonium_per_frame,moiety_glycerol_ester_per_frame,moiety_other_per_frame,hbonded_sops_mol_frames,multidentate_ge2_frac,tridentate_ge3_frac,same_res_bidentate_frac,multi_res_bridge_frac
+SYNGR1-A,SYNGR1,A,808,3.128713,0.0,0.938119,0.216584,1.736386,0.237624,0.360149,1.846535,0.258663,0.663366,0.0,1509,0.56395,0.096753,0.101392,0.534129
+SYNGR1-B,SYNGR1,B,808,1.813119,0.269802,1.315594,0.106436,0.12005,0.001238,1.32302,0.257426,0.106436,0.126238,0.0,874,0.51373,0.146453,0.254005,0.39016
+SYNGR1-C,SYNGR1,C,808,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0.0,0.0,0.0,0.0
+SYNGR3-A,SYNGR3,A,808,4.282178,3.596535,0.0,0.003713,0.662129,0.019802,0.806931,2.758663,0.030941,0.685644,0.0,1903,0.600105,0.20021,0.533368,0.215975
+SYNGR3-B,SYNGR3,B,808,3.409653,3.409653,0.0,0.0,0.0,0.0,1.324257,1.956683,0.001238,0.127475,0.0,1079,0.848934,0.468953,0.757183,0.46988
+SYNGR3-C,SYNGR3,C,808,3.850248,2.736386,0.0,0.905941,0.207921,0.0,2.537129,0.076733,0.908416,0.32797,0.0,1746,0.58992,0.180412,0.447308,0.17583

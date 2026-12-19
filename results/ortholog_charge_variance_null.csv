@@ -1,0 +1,33 @@
+iso,subset,n_species,compartment,pH,mean_q_e,sd_obs_e,var_obs_e2,var_null_mean_e2,var_indep_analytical_e2,var_obs_over_null,perm_two_sided_p,rk_vs_de_pearson_r
+SYNGR1,all_vertebrates_qc80,128,luminal face,5.5,-2.51,1.5047,2.26409,3.1126,3.11309,0.7274,0.0189,-0.0676
+SYNGR1,all_vertebrates_qc80,128,luminal face,7.25,-3.2515,1.5695,2.4634,3.21878,3.22278,0.7653,0.0494,-0.0676
+SYNGR1,all_vertebrates_qc80,128,cytosolic face,7.25,2.5758,1.3629,1.85756,2.53671,2.53644,0.7323,0.028,0.2669
+SYNGR1,all_vertebrates_qc80,128,cytosolic C-terminal tail,7.25,-6.6944,2.5535,6.52038,2.39956,2.39885,2.7173,0.0001,-0.3047
+SYNGR1,mammals_qc80,88,luminal face,5.5,-2.4525,1.7124,2.9322,2.04814,2.05086,1.4316,0.0031,-0.4462
+SYNGR1,mammals_qc80,88,luminal face,7.25,-3.0071,1.7596,3.09627,2.23989,2.24038,1.3823,0.0075,-0.4462
+SYNGR1,mammals_qc80,88,cytosolic face,7.25,2.5262,1.2496,1.56162,2.48273,2.48877,0.629,0.011,0.4457
+SYNGR1,mammals_qc80,88,cytosolic C-terminal tail,7.25,-6.9228,2.5394,6.4485,1.86301,1.86181,3.4613,0.0001,-0.3595
+SYNGR2,all_vertebrates_qc80,110,luminal face,5.5,-0.4664,1.3788,1.90108,3.9705,3.97142,0.4788,0.0002,0.0754
+SYNGR2,all_vertebrates_qc80,110,luminal face,7.25,-2.0616,1.3951,1.94633,3.69261,3.68919,0.5271,0.0004,0.0754
+SYNGR2,all_vertebrates_qc80,110,cytosolic face,7.25,0.8762,1.3117,1.72066,2.87328,2.87544,0.5988,0.0028,0.3645
+SYNGR2,all_vertebrates_qc80,110,cytosolic C-terminal tail,7.25,-5.2234,2.4346,5.92735,1.3633,1.36457,4.3478,0.0001,-0.6367
+SYNGR2,mammals_qc80,82,luminal face,5.5,-0.3098,1.1979,1.43505,3.52325,3.52953,0.4073,0.0003,0.1848
+SYNGR2,mammals_qc80,82,luminal face,7.25,-1.9115,1.1318,1.28094,3.35161,3.34213,0.3822,0.0002,0.1848
+SYNGR2,mammals_qc80,82,cytosolic face,7.25,0.7309,1.2004,1.441,2.4779,2.47756,0.5815,0.0081,0.4669
+SYNGR2,mammals_qc80,82,cytosolic C-terminal tail,7.25,-5.2508,2.756,7.59557,1.07283,1.07258,7.0799,0.0001,-0.7626
+SYNGR3,all_vertebrates_qc80,99,luminal face,5.5,-0.2415,1.5695,2.4632,2.84276,2.84587,0.8665,0.3423,-0.2741
+SYNGR3,all_vertebrates_qc80,99,luminal face,7.25,-0.7968,1.8504,3.42383,3.02225,3.02218,1.1329,0.3315,-0.2741
+SYNGR3,all_vertebrates_qc80,99,cytosolic face,7.25,5.8437,1.8247,3.32949,2.08443,2.08222,1.5973,0.0001,-0.0025
+SYNGR3,all_vertebrates_qc80,99,cytosolic C-terminal tail,7.25,-5.754,1.9646,3.85952,1.11358,1.1142,3.4659,0.0001,-0.4879
+SYNGR3,mammals_qc80,66,luminal face,5.5,0.2959,1.3397,1.79473,0.9383,0.93779,1.9127,0.0001,-0.4394
+SYNGR3,mammals_qc80,66,luminal face,7.25,-0.0587,1.5031,2.2593,1.04612,1.04642,2.1597,0.0001,-0.4394
+SYNGR3,mammals_qc80,66,cytosolic face,7.25,6.6783,1.3331,1.77711,1.48806,1.49077,1.1942,0.2511,-0.0878
+SYNGR3,mammals_qc80,66,cytosolic C-terminal tail,7.25,-5.3023,2.0818,4.3337,0.94659,0.9472,4.5782,0.0001,-0.6577
+SYNGR4,all_vertebrates_qc80,95,luminal face,5.5,3.0679,1.6009,2.56283,2.35923,2.35926,1.0863,0.534,-0.3124
+SYNGR4,all_vertebrates_qc80,95,luminal face,7.25,1.239,1.5207,2.31247,2.22255,2.22081,1.0405,0.7716,-0.3124
+SYNGR4,all_vertebrates_qc80,95,cytosolic face,7.25,0.5744,1.8203,3.31359,3.62222,3.61778,0.9148,0.5502,0.4141
+SYNGR4,all_vertebrates_qc80,95,cytosolic C-terminal tail,7.25,-0.0741,0.8188,0.67042,1.3288,1.33023,0.5045,0.0009,0.5651
+SYNGR4,mammals_qc80,85,luminal face,5.5,3.251,1.4692,2.15867,1.98548,1.9879,1.0872,0.5514,-0.3159
+SYNGR4,mammals_qc80,85,luminal face,7.25,1.3634,1.4014,1.96397,1.77822,1.77537,1.1045,0.4776,-0.3159
+SYNGR4,mammals_qc80,85,cytosolic face,7.25,0.3457,1.6669,2.77858,2.71544,2.71482,1.0233,0.8737,0.3325
+SYNGR4,mammals_qc80,85,cytosolic C-terminal tail,7.25,0.0646,0.6407,0.41051,0.64834,0.64978,0.6332,0.0152,0.5881

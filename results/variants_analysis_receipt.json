@@ -1,0 +1,64 @@
+{
+  "local_clinvar_xlsx_snvs_verified_exact": 43,
+  "non_canonical_gnomad_missense_excluded": {
+    "SYNGR1": 93,
+    "SYNGR2": 71,
+    "SYNGR3": 140,
+    "SYNGR4": 32
+  },
+  "clinvar_noncoding_excluded": {
+    "SYNGR1": 1,
+    "SYNGR2": 0,
+    "SYNGR3": 0,
+    "SYNGR4": 0
+  },
+  "gnomad_v4_gene_constraint": {
+    "SYNGR1": {
+      "pli": 0.007851,
+      "oe_lof": 0.5371,
+      "loeuf": 0.8396,
+      "oe_mis": 0.9582,
+      "oe_mis_lower": 0.8746,
+      "oe_mis_upper": 1.0513
+    },
+    "SYNGR2": {
+      "pli": 0.007687,
+      "oe_lof": 0.5878,
+      "loeuf": 0.9729,
+      "oe_mis": 0.8413,
+      "oe_mis_lower": 0.7594,
+      "oe_mis_upper": 0.9336
+    },
+    "SYNGR3": {
+      "pli": 0.023347,
+      "oe_lof": 0.5408,
+      "loeuf": 0.9174,
+      "oe_mis": 1.0066,
+      "oe_mis_lower": 0.9208,
+      "oe_mis_upper": 1.1019
+    },
+    "SYNGR4": {
+      "pli": 8e-06,
+      "oe_lof": 0.9652,
+      "loeuf": 1.4862,
+      "oe_mis": 0.9758,
+      "oe_mis_lower": 0.887,
+      "oe_mis_upper": 1.075
+    }
+  },
+  "clinvar_total_canonical_coding": 126,
+  "clinvar_total_missense": 120,
+  "clinvar_pathogenic_count": 0,
+  "gnomad_total_canonical_coding": 2226,
+  "gnomad_total_canonical_missense": 1330,
+  "gnomad_charge_changing_membrane_core_vs_extramembrane_fisher": {
+    "core_charge_changing": 70,
+    "core_charge_neutral": 403,
+    "core_charge_changing_pct": 14.8,
+    "extramembrane_charge_changing": 301,
+    "extramembrane_charge_neutral": 556,
+    "extramembrane_charge_changing_pct": 35.12,
+    "odds_ratio": 0.3208,
+    "fisher_two_sided_p": 4.4194347576701193e-16
+  }
+}

@@ -1,0 +1,2593 @@
+iso,part,pKa_source,pH,charge
+SYNGR1,luminal face,PROPKA,4.0,1.2734
+SYNGR1,luminal face,PROPKA,4.05,1.1194
+SYNGR1,luminal face,PROPKA,4.1,0.9633
+SYNGR1,luminal face,PROPKA,4.15,0.8056
+SYNGR1,luminal face,PROPKA,4.2,0.6466
+SYNGR1,luminal face,PROPKA,4.25,0.4868
+SYNGR1,luminal face,PROPKA,4.3,0.3267
+SYNGR1,luminal face,PROPKA,4.35,0.1667
+SYNGR1,luminal face,PROPKA,4.4,0.0073
+SYNGR1,luminal face,PROPKA,4.45,-0.1509
+SYNGR1,luminal face,PROPKA,4.5,-0.3075
+SYNGR1,luminal face,PROPKA,4.55,-0.462
+SYNGR1,luminal face,PROPKA,4.6,-0.6138
+SYNGR1,luminal face,PROPKA,4.65,-0.7624
+SYNGR1,luminal face,PROPKA,4.7,-0.9072
+SYNGR1,luminal face,PROPKA,4.75,-1.0479
+SYNGR1,luminal face,PROPKA,4.8,-1.1839
+SYNGR1,luminal face,PROPKA,4.85,-1.3148
+SYNGR1,luminal face,PROPKA,4.9,-1.4403
+SYNGR1,luminal face,PROPKA,4.95,-1.5601
+SYNGR1,luminal face,PROPKA,5.0,-1.674
+SYNGR1,luminal face,PROPKA,5.05,-1.7818
+SYNGR1,luminal face,PROPKA,5.1,-1.8833
+SYNGR1,luminal face,PROPKA,5.15,-1.9786
+SYNGR1,luminal face,PROPKA,5.2,-2.0678
+SYNGR1,luminal face,PROPKA,5.25,-2.1508
+SYNGR1,luminal face,PROPKA,5.3,-2.2279
+SYNGR1,luminal face,PROPKA,5.35,-2.2992
+SYNGR1,luminal face,PROPKA,5.4,-2.3649
+SYNGR1,luminal face,PROPKA,5.45,-2.4254
+SYNGR1,luminal face,PROPKA,5.5,-2.4808
+SYNGR1,luminal face,PROPKA,5.55,-2.5315
+SYNGR1,luminal face,PROPKA,5.6,-2.5777
+SYNGR1,luminal face,PROPKA,5.65,-2.6198
+SYNGR1,luminal face,PROPKA,5.7,-2.6581
+SYNGR1,luminal face,PROPKA,5.75,-2.6928
+SYNGR1,luminal face,PROPKA,5.8,-2.7242
+SYNGR1,luminal face,PROPKA,5.85,-2.7526
+SYNGR1,luminal face,PROPKA,5.9,-2.7782
+SYNGR1,luminal face,PROPKA,5.95,-2.8014
+SYNGR1,luminal face,PROPKA,6.0,-2.8222
+SYNGR1,luminal face,PROPKA,6.05,-2.8409
+SYNGR1,luminal face,PROPKA,6.1,-2.8578
+SYNGR1,luminal face,PROPKA,6.15,-2.8729
+SYNGR1,luminal face,PROPKA,6.2,-2.8865
+SYNGR1,luminal face,PROPKA,6.25,-2.8987
+SYNGR1,luminal face,PROPKA,6.3,-2.9097
+SYNGR1,luminal face,PROPKA,6.35,-2.9195
+SYNGR1,luminal face,PROPKA,6.4,-2.9284
+SYNGR1,luminal face,PROPKA,6.45,-2.9363
+SYNGR1,luminal face,PROPKA,6.5,-2.9434
+SYNGR1,luminal face,PROPKA,6.55,-2.9498
+SYNGR1,luminal face,PROPKA,6.6,-2.9555
+SYNGR1,luminal face,PROPKA,6.65,-2.9607
+SYNGR1,luminal face,PROPKA,6.7,-2.9654
+SYNGR1,luminal face,PROPKA,6.75,-2.9696
+SYNGR1,luminal face,PROPKA,6.8,-2.9735
+SYNGR1,luminal face,PROPKA,6.85,-2.9769
+SYNGR1,luminal face,PROPKA,6.9,-2.9801
+SYNGR1,luminal face,PROPKA,6.95,-2.9831
+SYNGR1,luminal face,PROPKA,7.0,-2.9858
+SYNGR1,luminal face,PROPKA,7.05,-2.9883
+SYNGR1,luminal face,PROPKA,7.1,-2.9907
+SYNGR1,luminal face,PROPKA,7.15,-2.9929
+SYNGR1,luminal face,PROPKA,7.2,-2.9951
+SYNGR1,luminal face,PROPKA,7.25,-2.9972
+SYNGR1,luminal face,PROPKA,7.3,-2.9992
+SYNGR1,luminal face,PROPKA,7.35,-3.0012
+SYNGR1,luminal face,PROPKA,7.4,-3.0033
+SYNGR1,luminal face,PROPKA,7.45,-3.0054
+SYNGR1,luminal face,PROPKA,7.5,-3.0076
+SYNGR1,luminal face,PROPKA,7.55,-3.0098
+SYNGR1,luminal face,PROPKA,7.6,-3.0122
+SYNGR1,luminal face,PROPKA,7.65,-3.0148
+SYNGR1,luminal face,PROPKA,7.7,-3.0175
+SYNGR1,luminal face,PROPKA,7.75,-3.0205
+SYNGR1,luminal face,PROPKA,7.8,-3.0237
+SYNGR1,luminal face,PROPKA,7.85,-3.0272
+SYNGR1,luminal face,PROPKA,7.9,-3.031
+SYNGR1,luminal face,PROPKA,7.95,-3.0353
+SYNGR1,luminal face,PROPKA,8.0,-3.04
+SYNGR1,luminal face,model pKa,4.0,1.5724
+SYNGR1,luminal face,model pKa,4.05,1.4104
+SYNGR1,luminal face,model pKa,4.1,1.244
+SYNGR1,luminal face,model pKa,4.15,1.0737
+SYNGR1,luminal face,model pKa,4.2,0.9002
+SYNGR1,luminal face,model pKa,4.25,0.7241
+SYNGR1,luminal face,model pKa,4.3,0.5462
+SYNGR1,luminal face,model pKa,4.35,0.3672
+SYNGR1,luminal face,model pKa,4.4,0.188
+SYNGR1,luminal face,model pKa,4.45,0.0096
+SYNGR1,luminal face,model pKa,4.5,-0.1674
+SYNGR1,luminal face,model pKa,4.55,-0.3418
+SYNGR1,luminal face,model pKa,4.6,-0.513
+SYNGR1,luminal face,model pKa,4.65,-0.68
+SYNGR1,luminal face,model pKa,4.7,-0.8421
+SYNGR1,luminal face,model pKa,4.75,-0.9986
+SYNGR1,luminal face,model pKa,4.8,-1.149
+SYNGR1,luminal face,model pKa,4.85,-1.2926
+SYNGR1,luminal face,model pKa,4.9,-1.4292
+SYNGR1,luminal face,model pKa,4.95,-1.5584
+SYNGR1,luminal face,model pKa,5.0,-1.6802
+SYNGR1,luminal face,model pKa,5.05,-1.7943
+SYNGR1,luminal face,model pKa,5.1,-1.9009
+SYNGR1,luminal face,model pKa,5.15,-2.0001
+SYNGR1,luminal face,model pKa,5.2,-2.092
+SYNGR1,luminal face,model pKa,5.25,-2.1768
+SYNGR1,luminal face,model pKa,5.3,-2.255
+SYNGR1,luminal face,model pKa,5.35,-2.3267
+SYNGR1,luminal face,model pKa,5.4,-2.3923
+SYNGR1,luminal face,model pKa,5.45,-2.4522
+SYNGR1,luminal face,model pKa,5.5,-2.5068
+SYNGR1,luminal face,model pKa,5.55,-2.5564
+SYNGR1,luminal face,model pKa,5.6,-2.6014
+SYNGR1,luminal face,model pKa,5.65,-2.6422
+SYNGR1,luminal face,model pKa,5.7,-2.6791
+SYNGR1,luminal face,model pKa,5.75,-2.7124
+SYNGR1,luminal face,model pKa,5.8,-2.7425
+SYNGR1,luminal face,model pKa,5.85,-2.7696
+SYNGR1,luminal face,model pKa,5.9,-2.794
+SYNGR1,luminal face,model pKa,5.95,-2.8159
+SYNGR1,luminal face,model pKa,6.0,-2.8357
+SYNGR1,luminal face,model pKa,6.05,-2.8534
+SYNGR1,luminal face,model pKa,6.1,-2.8694
+SYNGR1,luminal face,model pKa,6.15,-2.8837
+SYNGR1,luminal face,model pKa,6.2,-2.8966
+SYNGR1,luminal face,model pKa,6.25,-2.9082
+SYNGR1,luminal face,model pKa,6.3,-2.9186
+SYNGR1,luminal face,model pKa,6.35,-2.928
+SYNGR1,luminal face,model pKa,6.4,-2.9365
+SYNGR1,luminal face,model pKa,6.45,-2.9442
+SYNGR1,luminal face,model pKa,6.5,-2.9511
+SYNGR1,luminal face,model pKa,6.55,-2.9575
+SYNGR1,luminal face,model pKa,6.6,-2.9632
+SYNGR1,luminal face,model pKa,6.65,-2.9685
+SYNGR1,luminal face,model pKa,6.7,-2.9734
+SYNGR1,luminal face,model pKa,6.75,-2.978
+SYNGR1,luminal face,model pKa,6.8,-2.9823
+SYNGR1,luminal face,model pKa,6.85,-2.9863
+SYNGR1,luminal face,model pKa,6.9,-2.9901
+SYNGR1,luminal face,model pKa,6.95,-2.9939
+SYNGR1,luminal face,model pKa,7.0,-2.9975
+SYNGR1,luminal face,model pKa,7.05,-3.0011
+SYNGR1,luminal face,model pKa,7.1,-3.0047
+SYNGR1,luminal face,model pKa,7.15,-3.0084
+SYNGR1,luminal face,model pKa,7.2,-3.0122
+SYNGR1,luminal face,model pKa,7.25,-3.0161
+SYNGR1,luminal face,model pKa,7.3,-3.0203
+SYNGR1,luminal face,model pKa,7.35,-3.0246
+SYNGR1,luminal face,model pKa,7.4,-3.0293
+SYNGR1,luminal face,model pKa,7.45,-3.0344
+SYNGR1,luminal face,model pKa,7.5,-3.0399
+SYNGR1,luminal face,model pKa,7.55,-3.0459
+SYNGR1,luminal face,model pKa,7.6,-3.0524
+SYNGR1,luminal face,model pKa,7.65,-3.0596
+SYNGR1,luminal face,model pKa,7.7,-3.0675
+SYNGR1,luminal face,model pKa,7.75,-3.0762
+SYNGR1,luminal face,model pKa,7.8,-3.0857
+SYNGR1,luminal face,model pKa,7.85,-3.0963
+SYNGR1,luminal face,model pKa,7.9,-3.108
+SYNGR1,luminal face,model pKa,7.95,-3.1209
+SYNGR1,luminal face,model pKa,8.0,-3.1352
+SYNGR1,cytosolic face,PROPKA,4.0,5.42
+SYNGR1,cytosolic face,PROPKA,4.05,5.321
+SYNGR1,cytosolic face,PROPKA,4.1,5.2213
+SYNGR1,cytosolic face,PROPKA,4.15,5.1209
+SYNGR1,cytosolic face,PROPKA,4.2,5.0199
+SYNGR1,cytosolic face,PROPKA,4.25,4.9184
+SYNGR1,cytosolic face,PROPKA,4.3,4.8165
+SYNGR1,cytosolic face,PROPKA,4.35,4.7144
+SYNGR1,cytosolic face,PROPKA,4.4,4.6123
+SYNGR1,cytosolic face,PROPKA,4.45,4.5105
+SYNGR1,cytosolic face,PROPKA,4.5,4.4092
+SYNGR1,cytosolic face,PROPKA,4.55,4.3085
+SYNGR1,cytosolic face,PROPKA,4.6,4.2089
+SYNGR1,cytosolic face,PROPKA,4.65,4.1105
+SYNGR1,cytosolic face,PROPKA,4.7,4.0135
+SYNGR1,cytosolic face,PROPKA,4.75,3.9183
+SYNGR1,cytosolic face,PROPKA,4.8,3.8249
+SYNGR1,cytosolic face,PROPKA,4.85,3.7336
+SYNGR1,cytosolic face,PROPKA,4.9,3.6445
+SYNGR1,cytosolic face,PROPKA,4.95,3.5578
+SYNGR1,cytosolic face,PROPKA,5.0,3.4735
+SYNGR1,cytosolic face,PROPKA,5.05,3.3917
+SYNGR1,cytosolic face,PROPKA,5.1,3.3125
+SYNGR1,cytosolic face,PROPKA,5.15,3.2358
+SYNGR1,cytosolic face,PROPKA,5.2,3.1618
+SYNGR1,cytosolic face,PROPKA,5.25,3.0903
+SYNGR1,cytosolic face,PROPKA,5.3,3.0215
+SYNGR1,cytosolic face,PROPKA,5.35,2.9552
+SYNGR1,cytosolic face,PROPKA,5.4,2.8916
+SYNGR1,cytosolic face,PROPKA,5.45,2.8306
+SYNGR1,cytosolic face,PROPKA,5.5,2.7722
+SYNGR1,cytosolic face,PROPKA,5.55,2.7164
+SYNGR1,cytosolic face,PROPKA,5.6,2.6633
+SYNGR1,cytosolic face,PROPKA,5.65,2.6128
+SYNGR1,cytosolic face,PROPKA,5.7,2.5649
+SYNGR1,cytosolic face,PROPKA,5.75,2.5197
+SYNGR1,cytosolic face,PROPKA,5.8,2.4771
+SYNGR1,cytosolic face,PROPKA,5.85,2.4371
+SYNGR1,cytosolic face,PROPKA,5.9,2.3996
+SYNGR1,cytosolic face,PROPKA,5.95,2.3647
+SYNGR1,cytosolic face,PROPKA,6.0,2.3322
+SYNGR1,cytosolic face,PROPKA,6.05,2.302
+SYNGR1,cytosolic face,PROPKA,6.1,2.2741
+SYNGR1,cytosolic face,PROPKA,6.15,2.2484
+SYNGR1,cytosolic face,PROPKA,6.2,2.2247
+SYNGR1,cytosolic face,PROPKA,6.25,2.203
+SYNGR1,cytosolic face,PROPKA,6.3,2.1831
+SYNGR1,cytosolic face,PROPKA,6.35,2.1649
+SYNGR1,cytosolic face,PROPKA,6.4,2.1483
+SYNGR1,cytosolic face,PROPKA,6.45,2.1332
+SYNGR1,cytosolic face,PROPKA,6.5,2.1195
+SYNGR1,cytosolic face,PROPKA,6.55,2.1071
+SYNGR1,cytosolic face,PROPKA,6.6,2.0958
+SYNGR1,cytosolic face,PROPKA,6.65,2.0856
+SYNGR1,cytosolic face,PROPKA,6.7,2.0763
+SYNGR1,cytosolic face,PROPKA,6.75,2.0679
+SYNGR1,cytosolic face,PROPKA,6.8,2.0603
+SYNGR1,cytosolic face,PROPKA,6.85,2.0534
+SYNGR1,cytosolic face,PROPKA,6.9,2.0471
+SYNGR1,cytosolic face,PROPKA,6.95,2.0414
+SYNGR1,cytosolic face,PROPKA,7.0,2.0362
+SYNGR1,cytosolic face,PROPKA,7.05,2.0315
+SYNGR1,cytosolic face,PROPKA,7.1,2.0271
+SYNGR1,cytosolic face,PROPKA,7.15,2.023
+SYNGR1,cytosolic face,PROPKA,7.2,2.0193
+SYNGR1,cytosolic face,PROPKA,7.25,2.0158
+SYNGR1,cytosolic face,PROPKA,7.3,2.0125
+SYNGR1,cytosolic face,PROPKA,7.35,2.0093
+SYNGR1,cytosolic face,PROPKA,7.4,2.0063
+SYNGR1,cytosolic face,PROPKA,7.45,2.0033
+SYNGR1,cytosolic face,PROPKA,7.5,2.0004
+SYNGR1,cytosolic face,PROPKA,7.55,1.9975
+SYNGR1,cytosolic face,PROPKA,7.6,1.9945
+SYNGR1,cytosolic face,PROPKA,7.65,1.9915
+SYNGR1,cytosolic face,PROPKA,7.7,1.9884
+SYNGR1,cytosolic face,PROPKA,7.75,1.9851
+SYNGR1,cytosolic face,PROPKA,7.8,1.9816
+SYNGR1,cytosolic face,PROPKA,7.85,1.9779
+SYNGR1,cytosolic face,PROPKA,7.9,1.9739
+SYNGR1,cytosolic face,PROPKA,7.95,1.9695
+SYNGR1,cytosolic face,PROPKA,8.0,1.9647
+SYNGR1,cytosolic face,model pKa,4.0,5.6909
+SYNGR1,cytosolic face,model pKa,4.05,5.5342
+SYNGR1,cytosolic face,model pKa,4.1,5.3806
+SYNGR1,cytosolic face,model pKa,4.15,5.2306
+SYNGR1,cytosolic face,model pKa,4.2,5.0849
+SYNGR1,cytosolic face,model pKa,4.25,4.9439
+SYNGR1,cytosolic face,model pKa,4.3,4.8081
+SYNGR1,cytosolic face,model pKa,4.35,4.6778
+SYNGR1,cytosolic face,model pKa,4.4,4.5532
+SYNGR1,cytosolic face,model pKa,4.45,4.4345
+SYNGR1,cytosolic face,model pKa,4.5,4.3217
+SYNGR1,cytosolic face,model pKa,4.55,4.215
+SYNGR1,cytosolic face,model pKa,4.6,4.1142
+SYNGR1,cytosolic face,model pKa,4.65,4.0194
+SYNGR1,cytosolic face,model pKa,4.7,3.9303
+SYNGR1,cytosolic face,model pKa,4.75,3.8468
+SYNGR1,cytosolic face,model pKa,4.8,3.7687
+SYNGR1,cytosolic face,model pKa,4.85,3.6959
+SYNGR1,cytosolic face,model pKa,4.9,3.6281
+SYNGR1,cytosolic face,model pKa,4.95,3.5649
+SYNGR1,cytosolic face,model pKa,5.0,3.5062
+SYNGR1,cytosolic face,model pKa,5.05,3.4516
+SYNGR1,cytosolic face,model pKa,5.1,3.4009
+SYNGR1,cytosolic face,model pKa,5.15,3.3537
+SYNGR1,cytosolic face,model pKa,5.2,3.3098
+SYNGR1,cytosolic face,model pKa,5.25,3.2688
+SYNGR1,cytosolic face,model pKa,5.3,3.2304
+SYNGR1,cytosolic face,model pKa,5.35,3.1943
+SYNGR1,cytosolic face,model pKa,5.4,3.1603
+SYNGR1,cytosolic face,model pKa,5.45,3.1281
+SYNGR1,cytosolic face,model pKa,5.5,3.0973
+SYNGR1,cytosolic face,model pKa,5.55,3.0677
+SYNGR1,cytosolic face,model pKa,5.6,3.0391
+SYNGR1,cytosolic face,model pKa,5.65,3.0113
+SYNGR1,cytosolic face,model pKa,5.7,2.9839
+SYNGR1,cytosolic face,model pKa,5.75,2.9568
+SYNGR1,cytosolic face,model pKa,5.8,2.9299
+SYNGR1,cytosolic face,model pKa,5.85,2.9029
+SYNGR1,cytosolic face,model pKa,5.9,2.8756
+SYNGR1,cytosolic face,model pKa,5.95,2.8481
+SYNGR1,cytosolic face,model pKa,6.0,2.8201
+SYNGR1,cytosolic face,model pKa,6.05,2.7917
+SYNGR1,cytosolic face,model pKa,6.1,2.7626
+SYNGR1,cytosolic face,model pKa,6.15,2.7331
+SYNGR1,cytosolic face,model pKa,6.2,2.703
+SYNGR1,cytosolic face,model pKa,6.25,2.6723
+SYNGR1,cytosolic face,model pKa,6.3,2.6413
+SYNGR1,cytosolic face,model pKa,6.35,2.6098
+SYNGR1,cytosolic face,model pKa,6.4,2.5782
+SYNGR1,cytosolic face,model pKa,6.45,2.5464
+SYNGR1,cytosolic face,model pKa,6.5,2.5147
+SYNGR1,cytosolic face,model pKa,6.55,2.4832
+SYNGR1,cytosolic face,model pKa,6.6,2.452
+SYNGR1,cytosolic face,model pKa,6.65,2.4213
+SYNGR1,cytosolic face,model pKa,6.7,2.3913
+SYNGR1,cytosolic face,model pKa,6.75,2.362
+SYNGR1,cytosolic face,model pKa,6.8,2.3336
+SYNGR1,cytosolic face,model pKa,6.85,2.3062
+SYNGR1,cytosolic face,model pKa,6.9,2.2798
+SYNGR1,cytosolic face,model pKa,6.95,2.2545
+SYNGR1,cytosolic face,model pKa,7.0,2.2304
+SYNGR1,cytosolic face,model pKa,7.05,2.2074
+SYNGR1,cytosolic face,model pKa,7.1,2.1854
+SYNGR1,cytosolic face,model pKa,7.15,2.1646
+SYNGR1,cytosolic face,model pKa,7.2,2.1448
+SYNGR1,cytosolic face,model pKa,7.25,2.1259
+SYNGR1,cytosolic face,model pKa,7.3,2.1079
+SYNGR1,cytosolic face,model pKa,7.35,2.0907
+SYNGR1,cytosolic face,model pKa,7.4,2.0741
+SYNGR1,cytosolic face,model pKa,7.45,2.0581
+SYNGR1,cytosolic face,model pKa,7.5,2.0425
+SYNGR1,cytosolic face,model pKa,7.55,2.0271
+SYNGR1,cytosolic face,model pKa,7.6,2.012
+SYNGR1,cytosolic face,model pKa,7.65,1.9968
+SYNGR1,cytosolic face,model pKa,7.7,1.9816
+SYNGR1,cytosolic face,model pKa,7.75,1.966
+SYNGR1,cytosolic face,model pKa,7.8,1.95
+SYNGR1,cytosolic face,model pKa,7.85,1.9334
+SYNGR1,cytosolic face,model pKa,7.9,1.916
+SYNGR1,cytosolic face,model pKa,7.95,1.8976
+SYNGR1,cytosolic face,model pKa,8.0,1.8781
+SYNGR1,cytosolic C-terminal tail,PROPKA,4.0,-4.4154
+SYNGR1,cytosolic C-terminal tail,PROPKA,4.05,-4.5861
+SYNGR1,cytosolic C-terminal tail,PROPKA,4.1,-4.7561
+SYNGR1,cytosolic C-terminal tail,PROPKA,4.15,-4.9247
+SYNGR1,cytosolic C-terminal tail,PROPKA,4.2,-5.0913
+SYNGR1,cytosolic C-terminal tail,PROPKA,4.25,-5.2553
+SYNGR1,cytosolic C-terminal tail,PROPKA,4.3,-5.4161
+SYNGR1,cytosolic C-terminal tail,PROPKA,4.35,-5.5733
+SYNGR1,cytosolic C-terminal tail,PROPKA,4.4,-5.7262
+SYNGR1,cytosolic C-terminal tail,PROPKA,4.45,-5.8746
+SYNGR1,cytosolic C-terminal tail,PROPKA,4.5,-6.018
+SYNGR1,cytosolic C-terminal tail,PROPKA,4.55,-6.156
+SYNGR1,cytosolic C-terminal tail,PROPKA,4.6,-6.2885
+SYNGR1,cytosolic C-terminal tail,PROPKA,4.65,-6.4152
+SYNGR1,cytosolic C-terminal tail,PROPKA,4.7,-6.5358
+SYNGR1,cytosolic C-terminal tail,PROPKA,4.75,-6.6503
+SYNGR1,cytosolic C-terminal tail,PROPKA,4.8,-6.7586
+SYNGR1,cytosolic C-terminal tail,PROPKA,4.85,-6.8607
+SYNGR1,cytosolic C-terminal tail,PROPKA,4.9,-6.9566
+SYNGR1,cytosolic C-terminal tail,PROPKA,4.95,-7.0463
+SYNGR1,cytosolic C-terminal tail,PROPKA,5.0,-7.13
+SYNGR1,cytosolic C-terminal tail,PROPKA,5.05,-7.2078
+SYNGR1,cytosolic C-terminal tail,PROPKA,5.1,-7.2799
+SYNGR1,cytosolic C-terminal tail,PROPKA,5.15,-7.3465
+SYNGR1,cytosolic C-terminal tail,PROPKA,5.2,-7.4078
+SYNGR1,cytosolic C-terminal tail,PROPKA,5.25,-7.4642
+SYNGR1,cytosolic C-terminal tail,PROPKA,5.3,-7.5159
+SYNGR1,cytosolic C-terminal tail,PROPKA,5.35,-7.5632
+SYNGR1,cytosolic C-terminal tail,PROPKA,5.4,-7.6063
+SYNGR1,cytosolic C-terminal tail,PROPKA,5.45,-7.6455
+SYNGR1,cytosolic C-terminal tail,PROPKA,5.5,-7.6811
+SYNGR1,cytosolic C-terminal tail,PROPKA,5.55,-7.7135
+SYNGR1,cytosolic C-terminal tail,PROPKA,5.6,-7.7427
+SYNGR1,cytosolic C-terminal tail,PROPKA,5.65,-7.7692
+SYNGR1,cytosolic C-terminal tail,PROPKA,5.7,-7.7931
+SYNGR1,cytosolic C-terminal tail,PROPKA,5.75,-7.8146
+SYNGR1,cytosolic C-terminal tail,PROPKA,5.8,-7.834
+SYNGR1,cytosolic C-terminal tail,PROPKA,5.85,-7.8515
+SYNGR1,cytosolic C-terminal tail,PROPKA,5.9,-7.8672
+SYNGR1,cytosolic C-terminal tail,PROPKA,5.95,-7.8813
+SYNGR1,cytosolic C-terminal tail,PROPKA,6.0,-7.894
+SYNGR1,cytosolic C-terminal tail,PROPKA,6.05,-7.9054
+SYNGR1,cytosolic C-terminal tail,PROPKA,6.1,-7.9156
+SYNGR1,cytosolic C-terminal tail,PROPKA,6.15,-7.9248
+SYNGR1,cytosolic C-terminal tail,PROPKA,6.2,-7.933
+SYNGR1,cytosolic C-terminal tail,PROPKA,6.25,-7.9404
+SYNGR1,cytosolic C-terminal tail,PROPKA,6.3,-7.947
+SYNGR1,cytosolic C-terminal tail,PROPKA,6.35,-7.9529
+SYNGR1,cytosolic C-terminal tail,PROPKA,6.4,-7.9583
+SYNGR1,cytosolic C-terminal tail,PROPKA,6.45,-7.9631
+SYNGR1,cytosolic C-terminal tail,PROPKA,6.5,-7.9674
+SYNGR1,cytosolic C-terminal tail,PROPKA,6.55,-7.9713
+SYNGR1,cytosolic C-terminal tail,PROPKA,6.6,-7.9749
+SYNGR1,cytosolic C-terminal tail,PROPKA,6.65,-7.9781
+SYNGR1,cytosolic C-terminal tail,PROPKA,6.7,-7.981
+SYNGR1,cytosolic C-terminal tail,PROPKA,6.75,-7.9837
+SYNGR1,cytosolic C-terminal tail,PROPKA,6.8,-7.9862
+SYNGR1,cytosolic C-terminal tail,PROPKA,6.85,-7.9884
+SYNGR1,cytosolic C-terminal tail,PROPKA,6.9,-7.9906
+SYNGR1,cytosolic C-terminal tail,PROPKA,6.95,-7.9926
+SYNGR1,cytosolic C-terminal tail,PROPKA,7.0,-7.9945
+SYNGR1,cytosolic C-terminal tail,PROPKA,7.05,-7.9964
+SYNGR1,cytosolic C-terminal tail,PROPKA,7.1,-7.9982
+SYNGR1,cytosolic C-terminal tail,PROPKA,7.15,-7.9999
+SYNGR1,cytosolic C-terminal tail,PROPKA,7.2,-8.0017
+SYNGR1,cytosolic C-terminal tail,PROPKA,7.25,-8.0035
+SYNGR1,cytosolic C-terminal tail,PROPKA,7.3,-8.0053
+SYNGR1,cytosolic C-terminal tail,PROPKA,7.35,-8.0073
+SYNGR1,cytosolic C-terminal tail,PROPKA,7.4,-8.0093
+SYNGR1,cytosolic C-terminal tail,PROPKA,7.45,-8.0114
+SYNGR1,cytosolic C-terminal tail,PROPKA,7.5,-8.0137
+SYNGR1,cytosolic C-terminal tail,PROPKA,7.55,-8.0161
+SYNGR1,cytosolic C-terminal tail,PROPKA,7.6,-8.0188
+SYNGR1,cytosolic C-terminal tail,PROPKA,7.65,-8.0217
+SYNGR1,cytosolic C-terminal tail,PROPKA,7.7,-8.0249
+SYNGR1,cytosolic C-terminal tail,PROPKA,7.75,-8.0285
+SYNGR1,cytosolic C-terminal tail,PROPKA,7.8,-8.0324
+SYNGR1,cytosolic C-terminal tail,PROPKA,7.85,-8.0367
+SYNGR1,cytosolic C-terminal tail,PROPKA,7.9,-8.0415
+SYNGR1,cytosolic C-terminal tail,PROPKA,7.95,-8.0468
+SYNGR1,cytosolic C-terminal tail,PROPKA,8.0,-8.0528
+SYNGR1,cytosolic C-terminal tail,model pKa,4.0,-4.4094
+SYNGR1,cytosolic C-terminal tail,model pKa,4.05,-4.6003
+SYNGR1,cytosolic C-terminal tail,model pKa,4.1,-4.7884
+SYNGR1,cytosolic C-terminal tail,model pKa,4.15,-4.9728
+SYNGR1,cytosolic C-terminal tail,model pKa,4.2,-5.1531
+SYNGR1,cytosolic C-terminal tail,model pKa,4.25,-5.3286
+SYNGR1,cytosolic C-terminal tail,model pKa,4.3,-5.4989
+SYNGR1,cytosolic C-terminal tail,model pKa,4.35,-5.6636
+SYNGR1,cytosolic C-terminal tail,model pKa,4.4,-5.8222
+SYNGR1,cytosolic C-terminal tail,model pKa,4.45,-5.9747
+SYNGR1,cytosolic C-terminal tail,model pKa,4.5,-6.1206
+SYNGR1,cytosolic C-terminal tail,model pKa,4.55,-6.2599
+SYNGR1,cytosolic C-terminal tail,model pKa,4.6,-6.3923
+SYNGR1,cytosolic C-terminal tail,model pKa,4.65,-6.5179
+SYNGR1,cytosolic C-terminal tail,model pKa,4.7,-6.6366
+SYNGR1,cytosolic C-terminal tail,model pKa,4.75,-6.7483
+SYNGR1,cytosolic C-terminal tail,model pKa,4.8,-6.8533
+SYNGR1,cytosolic C-terminal tail,model pKa,4.85,-6.9515
+SYNGR1,cytosolic C-terminal tail,model pKa,4.9,-7.0431
+SYNGR1,cytosolic C-terminal tail,model pKa,4.95,-7.1282
+SYNGR1,cytosolic C-terminal tail,model pKa,5.0,-7.2072
+SYNGR1,cytosolic C-terminal tail,model pKa,5.05,-7.2802
+SYNGR1,cytosolic C-terminal tail,model pKa,5.1,-7.3475
+SYNGR1,cytosolic C-terminal tail,model pKa,5.15,-7.4094
+SYNGR1,cytosolic C-terminal tail,model pKa,5.2,-7.4661
+SYNGR1,cytosolic C-terminal tail,model pKa,5.25,-7.518
+SYNGR1,cytosolic C-terminal tail,model pKa,5.3,-7.5654
+SYNGR1,cytosolic C-terminal tail,model pKa,5.35,-7.6085
+SYNGR1,cytosolic C-terminal tail,model pKa,5.4,-7.6477
+SYNGR1,cytosolic C-terminal tail,model pKa,5.45,-7.6833
+SYNGR1,cytosolic C-terminal tail,model pKa,5.5,-7.7156
+SYNGR1,cytosolic C-terminal tail,model pKa,5.55,-7.7447
+SYNGR1,cytosolic C-terminal tail,model pKa,5.6,-7.7711
+SYNGR1,cytosolic C-terminal tail,model pKa,5.65,-7.7949
+SYNGR1,cytosolic C-terminal tail,model pKa,5.7,-7.8163
+SYNGR1,cytosolic C-terminal tail,model pKa,5.75,-7.8356
+SYNGR1,cytosolic C-terminal tail,model pKa,5.8,-7.8529
+SYNGR1,cytosolic C-terminal tail,model pKa,5.85,-7.8685
+SYNGR1,cytosolic C-terminal tail,model pKa,5.9,-7.8825
+SYNGR1,cytosolic C-terminal tail,model pKa,5.95,-7.8951
+SYNGR1,cytosolic C-terminal tail,model pKa,6.0,-7.9064
+SYNGR1,cytosolic C-terminal tail,model pKa,6.05,-7.9165
+SYNGR1,cytosolic C-terminal tail,model pKa,6.1,-7.9256
+SYNGR1,cytosolic C-terminal tail,model pKa,6.15,-7.9337
+SYNGR1,cytosolic C-terminal tail,model pKa,6.2,-7.941
+SYNGR1,cytosolic C-terminal tail,model pKa,6.25,-7.9476
+SYNGR1,cytosolic C-terminal tail,model pKa,6.3,-7.9534
+SYNGR1,cytosolic C-terminal tail,model pKa,6.35,-7.9587
+SYNGR1,cytosolic C-terminal tail,model pKa,6.4,-7.9635
+SYNGR1,cytosolic C-terminal tail,model pKa,6.45,-7.9678
+SYNGR1,cytosolic C-terminal tail,model pKa,6.5,-7.9716
+SYNGR1,cytosolic C-terminal tail,model pKa,6.55,-7.9751
+SYNGR1,cytosolic C-terminal tail,model pKa,6.6,-7.9783
+SYNGR1,cytosolic C-terminal tail,model pKa,6.65,-7.9812
+SYNGR1,cytosolic C-terminal tail,model pKa,6.7,-7.9839
+SYNGR1,cytosolic C-terminal tail,model pKa,6.75,-7.9863
+SYNGR1,cytosolic C-terminal tail,model pKa,6.8,-7.9886
+SYNGR1,cytosolic C-terminal tail,model pKa,6.85,-7.9907
+SYNGR1,cytosolic C-terminal tail,model pKa,6.9,-7.9927
+SYNGR1,cytosolic C-terminal tail,model pKa,6.95,-7.9946
+SYNGR1,cytosolic C-terminal tail,model pKa,7.0,-7.9964
+SYNGR1,cytosolic C-terminal tail,model pKa,7.05,-7.9982
+SYNGR1,cytosolic C-terminal tail,model pKa,7.1,-7.9999
+SYNGR1,cytosolic C-terminal tail,model pKa,7.15,-8.0017
+SYNGR1,cytosolic C-terminal tail,model pKa,7.2,-8.0034
+SYNGR1,cytosolic C-terminal tail,model pKa,7.25,-8.0052
+SYNGR1,cytosolic C-terminal tail,model pKa,7.3,-8.0071
+SYNGR1,cytosolic C-terminal tail,model pKa,7.35,-8.0091
+SYNGR1,cytosolic C-terminal tail,model pKa,7.4,-8.0112
+SYNGR1,cytosolic C-terminal tail,model pKa,7.45,-8.0134
+SYNGR1,cytosolic C-terminal tail,model pKa,7.5,-8.0159
+SYNGR1,cytosolic C-terminal tail,model pKa,7.55,-8.0185
+SYNGR1,cytosolic C-terminal tail,model pKa,7.6,-8.0214
+SYNGR1,cytosolic C-terminal tail,model pKa,7.65,-8.0245
+SYNGR1,cytosolic C-terminal tail,model pKa,7.7,-8.028
+SYNGR1,cytosolic C-terminal tail,model pKa,7.75,-8.0318
+SYNGR1,cytosolic C-terminal tail,model pKa,7.8,-8.0361
+SYNGR1,cytosolic C-terminal tail,model pKa,7.85,-8.0408
+SYNGR1,cytosolic C-terminal tail,model pKa,7.9,-8.0461
+SYNGR1,cytosolic C-terminal tail,model pKa,7.95,-8.0519
+SYNGR1,cytosolic C-terminal tail,model pKa,8.0,-8.0584
+SYNGR1,whole protein,PROPKA,4.0,2.2779
+SYNGR1,whole protein,PROPKA,4.05,1.8543
+SYNGR1,whole protein,PROPKA,4.1,1.4285
+SYNGR1,whole protein,PROPKA,4.15,1.0017
+SYNGR1,whole protein,PROPKA,4.2,0.5751
+SYNGR1,whole protein,PROPKA,4.25,0.1498
+SYNGR1,whole protein,PROPKA,4.3,-0.273
+SYNGR1,whole protein,PROPKA,4.35,-0.6922
+SYNGR1,whole protein,PROPKA,4.4,-1.1065
+SYNGR1,whole protein,PROPKA,4.45,-1.515
+SYNGR1,whole protein,PROPKA,4.5,-1.9163
+SYNGR1,whole protein,PROPKA,4.55,-2.3095
+SYNGR1,whole protein,PROPKA,4.6,-2.6934
+SYNGR1,whole protein,PROPKA,4.65,-3.0671
+SYNGR1,whole protein,PROPKA,4.7,-3.4295
+SYNGR1,whole protein,PROPKA,4.75,-3.78
+SYNGR1,whole protein,PROPKA,4.8,-4.1176
+SYNGR1,whole protein,PROPKA,4.85,-4.4419
+SYNGR1,whole protein,PROPKA,4.9,-4.7524
+SYNGR1,whole protein,PROPKA,4.95,-5.0486
+SYNGR1,whole protein,PROPKA,5.0,-5.3305
+SYNGR1,whole protein,PROPKA,5.05,-5.5978
+SYNGR1,whole protein,PROPKA,5.1,-5.8507
+SYNGR1,whole protein,PROPKA,5.15,-6.0893
+SYNGR1,whole protein,PROPKA,5.2,-6.3138
+SYNGR1,whole protein,PROPKA,5.25,-6.5247
+SYNGR1,whole protein,PROPKA,5.3,-6.7223
+SYNGR1,whole protein,PROPKA,5.35,-6.9071
+SYNGR1,whole protein,PROPKA,5.4,-7.0796
+SYNGR1,whole protein,PROPKA,5.45,-7.2403
+SYNGR1,whole protein,PROPKA,5.5,-7.3897
+SYNGR1,whole protein,PROPKA,5.55,-7.5285
+SYNGR1,whole protein,PROPKA,5.6,-7.6572
+SYNGR1,whole protein,PROPKA,5.65,-7.7762
+SYNGR1,whole protein,PROPKA,5.7,-7.8863
+SYNGR1,whole protein,PROPKA,5.75,-7.9877
+SYNGR1,whole protein,PROPKA,5.8,-8.0811
+SYNGR1,whole protein,PROPKA,5.85,-8.167
+SYNGR1,whole protein,PROPKA,5.9,-8.2458
+SYNGR1,whole protein,PROPKA,5.95,-8.318
+SYNGR1,whole protein,PROPKA,6.0,-8.384
+SYNGR1,whole protein,PROPKA,6.05,-8.4443
+SYNGR1,whole protein,PROPKA,6.1,-8.4993
+SYNGR1,whole protein,PROPKA,6.15,-8.5493
+SYNGR1,whole protein,PROPKA,6.2,-8.5948
+SYNGR1,whole protein,PROPKA,6.25,-8.6361
+SYNGR1,whole protein,PROPKA,6.3,-8.6736
+SYNGR1,whole protein,PROPKA,6.35,-8.7076
+SYNGR1,whole protein,PROPKA,6.4,-8.7383
+SYNGR1,whole protein,PROPKA,6.45,-8.7661
+SYNGR1,whole protein,PROPKA,6.5,-8.7913
+SYNGR1,whole protein,PROPKA,6.55,-8.814
+SYNGR1,whole protein,PROPKA,6.6,-8.8346
+SYNGR1,whole protein,PROPKA,6.65,-8.8532
+SYNGR1,whole protein,PROPKA,6.7,-8.8701
+SYNGR1,whole protein,PROPKA,6.75,-8.8854
+SYNGR1,whole protein,PROPKA,6.8,-8.8993
+SYNGR1,whole protein,PROPKA,6.85,-8.912
+SYNGR1,whole protein,PROPKA,6.9,-8.9236
+SYNGR1,whole protein,PROPKA,6.95,-8.9343
+SYNGR1,whole protein,PROPKA,7.0,-8.9441
+SYNGR1,whole protein,PROPKA,7.05,-8.9532
+SYNGR1,whole protein,PROPKA,7.1,-8.9617
+SYNGR1,whole protein,PROPKA,7.15,-8.9698
+SYNGR1,whole protein,PROPKA,7.2,-8.9775
+SYNGR1,whole protein,PROPKA,7.25,-8.9849
+SYNGR1,whole protein,PROPKA,7.3,-8.9921
+SYNGR1,whole protein,PROPKA,7.35,-8.9992
+SYNGR1,whole protein,PROPKA,7.4,-9.0063
+SYNGR1,whole protein,PROPKA,7.45,-9.0135
+SYNGR1,whole protein,PROPKA,7.5,-9.0208
+SYNGR1,whole protein,PROPKA,7.55,-9.0285
+SYNGR1,whole protein,PROPKA,7.6,-9.0365
+SYNGR1,whole protein,PROPKA,7.65,-9.045
+SYNGR1,whole protein,PROPKA,7.7,-9.0541
+SYNGR1,whole protein,PROPKA,7.75,-9.0638
+SYNGR1,whole protein,PROPKA,7.8,-9.0744
+SYNGR1,whole protein,PROPKA,7.85,-9.086
+SYNGR1,whole protein,PROPKA,7.9,-9.0987
+SYNGR1,whole protein,PROPKA,7.95,-9.1126
+SYNGR1,whole protein,PROPKA,8.0,-9.128
+SYNGR1,whole protein,model pKa,4.0,2.854
+SYNGR1,whole protein,model pKa,4.05,2.3443
+SYNGR1,whole protein,model pKa,4.1,1.8362
+SYNGR1,whole protein,model pKa,4.15,1.3314
+SYNGR1,whole protein,model pKa,4.2,0.8319
+SYNGR1,whole protein,model pKa,4.25,0.3394
+SYNGR1,whole protein,model pKa,4.3,-0.1446
+SYNGR1,whole protein,model pKa,4.35,-0.6186
+SYNGR1,whole protein,model pKa,4.4,-1.081
+SYNGR1,whole protein,model pKa,4.45,-1.5306
+SYNGR1,whole protein,model pKa,4.5,-1.9662
+SYNGR1,whole protein,model pKa,4.55,-2.3867
+SYNGR1,whole protein,model pKa,4.6,-2.7911
+SYNGR1,whole protein,model pKa,4.65,-3.1786
+SYNGR1,whole protein,model pKa,4.7,-3.5484
+SYNGR1,whole protein,model pKa,4.75,-3.9002
+SYNGR1,whole protein,model pKa,4.8,-4.2335
+SYNGR1,whole protein,model pKa,4.85,-4.5482
+SYNGR1,whole protein,model pKa,4.9,-4.8442
+SYNGR1,whole protein,model pKa,4.95,-5.1218
+SYNGR1,whole protein,model pKa,5.0,-5.3812
+SYNGR1,whole protein,model pKa,5.05,-5.6229
+SYNGR1,whole protein,model pKa,5.1,-5.8475
+SYNGR1,whole protein,model pKa,5.15,-6.0557
+SYNGR1,whole protein,model pKa,5.2,-6.2483
+SYNGR1,whole protein,model pKa,5.25,-6.426
+SYNGR1,whole protein,model pKa,5.3,-6.5899
+SYNGR1,whole protein,model pKa,5.35,-6.7408
+SYNGR1,whole protein,model pKa,5.4,-6.8797
+SYNGR1,whole protein,model pKa,5.45,-7.0075
+SYNGR1,whole protein,model pKa,5.5,-7.1251
+SYNGR1,whole protein,model pKa,5.55,-7.2334
+SYNGR1,whole protein,model pKa,5.6,-7.3334
+SYNGR1,whole protein,model pKa,5.65,-7.4258
+SYNGR1,whole protein,model pKa,5.7,-7.5115
+SYNGR1,whole protein,model pKa,5.75,-7.5912
+SYNGR1,whole protein,model pKa,5.8,-7.6655
+SYNGR1,whole protein,model pKa,5.85,-7.7352
+SYNGR1,whole protein,model pKa,5.9,-7.8008
+SYNGR1,whole protein,model pKa,5.95,-7.8629
+SYNGR1,whole protein,model pKa,6.0,-7.9219
+SYNGR1,whole protein,model pKa,6.05,-7.9782
+SYNGR1,whole protein,model pKa,6.1,-8.0323
+SYNGR1,whole protein,model pKa,6.15,-8.0843
+SYNGR1,whole protein,model pKa,6.2,-8.1346
+SYNGR1,whole protein,model pKa,6.25,-8.1834
+SYNGR1,whole protein,model pKa,6.3,-8.2308
+SYNGR1,whole protein,model pKa,6.35,-8.2769
+SYNGR1,whole protein,model pKa,6.4,-8.3218
+SYNGR1,whole protein,model pKa,6.45,-8.3655
+SYNGR1,whole protein,model pKa,6.5,-8.408
+SYNGR1,whole protein,model pKa,6.55,-8.4494
+SYNGR1,whole protein,model pKa,6.6,-8.4895
+SYNGR1,whole protein,model pKa,6.65,-8.5284
+SYNGR1,whole protein,model pKa,6.7,-8.566
+SYNGR1,whole protein,model pKa,6.75,-8.6023
+SYNGR1,whole protein,model pKa,6.8,-8.6372
+SYNGR1,whole protein,model pKa,6.85,-8.6708
+SYNGR1,whole protein,model pKa,6.9,-8.703
+SYNGR1,whole protein,model pKa,6.95,-8.7339
+SYNGR1,whole protein,model pKa,7.0,-8.7635
+SYNGR1,whole protein,model pKa,7.05,-8.7919
+SYNGR1,whole protein,model pKa,7.1,-8.8192
+SYNGR1,whole protein,model pKa,7.15,-8.8455
+SYNGR1,whole protein,model pKa,7.2,-8.8708
+SYNGR1,whole protein,model pKa,7.25,-8.8955
+SYNGR1,whole protein,model pKa,7.3,-8.9195
+SYNGR1,whole protein,model pKa,7.35,-8.9431
+SYNGR1,whole protein,model pKa,7.4,-8.9664
+SYNGR1,whole protein,model pKa,7.45,-8.9898
+SYNGR1,whole protein,model pKa,7.5,-9.0133
+SYNGR1,whole protein,model pKa,7.55,-9.0372
+SYNGR1,whole protein,model pKa,7.6,-9.0618
+SYNGR1,whole protein,model pKa,7.65,-9.0873
+SYNGR1,whole protein,model pKa,7.7,-9.1139
+SYNGR1,whole protein,model pKa,7.75,-9.142
+SYNGR1,whole protein,model pKa,7.8,-9.1719
+SYNGR1,whole protein,model pKa,7.85,-9.2038
+SYNGR1,whole protein,model pKa,7.9,-9.2381
+SYNGR1,whole protein,model pKa,7.95,-9.2752
+SYNGR1,whole protein,model pKa,8.0,-9.3155
+SYNGR2,luminal face,PROPKA,4.0,2.9333
+SYNGR2,luminal face,PROPKA,4.05,2.7996
+SYNGR2,luminal face,PROPKA,4.1,2.6665
+SYNGR2,luminal face,PROPKA,4.15,2.5344
+SYNGR2,luminal face,PROPKA,4.2,2.4038
+SYNGR2,luminal face,PROPKA,4.25,2.2749
+SYNGR2,luminal face,PROPKA,4.3,2.1481
+SYNGR2,luminal face,PROPKA,4.35,2.0237
+SYNGR2,luminal face,PROPKA,4.4,1.9019
+SYNGR2,luminal face,PROPKA,4.45,1.7832
+SYNGR2,luminal face,PROPKA,4.5,1.6677
+SYNGR2,luminal face,PROPKA,4.55,1.5557
+SYNGR2,luminal face,PROPKA,4.6,1.4475
+SYNGR2,luminal face,PROPKA,4.65,1.3432
+SYNGR2,luminal face,PROPKA,4.7,1.243
+SYNGR2,luminal face,PROPKA,4.75,1.1471
+SYNGR2,luminal face,PROPKA,4.8,1.0556
+SYNGR2,luminal face,PROPKA,4.85,0.9686
+SYNGR2,luminal face,PROPKA,4.9,0.8861
+SYNGR2,luminal face,PROPKA,4.95,0.8081
+SYNGR2,luminal face,PROPKA,5.0,0.7346
+SYNGR2,luminal face,PROPKA,5.05,0.6654
+SYNGR2,luminal face,PROPKA,5.1,0.6005
+SYNGR2,luminal face,PROPKA,5.15,0.5396
+SYNGR2,luminal face,PROPKA,5.2,0.4827
+SYNGR2,luminal face,PROPKA,5.25,0.4294
+SYNGR2,luminal face,PROPKA,5.3,0.3795
+SYNGR2,luminal face,PROPKA,5.35,0.3329
+SYNGR2,luminal face,PROPKA,5.4,0.2891
+SYNGR2,luminal face,PROPKA,5.45,0.248
+SYNGR2,luminal face,PROPKA,5.5,0.2092
+SYNGR2,luminal face,PROPKA,5.55,0.1725
+SYNGR2,luminal face,PROPKA,5.6,0.1377
+SYNGR2,luminal face,PROPKA,5.65,0.1043
+SYNGR2,luminal face,PROPKA,5.7,0.0723
+SYNGR2,luminal face,PROPKA,5.75,0.0412
+SYNGR2,luminal face,PROPKA,5.8,0.011
+SYNGR2,luminal face,PROPKA,5.85,-0.0187
+SYNGR2,luminal face,PROPKA,5.9,-0.048
+SYNGR2,luminal face,PROPKA,5.95,-0.0772
+SYNGR2,luminal face,PROPKA,6.0,-0.1063
+SYNGR2,luminal face,PROPKA,6.05,-0.1356
+SYNGR2,luminal face,PROPKA,6.1,-0.1651
+SYNGR2,luminal face,PROPKA,6.15,-0.1949
+SYNGR2,luminal face,PROPKA,6.2,-0.2251
+SYNGR2,luminal face,PROPKA,6.25,-0.2557
+SYNGR2,luminal face,PROPKA,6.3,-0.2868
+SYNGR2,luminal face,PROPKA,6.35,-0.3182
+SYNGR2,luminal face,PROPKA,6.4,-0.3499
+SYNGR2,luminal face,PROPKA,6.45,-0.3819
+SYNGR2,luminal face,PROPKA,6.5,-0.414
+SYNGR2,luminal face,PROPKA,6.55,-0.4461
+SYNGR2,luminal face,PROPKA,6.6,-0.4781
+SYNGR2,luminal face,PROPKA,6.65,-0.5098
+SYNGR2,luminal face,PROPKA,6.7,-0.5411
+SYNGR2,luminal face,PROPKA,6.75,-0.5718
+SYNGR2,luminal face,PROPKA,6.8,-0.6017
+SYNGR2,luminal face,PROPKA,6.85,-0.6308
+SYNGR2,luminal face,PROPKA,6.9,-0.659
+SYNGR2,luminal face,PROPKA,6.95,-0.686
+SYNGR2,luminal face,PROPKA,7.0,-0.7119
+SYNGR2,luminal face,PROPKA,7.05,-0.7366
+SYNGR2,luminal face,PROPKA,7.1,-0.7601
+SYNGR2,luminal face,PROPKA,7.15,-0.7823
+SYNGR2,luminal face,PROPKA,7.2,-0.8032
+SYNGR2,luminal face,PROPKA,7.25,-0.823
+SYNGR2,luminal face,PROPKA,7.3,-0.8416
+SYNGR2,luminal face,PROPKA,7.35,-0.859
+SYNGR2,luminal face,PROPKA,7.4,-0.8754
+SYNGR2,luminal face,PROPKA,7.45,-0.8908
+SYNGR2,luminal face,PROPKA,7.5,-0.9053
+SYNGR2,luminal face,PROPKA,7.55,-0.919
+SYNGR2,luminal face,PROPKA,7.6,-0.9321
+SYNGR2,luminal face,PROPKA,7.65,-0.9445
+SYNGR2,luminal face,PROPKA,7.7,-0.9564
+SYNGR2,luminal face,PROPKA,7.75,-0.968
+SYNGR2,luminal face,PROPKA,7.8,-0.9792
+SYNGR2,luminal face,PROPKA,7.85,-0.9903
+SYNGR2,luminal face,PROPKA,7.9,-1.0014
+SYNGR2,luminal face,PROPKA,7.95,-1.0125
+SYNGR2,luminal face,PROPKA,8.0,-1.0239
+SYNGR2,luminal face,model pKa,4.0,3.4367
+SYNGR2,luminal face,model pKa,4.05,3.2906
+SYNGR2,luminal face,model pKa,4.1,3.1433
+SYNGR2,luminal face,model pKa,4.15,2.9955
+SYNGR2,luminal face,model pKa,4.2,2.8476
+SYNGR2,luminal face,model pKa,4.25,2.7002
+SYNGR2,luminal face,model pKa,4.3,2.5539
+SYNGR2,luminal face,model pKa,4.35,2.409
+SYNGR2,luminal face,model pKa,4.4,2.2663
+SYNGR2,luminal face,model pKa,4.45,2.1261
+SYNGR2,luminal face,model pKa,4.5,1.989
+SYNGR2,luminal face,model pKa,4.55,1.8555
+SYNGR2,luminal face,model pKa,4.6,1.726
+SYNGR2,luminal face,model pKa,4.65,1.6008
+SYNGR2,luminal face,model pKa,4.7,1.4803
+SYNGR2,luminal face,model pKa,4.75,1.3648
+SYNGR2,luminal face,model pKa,4.8,1.2546
+SYNGR2,luminal face,model pKa,4.85,1.1497
+SYNGR2,luminal face,model pKa,4.9,1.0503
+SYNGR2,luminal face,model pKa,4.95,0.9564
+SYNGR2,luminal face,model pKa,5.0,0.8679
+SYNGR2,luminal face,model pKa,5.05,0.7848
+SYNGR2,luminal face,model pKa,5.1,0.7069
+SYNGR2,luminal face,model pKa,5.15,0.6339
+SYNGR2,luminal face,model pKa,5.2,0.5658
+SYNGR2,luminal face,model pKa,5.25,0.5021
+SYNGR2,luminal face,model pKa,5.3,0.4425
+SYNGR2,luminal face,model pKa,5.35,0.3869
+SYNGR2,luminal face,model pKa,5.4,0.3348
+SYNGR2,luminal face,model pKa,5.45,0.2858
+SYNGR2,luminal face,model pKa,5.5,0.2397
+SYNGR2,luminal face,model pKa,5.55,0.1962
+SYNGR2,luminal face,model pKa,5.6,0.1548
+SYNGR2,luminal face,model pKa,5.65,0.1153
+SYNGR2,luminal face,model pKa,5.7,0.0773
+SYNGR2,luminal face,model pKa,5.75,0.0406
+SYNGR2,luminal face,model pKa,5.8,0.005
+SYNGR2,luminal face,model pKa,5.85,-0.0299
+SYNGR2,luminal face,model pKa,5.9,-0.0642
+SYNGR2,luminal face,model pKa,5.95,-0.0982
+SYNGR2,luminal face,model pKa,6.0,-0.1319
+SYNGR2,luminal face,model pKa,6.05,-0.1656
+SYNGR2,luminal face,model pKa,6.1,-0.1994
+SYNGR2,luminal face,model pKa,6.15,-0.2332
+SYNGR2,luminal face,model pKa,6.2,-0.2672
+SYNGR2,luminal face,model pKa,6.25,-0.3013
+SYNGR2,luminal face,model pKa,6.3,-0.3355
+SYNGR2,luminal face,model pKa,6.35,-0.3698
+SYNGR2,luminal face,model pKa,6.4,-0.4041
+SYNGR2,luminal face,model pKa,6.45,-0.4382
+SYNGR2,luminal face,model pKa,6.5,-0.4721
+SYNGR2,luminal face,model pKa,6.55,-0.5056
+SYNGR2,luminal face,model pKa,6.6,-0.5387
+SYNGR2,luminal face,model pKa,6.65,-0.5711
+SYNGR2,luminal face,model pKa,6.7,-0.6029
+SYNGR2,luminal face,model pKa,6.75,-0.6337
+SYNGR2,luminal face,model pKa,6.8,-0.6636
+SYNGR2,luminal face,model pKa,6.85,-0.6926
+SYNGR2,luminal face,model pKa,6.9,-0.7204
+SYNGR2,luminal face,model pKa,6.95,-0.7472
+SYNGR2,luminal face,model pKa,7.0,-0.7728
+SYNGR2,luminal face,model pKa,7.05,-0.7974
+SYNGR2,luminal face,model pKa,7.1,-0.8209
+SYNGR2,luminal face,model pKa,7.15,-0.8434
+SYNGR2,luminal face,model pKa,7.2,-0.865
+SYNGR2,luminal face,model pKa,7.25,-0.8858
+SYNGR2,luminal face,model pKa,7.3,-0.9059
+SYNGR2,luminal face,model pKa,7.35,-0.9253
+SYNGR2,luminal face,model pKa,7.4,-0.9443
+SYNGR2,luminal face,model pKa,7.45,-0.963
+SYNGR2,luminal face,model pKa,7.5,-0.9814
+SYNGR2,luminal face,model pKa,7.55,-0.9999
+SYNGR2,luminal face,model pKa,7.6,-1.0185
+SYNGR2,luminal face,model pKa,7.65,-1.0375
+SYNGR2,luminal face,model pKa,7.7,-1.057
+SYNGR2,luminal face,model pKa,7.75,-1.0772
+SYNGR2,luminal face,model pKa,7.8,-1.0983
+SYNGR2,luminal face,model pKa,7.85,-1.1205
+SYNGR2,luminal face,model pKa,7.9,-1.1441
+SYNGR2,luminal face,model pKa,7.95,-1.1692
+SYNGR2,luminal face,model pKa,8.0,-1.196
+SYNGR2,cytosolic face,PROPKA,4.0,4.3515
+SYNGR2,cytosolic face,PROPKA,4.05,4.1955
+SYNGR2,cytosolic face,PROPKA,4.1,4.042
+SYNGR2,cytosolic face,PROPKA,4.15,3.8917
+SYNGR2,cytosolic face,PROPKA,4.2,3.745
+SYNGR2,cytosolic face,PROPKA,4.25,3.6027
+SYNGR2,cytosolic face,PROPKA,4.3,3.4652
+SYNGR2,cytosolic face,PROPKA,4.35,3.3327
+SYNGR2,cytosolic face,PROPKA,4.4,3.2056
+SYNGR2,cytosolic face,PROPKA,4.45,3.0841
+SYNGR2,cytosolic face,PROPKA,4.5,2.968
+SYNGR2,cytosolic face,PROPKA,4.55,2.8575
+SYNGR2,cytosolic face,PROPKA,4.6,2.7525
+SYNGR2,cytosolic face,PROPKA,4.65,2.6526
+SYNGR2,cytosolic face,PROPKA,4.7,2.5578
+SYNGR2,cytosolic face,PROPKA,4.75,2.4678
+SYNGR2,cytosolic face,PROPKA,4.8,2.3822
+SYNGR2,cytosolic face,PROPKA,4.85,2.3009
+SYNGR2,cytosolic face,PROPKA,4.9,2.2236
+SYNGR2,cytosolic face,PROPKA,4.95,2.1499
+SYNGR2,cytosolic face,PROPKA,5.0,2.0796
+SYNGR2,cytosolic face,PROPKA,5.05,2.0124
+SYNGR2,cytosolic face,PROPKA,5.1,1.9483
+SYNGR2,cytosolic face,PROPKA,5.15,1.887
+SYNGR2,cytosolic face,PROPKA,5.2,1.8284
+SYNGR2,cytosolic face,PROPKA,5.25,1.7724
+SYNGR2,cytosolic face,PROPKA,5.3,1.7188
+SYNGR2,cytosolic face,PROPKA,5.35,1.6678
+SYNGR2,cytosolic face,PROPKA,5.4,1.6191
+SYNGR2,cytosolic face,PROPKA,5.45,1.5728
+SYNGR2,cytosolic face,PROPKA,5.5,1.5288
+SYNGR2,cytosolic face,PROPKA,5.55,1.4872
+SYNGR2,cytosolic face,PROPKA,5.6,1.448
+SYNGR2,cytosolic face,PROPKA,5.65,1.411
+SYNGR2,cytosolic face,PROPKA,5.7,1.3763
+SYNGR2,cytosolic face,PROPKA,5.75,1.3439
+SYNGR2,cytosolic face,PROPKA,5.8,1.3136
+SYNGR2,cytosolic face,PROPKA,5.85,1.2855
+SYNGR2,cytosolic face,PROPKA,5.9,1.2594
+SYNGR2,cytosolic face,PROPKA,5.95,1.2353
+SYNGR2,cytosolic face,PROPKA,6.0,1.2131
+SYNGR2,cytosolic face,PROPKA,6.05,1.1927
+SYNGR2,cytosolic face,PROPKA,6.1,1.174
+SYNGR2,cytosolic face,PROPKA,6.15,1.1569
+SYNGR2,cytosolic face,PROPKA,6.2,1.1413
+SYNGR2,cytosolic face,PROPKA,6.25,1.1271
+SYNGR2,cytosolic face,PROPKA,6.3,1.1141
+SYNGR2,cytosolic face,PROPKA,6.35,1.1024
+SYNGR2,cytosolic face,PROPKA,6.4,1.0917
+SYNGR2,cytosolic face,PROPKA,6.45,1.0821
+SYNGR2,cytosolic face,PROPKA,6.5,1.0733
+SYNGR2,cytosolic face,PROPKA,6.55,1.0654
+SYNGR2,cytosolic face,PROPKA,6.6,1.0582
+SYNGR2,cytosolic face,PROPKA,6.65,1.0517
+SYNGR2,cytosolic face,PROPKA,6.7,1.0459
+SYNGR2,cytosolic face,PROPKA,6.75,1.0405
+SYNGR2,cytosolic face,PROPKA,6.8,1.0357
+SYNGR2,cytosolic face,PROPKA,6.85,1.0313
+SYNGR2,cytosolic face,PROPKA,6.9,1.0273
+SYNGR2,cytosolic face,PROPKA,6.95,1.0236
+SYNGR2,cytosolic face,PROPKA,7.0,1.0202
+SYNGR2,cytosolic face,PROPKA,7.05,1.0171
+SYNGR2,cytosolic face,PROPKA,7.1,1.0142
+SYNGR2,cytosolic face,PROPKA,7.15,1.0114
+SYNGR2,cytosolic face,PROPKA,7.2,1.0088
+SYNGR2,cytosolic face,PROPKA,7.25,1.0064
+SYNGR2,cytosolic face,PROPKA,7.3,1.004
+SYNGR2,cytosolic face,PROPKA,7.35,1.0016
+SYNGR2,cytosolic face,PROPKA,7.4,0.9993
+SYNGR2,cytosolic face,PROPKA,7.45,0.9969
+SYNGR2,cytosolic face,PROPKA,7.5,0.9945
+SYNGR2,cytosolic face,PROPKA,7.55,0.9921
+SYNGR2,cytosolic face,PROPKA,7.6,0.9895
+SYNGR2,cytosolic face,PROPKA,7.65,0.9868
+SYNGR2,cytosolic face,PROPKA,7.7,0.9839
+SYNGR2,cytosolic face,PROPKA,7.75,0.9808
+SYNGR2,cytosolic face,PROPKA,7.8,0.9775
+SYNGR2,cytosolic face,PROPKA,7.85,0.9738
+SYNGR2,cytosolic face,PROPKA,7.9,0.9698
+SYNGR2,cytosolic face,PROPKA,7.95,0.9655
+SYNGR2,cytosolic face,PROPKA,8.0,0.9606
+SYNGR2,cytosolic face,model pKa,4.0,4.0809
+SYNGR2,cytosolic face,model pKa,4.05,3.8977
+SYNGR2,cytosolic face,model pKa,4.1,3.7184
+SYNGR2,cytosolic face,model pKa,4.15,3.5438
+SYNGR2,cytosolic face,model pKa,4.2,3.3746
+SYNGR2,cytosolic face,model pKa,4.25,3.2114
+SYNGR2,cytosolic face,model pKa,4.3,3.0546
+SYNGR2,cytosolic face,model pKa,4.35,2.9047
+SYNGR2,cytosolic face,model pKa,4.4,2.7618
+SYNGR2,cytosolic face,model pKa,4.45,2.6262
+SYNGR2,cytosolic face,model pKa,4.5,2.498
+SYNGR2,cytosolic face,model pKa,4.55,2.3771
+SYNGR2,cytosolic face,model pKa,4.6,2.2635
+SYNGR2,cytosolic face,model pKa,4.65,2.1571
+SYNGR2,cytosolic face,model pKa,4.7,2.0577
+SYNGR2,cytosolic face,model pKa,4.75,1.9651
+SYNGR2,cytosolic face,model pKa,4.8,1.8792
+SYNGR2,cytosolic face,model pKa,4.85,1.7996
+SYNGR2,cytosolic face,model pKa,4.9,1.7261
+SYNGR2,cytosolic face,model pKa,4.95,1.6584
+SYNGR2,cytosolic face,model pKa,5.0,1.5962
+SYNGR2,cytosolic face,model pKa,5.05,1.5391
+SYNGR2,cytosolic face,model pKa,5.1,1.4869
+SYNGR2,cytosolic face,model pKa,5.15,1.4392
+SYNGR2,cytosolic face,model pKa,5.2,1.3958
+SYNGR2,cytosolic face,model pKa,5.25,1.3563
+SYNGR2,cytosolic face,model pKa,5.3,1.3204
+SYNGR2,cytosolic face,model pKa,5.35,1.2879
+SYNGR2,cytosolic face,model pKa,5.4,1.2584
+SYNGR2,cytosolic face,model pKa,5.45,1.2318
+SYNGR2,cytosolic face,model pKa,5.5,1.2078
+SYNGR2,cytosolic face,model pKa,5.55,1.1861
+SYNGR2,cytosolic face,model pKa,5.6,1.1666
+SYNGR2,cytosolic face,model pKa,5.65,1.149
+SYNGR2,cytosolic face,model pKa,5.7,1.1331
+SYNGR2,cytosolic face,model pKa,5.75,1.1189
+SYNGR2,cytosolic face,model pKa,5.8,1.1061
+SYNGR2,cytosolic face,model pKa,5.85,1.0946
+SYNGR2,cytosolic face,model pKa,5.9,1.0843
+SYNGR2,cytosolic face,model pKa,5.95,1.075
+SYNGR2,cytosolic face,model pKa,6.0,1.0667
+SYNGR2,cytosolic face,model pKa,6.05,1.0592
+SYNGR2,cytosolic face,model pKa,6.1,1.0524
+SYNGR2,cytosolic face,model pKa,6.15,1.0463
+SYNGR2,cytosolic face,model pKa,6.2,1.0408
+SYNGR2,cytosolic face,model pKa,6.25,1.0359
+SYNGR2,cytosolic face,model pKa,6.3,1.0313
+SYNGR2,cytosolic face,model pKa,6.35,1.0272
+SYNGR2,cytosolic face,model pKa,6.4,1.0235
+SYNGR2,cytosolic face,model pKa,6.45,1.02
+SYNGR2,cytosolic face,model pKa,6.5,1.0168
+SYNGR2,cytosolic face,model pKa,6.55,1.0138
+SYNGR2,cytosolic face,model pKa,6.6,1.011
+SYNGR2,cytosolic face,model pKa,6.65,1.0084
+SYNGR2,cytosolic face,model pKa,6.7,1.0058
+SYNGR2,cytosolic face,model pKa,6.75,1.0034
+SYNGR2,cytosolic face,model pKa,6.8,1.0009
+SYNGR2,cytosolic face,model pKa,6.85,0.9985
+SYNGR2,cytosolic face,model pKa,6.9,0.9961
+SYNGR2,cytosolic face,model pKa,6.95,0.9936
+SYNGR2,cytosolic face,model pKa,7.0,0.9911
+SYNGR2,cytosolic face,model pKa,7.05,0.9884
+SYNGR2,cytosolic face,model pKa,7.1,0.9856
+SYNGR2,cytosolic face,model pKa,7.15,0.9826
+SYNGR2,cytosolic face,model pKa,7.2,0.9793
+SYNGR2,cytosolic face,model pKa,7.25,0.9758
+SYNGR2,cytosolic face,model pKa,7.3,0.972
+SYNGR2,cytosolic face,model pKa,7.35,0.9679
+SYNGR2,cytosolic face,model pKa,7.4,0.9633
+SYNGR2,cytosolic face,model pKa,7.45,0.9583
+SYNGR2,cytosolic face,model pKa,7.5,0.9527
+SYNGR2,cytosolic face,model pKa,7.55,0.9466
+SYNGR2,cytosolic face,model pKa,7.6,0.9398
+SYNGR2,cytosolic face,model pKa,7.65,0.9323
+SYNGR2,cytosolic face,model pKa,7.7,0.9239
+SYNGR2,cytosolic face,model pKa,7.75,0.9146
+SYNGR2,cytosolic face,model pKa,7.8,0.9043
+SYNGR2,cytosolic face,model pKa,7.85,0.8929
+SYNGR2,cytosolic face,model pKa,7.9,0.8802
+SYNGR2,cytosolic face,model pKa,7.95,0.8662
+SYNGR2,cytosolic face,model pKa,8.0,0.8507
+SYNGR2,cytosolic C-terminal tail,PROPKA,4.0,-3.0852
+SYNGR2,cytosolic C-terminal tail,PROPKA,4.05,-3.2207
+SYNGR2,cytosolic C-terminal tail,PROPKA,4.1,-3.3553
+SYNGR2,cytosolic C-terminal tail,PROPKA,4.15,-3.4886
+SYNGR2,cytosolic C-terminal tail,PROPKA,4.2,-3.6203
+SYNGR2,cytosolic C-terminal tail,PROPKA,4.25,-3.75
+SYNGR2,cytosolic C-terminal tail,PROPKA,4.3,-3.8774
+SYNGR2,cytosolic C-terminal tail,PROPKA,4.35,-4.0021
+SYNGR2,cytosolic C-terminal tail,PROPKA,4.4,-4.1238
+SYNGR2,cytosolic C-terminal tail,PROPKA,4.45,-4.2423
+SYNGR2,cytosolic C-terminal tail,PROPKA,4.5,-4.3571
+SYNGR2,cytosolic C-terminal tail,PROPKA,4.55,-4.4682
+SYNGR2,cytosolic C-terminal tail,PROPKA,4.6,-4.5751
+SYNGR2,cytosolic C-terminal tail,PROPKA,4.65,-4.6778
+SYNGR2,cytosolic C-terminal tail,PROPKA,4.7,-4.776
+SYNGR2,cytosolic C-terminal tail,PROPKA,4.75,-4.8696
+SYNGR2,cytosolic C-terminal tail,PROPKA,4.8,-4.9585
+SYNGR2,cytosolic C-terminal tail,PROPKA,4.85,-5.0425
+SYNGR2,cytosolic C-terminal tail,PROPKA,4.9,-5.1217
+SYNGR2,cytosolic C-terminal tail,PROPKA,4.95,-5.1961
+SYNGR2,cytosolic C-terminal tail,PROPKA,5.0,-5.2656
+SYNGR2,cytosolic C-terminal tail,PROPKA,5.05,-5.3305
+SYNGR2,cytosolic C-terminal tail,PROPKA,5.1,-5.3907
+SYNGR2,cytosolic C-terminal tail,PROPKA,5.15,-5.4465
+SYNGR2,cytosolic C-terminal tail,PROPKA,5.2,-5.4981
+SYNGR2,cytosolic C-terminal tail,PROPKA,5.25,-5.5455
+SYNGR2,cytosolic C-terminal tail,PROPKA,5.3,-5.589
+SYNGR2,cytosolic C-terminal tail,PROPKA,5.35,-5.6289
+SYNGR2,cytosolic C-terminal tail,PROPKA,5.4,-5.6653
+SYNGR2,cytosolic C-terminal tail,PROPKA,5.45,-5.6985
+SYNGR2,cytosolic C-terminal tail,PROPKA,5.5,-5.7287
+SYNGR2,cytosolic C-terminal tail,PROPKA,5.55,-5.7561
+SYNGR2,cytosolic C-terminal tail,PROPKA,5.6,-5.7809
+SYNGR2,cytosolic C-terminal tail,PROPKA,5.65,-5.8034
+SYNGR2,cytosolic C-terminal tail,PROPKA,5.7,-5.8237
+SYNGR2,cytosolic C-terminal tail,PROPKA,5.75,-5.842
+SYNGR2,cytosolic C-terminal tail,PROPKA,5.8,-5.8585
+SYNGR2,cytosolic C-terminal tail,PROPKA,5.85,-5.8734
+SYNGR2,cytosolic C-terminal tail,PROPKA,5.9,-5.8868
+SYNGR2,cytosolic C-terminal tail,PROPKA,5.95,-5.8988
+SYNGR2,cytosolic C-terminal tail,PROPKA,6.0,-5.9096
+SYNGR2,cytosolic C-terminal tail,PROPKA,6.05,-5.9193
+SYNGR2,cytosolic C-terminal tail,PROPKA,6.1,-5.928
+SYNGR2,cytosolic C-terminal tail,PROPKA,6.15,-5.9358
+SYNGR2,cytosolic C-terminal tail,PROPKA,6.2,-5.9428
+SYNGR2,cytosolic C-terminal tail,PROPKA,6.25,-5.9491
+SYNGR2,cytosolic C-terminal tail,PROPKA,6.3,-5.9548
+SYNGR2,cytosolic C-terminal tail,PROPKA,6.35,-5.9599
+SYNGR2,cytosolic C-terminal tail,PROPKA,6.4,-5.9645
+SYNGR2,cytosolic C-terminal tail,PROPKA,6.45,-5.9686
+SYNGR2,cytosolic C-terminal tail,PROPKA,6.5,-5.9723
+SYNGR2,cytosolic C-terminal tail,PROPKA,6.55,-5.9756
+SYNGR2,cytosolic C-terminal tail,PROPKA,6.6,-5.9787
+SYNGR2,cytosolic C-terminal tail,PROPKA,6.65,-5.9814
+SYNGR2,cytosolic C-terminal tail,PROPKA,6.7,-5.984
+SYNGR2,cytosolic C-terminal tail,PROPKA,6.75,-5.9863
+SYNGR2,cytosolic C-terminal tail,PROPKA,6.8,-5.9884
+SYNGR2,cytosolic C-terminal tail,PROPKA,6.85,-5.9904
+SYNGR2,cytosolic C-terminal tail,PROPKA,6.9,-5.9922
+SYNGR2,cytosolic C-terminal tail,PROPKA,6.95,-5.994
+SYNGR2,cytosolic C-terminal tail,PROPKA,7.0,-5.9957
+SYNGR2,cytosolic C-terminal tail,PROPKA,7.05,-5.9973
+SYNGR2,cytosolic C-terminal tail,PROPKA,7.1,-5.9989
+SYNGR2,cytosolic C-terminal tail,PROPKA,7.15,-6.0005
+SYNGR2,cytosolic C-terminal tail,PROPKA,7.2,-6.002
+SYNGR2,cytosolic C-terminal tail,PROPKA,7.25,-6.0036
+SYNGR2,cytosolic C-terminal tail,PROPKA,7.3,-6.0053
+SYNGR2,cytosolic C-terminal tail,PROPKA,7.35,-6.007
+SYNGR2,cytosolic C-terminal tail,PROPKA,7.4,-6.0088
+SYNGR2,cytosolic C-terminal tail,PROPKA,7.45,-6.0108
+SYNGR2,cytosolic C-terminal tail,PROPKA,7.5,-6.0128
+SYNGR2,cytosolic C-terminal tail,PROPKA,7.55,-6.0151
+SYNGR2,cytosolic C-terminal tail,PROPKA,7.6,-6.0175
+SYNGR2,cytosolic C-terminal tail,PROPKA,7.65,-6.0202
+SYNGR2,cytosolic C-terminal tail,PROPKA,7.7,-6.0231
+SYNGR2,cytosolic C-terminal tail,PROPKA,7.75,-6.0264
+SYNGR2,cytosolic C-terminal tail,PROPKA,7.8,-6.03
+SYNGR2,cytosolic C-terminal tail,PROPKA,7.85,-6.0339
+SYNGR2,cytosolic C-terminal tail,PROPKA,7.9,-6.0383
+SYNGR2,cytosolic C-terminal tail,PROPKA,7.95,-6.0433
+SYNGR2,cytosolic C-terminal tail,PROPKA,8.0,-6.0487
+SYNGR2,cytosolic C-terminal tail,model pKa,4.0,-3.1831
+SYNGR2,cytosolic C-terminal tail,model pKa,4.05,-3.3202
+SYNGR2,cytosolic C-terminal tail,model pKa,4.1,-3.4561
+SYNGR2,cytosolic C-terminal tail,model pKa,4.15,-3.5904
+SYNGR2,cytosolic C-terminal tail,model pKa,4.2,-3.7226
+SYNGR2,cytosolic C-terminal tail,model pKa,4.25,-3.8524
+SYNGR2,cytosolic C-terminal tail,model pKa,4.3,-3.9794
+SYNGR2,cytosolic C-terminal tail,model pKa,4.35,-4.1033
+SYNGR2,cytosolic C-terminal tail,model pKa,4.4,-4.2238
+SYNGR2,cytosolic C-terminal tail,model pKa,4.45,-4.3405
+SYNGR2,cytosolic C-terminal tail,model pKa,4.5,-4.4533
+SYNGR2,cytosolic C-terminal tail,model pKa,4.55,-4.5618
+SYNGR2,cytosolic C-terminal tail,model pKa,4.6,-4.6659
+SYNGR2,cytosolic C-terminal tail,model pKa,4.65,-4.7654
+SYNGR2,cytosolic C-terminal tail,model pKa,4.7,-4.8602
+SYNGR2,cytosolic C-terminal tail,model pKa,4.75,-4.9501
+SYNGR2,cytosolic C-terminal tail,model pKa,4.8,-5.0351
+SYNGR2,cytosolic C-terminal tail,model pKa,4.85,-5.1151
+SYNGR2,cytosolic C-terminal tail,model pKa,4.9,-5.1902
+SYNGR2,cytosolic C-terminal tail,model pKa,4.95,-5.2605
+SYNGR2,cytosolic C-terminal tail,model pKa,5.0,-5.3259
+SYNGR2,cytosolic C-terminal tail,model pKa,5.05,-5.3867
+SYNGR2,cytosolic C-terminal tail,model pKa,5.1,-5.4429
+SYNGR2,cytosolic C-terminal tail,model pKa,5.15,-5.4949
+SYNGR2,cytosolic C-terminal tail,model pKa,5.2,-5.5427
+SYNGR2,cytosolic C-terminal tail,model pKa,5.25,-5.5865
+SYNGR2,cytosolic C-terminal tail,model pKa,5.3,-5.6267
+SYNGR2,cytosolic C-terminal tail,model pKa,5.35,-5.6633
+SYNGR2,cytosolic C-terminal tail,model pKa,5.4,-5.6967
+SYNGR2,cytosolic C-terminal tail,model pKa,5.45,-5.7271
+SYNGR2,cytosolic C-terminal tail,model pKa,5.5,-5.7547
+SYNGR2,cytosolic C-terminal tail,model pKa,5.55,-5.7797
+SYNGR2,cytosolic C-terminal tail,model pKa,5.6,-5.8023
+SYNGR2,cytosolic C-terminal tail,model pKa,5.65,-5.8227
+SYNGR2,cytosolic C-terminal tail,model pKa,5.7,-5.8411
+SYNGR2,cytosolic C-terminal tail,model pKa,5.75,-5.8578
+SYNGR2,cytosolic C-terminal tail,model pKa,5.8,-5.8727
+SYNGR2,cytosolic C-terminal tail,model pKa,5.85,-5.8862
+SYNGR2,cytosolic C-terminal tail,model pKa,5.9,-5.8983
+SYNGR2,cytosolic C-terminal tail,model pKa,5.95,-5.9091
+SYNGR2,cytosolic C-terminal tail,model pKa,6.0,-5.9189
+SYNGR2,cytosolic C-terminal tail,model pKa,6.05,-5.9277
+SYNGR2,cytosolic C-terminal tail,model pKa,6.1,-5.9355
+SYNGR2,cytosolic C-terminal tail,model pKa,6.15,-5.9426
+SYNGR2,cytosolic C-terminal tail,model pKa,6.2,-5.9489
+SYNGR2,cytosolic C-terminal tail,model pKa,6.25,-5.9546
+SYNGR2,cytosolic C-terminal tail,model pKa,6.3,-5.9597
+SYNGR2,cytosolic C-terminal tail,model pKa,6.35,-5.9643
+SYNGR2,cytosolic C-terminal tail,model pKa,6.4,-5.9685
+SYNGR2,cytosolic C-terminal tail,model pKa,6.45,-5.9722
+SYNGR2,cytosolic C-terminal tail,model pKa,6.5,-5.9756
+SYNGR2,cytosolic C-terminal tail,model pKa,6.55,-5.9787
+SYNGR2,cytosolic C-terminal tail,model pKa,6.6,-5.9815
+SYNGR2,cytosolic C-terminal tail,model pKa,6.65,-5.984
+SYNGR2,cytosolic C-terminal tail,model pKa,6.7,-5.9864
+SYNGR2,cytosolic C-terminal tail,model pKa,6.75,-5.9885
+SYNGR2,cytosolic C-terminal tail,model pKa,6.8,-5.9906
+SYNGR2,cytosolic C-terminal tail,model pKa,6.85,-5.9925
+SYNGR2,cytosolic C-terminal tail,model pKa,6.9,-5.9943
+SYNGR2,cytosolic C-terminal tail,model pKa,6.95,-5.996
+SYNGR2,cytosolic C-terminal tail,model pKa,7.0,-5.9976
+SYNGR2,cytosolic C-terminal tail,model pKa,7.05,-5.9993
+SYNGR2,cytosolic C-terminal tail,model pKa,7.1,-6.0009
+SYNGR2,cytosolic C-terminal tail,model pKa,7.15,-6.0025
+SYNGR2,cytosolic C-terminal tail,model pKa,7.2,-6.0042
+SYNGR2,cytosolic C-terminal tail,model pKa,7.25,-6.0059
+SYNGR2,cytosolic C-terminal tail,model pKa,7.3,-6.0078
+SYNGR2,cytosolic C-terminal tail,model pKa,7.35,-6.0097
+SYNGR2,cytosolic C-terminal tail,model pKa,7.4,-6.0117
+SYNGR2,cytosolic C-terminal tail,model pKa,7.45,-6.0139
+SYNGR2,cytosolic C-terminal tail,model pKa,7.5,-6.0163
+SYNGR2,cytosolic C-terminal tail,model pKa,7.55,-6.0189
+SYNGR2,cytosolic C-terminal tail,model pKa,7.6,-6.0217
+SYNGR2,cytosolic C-terminal tail,model pKa,7.65,-6.0248
+SYNGR2,cytosolic C-terminal tail,model pKa,7.7,-6.0283
+SYNGR2,cytosolic C-terminal tail,model pKa,7.75,-6.0321
+SYNGR2,cytosolic C-terminal tail,model pKa,7.8,-6.0363
+SYNGR2,cytosolic C-terminal tail,model pKa,7.85,-6.041
+SYNGR2,cytosolic C-terminal tail,model pKa,7.9,-6.0462
+SYNGR2,cytosolic C-terminal tail,model pKa,7.95,-6.0521
+SYNGR2,cytosolic C-terminal tail,model pKa,8.0,-6.0586
+SYNGR2,whole protein,PROPKA,4.0,4.1996
+SYNGR2,whole protein,PROPKA,4.05,3.7744
+SYNGR2,whole protein,PROPKA,4.1,3.3532
+SYNGR2,whole protein,PROPKA,4.15,2.9375
+SYNGR2,whole protein,PROPKA,4.2,2.5285
+SYNGR2,whole protein,PROPKA,4.25,2.1276
+SYNGR2,whole protein,PROPKA,4.3,1.7358
+SYNGR2,whole protein,PROPKA,4.35,1.3543
+SYNGR2,whole protein,PROPKA,4.4,0.9838
+SYNGR2,whole protein,PROPKA,4.45,0.625
+SYNGR2,whole protein,PROPKA,4.5,0.2786
+SYNGR2,whole protein,PROPKA,4.55,-0.0549
+SYNGR2,whole protein,PROPKA,4.6,-0.3752
+SYNGR2,whole protein,PROPKA,4.65,-0.682
+SYNGR2,whole protein,PROPKA,4.7,-0.9752
+SYNGR2,whole protein,PROPKA,4.75,-1.2547
+SYNGR2,whole protein,PROPKA,4.8,-1.5206
+SYNGR2,whole protein,PROPKA,4.85,-1.7729
+SYNGR2,whole protein,PROPKA,4.9,-2.012
+SYNGR2,whole protein,PROPKA,4.95,-2.2381
+SYNGR2,whole protein,PROPKA,5.0,-2.4515
+SYNGR2,whole protein,PROPKA,5.05,-2.6526
+SYNGR2,whole protein,PROPKA,5.1,-2.8419
+SYNGR2,whole protein,PROPKA,5.15,-3.0199
+SYNGR2,whole protein,PROPKA,5.2,-3.187
+SYNGR2,whole protein,PROPKA,5.25,-3.3437
+SYNGR2,whole protein,PROPKA,5.3,-3.4907
+SYNGR2,whole protein,PROPKA,5.35,-3.6283
+SYNGR2,whole protein,PROPKA,5.4,-3.7571
+SYNGR2,whole protein,PROPKA,5.45,-3.8777
+SYNGR2,whole protein,PROPKA,5.5,-3.9906
+SYNGR2,whole protein,PROPKA,5.55,-4.0963
+SYNGR2,whole protein,PROPKA,5.6,-4.1953
+SYNGR2,whole protein,PROPKA,5.65,-4.288
+SYNGR2,whole protein,PROPKA,5.7,-4.3751
+SYNGR2,whole protein,PROPKA,5.75,-4.4569
+SYNGR2,whole protein,PROPKA,5.8,-4.5339
+SYNGR2,whole protein,PROPKA,5.85,-4.6066
+SYNGR2,whole protein,PROPKA,5.9,-4.6753
+SYNGR2,whole protein,PROPKA,5.95,-4.7406
+SYNGR2,whole protein,PROPKA,6.0,-4.8027
+SYNGR2,whole protein,PROPKA,6.05,-4.8621
+SYNGR2,whole protein,PROPKA,6.1,-4.919
+SYNGR2,whole protein,PROPKA,6.15,-4.9738
+SYNGR2,whole protein,PROPKA,6.2,-5.0266
+SYNGR2,whole protein,PROPKA,6.25,-5.0778
+SYNGR2,whole protein,PROPKA,6.3,-5.1274
+SYNGR2,whole protein,PROPKA,6.35,-5.1757
+SYNGR2,whole protein,PROPKA,6.4,-5.2227
+SYNGR2,whole protein,PROPKA,6.45,-5.2684
+SYNGR2,whole protein,PROPKA,6.5,-5.313
+SYNGR2,whole protein,PROPKA,6.55,-5.3564
+SYNGR2,whole protein,PROPKA,6.6,-5.3986
+SYNGR2,whole protein,PROPKA,6.65,-5.4395
+SYNGR2,whole protein,PROPKA,6.7,-5.4792
+SYNGR2,whole protein,PROPKA,6.75,-5.5175
+SYNGR2,whole protein,PROPKA,6.8,-5.5544
+SYNGR2,whole protein,PROPKA,6.85,-5.5899
+SYNGR2,whole protein,PROPKA,6.9,-5.6239
+SYNGR2,whole protein,PROPKA,6.95,-5.6564
+SYNGR2,whole protein,PROPKA,7.0,-5.6874
+SYNGR2,whole protein,PROPKA,7.05,-5.7168
+SYNGR2,whole protein,PROPKA,7.1,-5.7448
+SYNGR2,whole protein,PROPKA,7.15,-5.7713
+SYNGR2,whole protein,PROPKA,7.2,-5.7964
+SYNGR2,whole protein,PROPKA,7.25,-5.8203
+SYNGR2,whole protein,PROPKA,7.3,-5.8429
+SYNGR2,whole protein,PROPKA,7.35,-5.8644
+SYNGR2,whole protein,PROPKA,7.4,-5.885
+SYNGR2,whole protein,PROPKA,7.45,-5.9047
+SYNGR2,whole protein,PROPKA,7.5,-5.9236
+SYNGR2,whole protein,PROPKA,7.55,-5.9421
+SYNGR2,whole protein,PROPKA,7.6,-5.9601
+SYNGR2,whole protein,PROPKA,7.65,-5.9779
+SYNGR2,whole protein,PROPKA,7.7,-5.9957
+SYNGR2,whole protein,PROPKA,7.75,-6.0135
+SYNGR2,whole protein,PROPKA,7.8,-6.0317
+SYNGR2,whole protein,PROPKA,7.85,-6.0505
+SYNGR2,whole protein,PROPKA,7.9,-6.0699
+SYNGR2,whole protein,PROPKA,7.95,-6.0903
+SYNGR2,whole protein,PROPKA,8.0,-6.112
+SYNGR2,whole protein,model pKa,4.0,4.3344
+SYNGR2,whole protein,model pKa,4.05,3.8681
+SYNGR2,whole protein,model pKa,4.1,3.4056
+SYNGR2,whole protein,model pKa,4.15,2.949
+SYNGR2,whole protein,model pKa,4.2,2.4997
+SYNGR2,whole protein,model pKa,4.25,2.0592
+SYNGR2,whole protein,model pKa,4.3,1.6291
+SYNGR2,whole protein,model pKa,4.35,1.2104
+SYNGR2,whole protein,model pKa,4.4,0.8043
+SYNGR2,whole protein,model pKa,4.45,0.4118
+SYNGR2,whole protein,model pKa,4.5,0.0337
+SYNGR2,whole protein,model pKa,4.55,-0.3293
+SYNGR2,whole protein,model pKa,4.6,-0.6765
+SYNGR2,whole protein,model pKa,4.65,-1.0076
+SYNGR2,whole protein,model pKa,4.7,-1.3222
+SYNGR2,whole protein,model pKa,4.75,-1.6201
+SYNGR2,whole protein,model pKa,4.8,-1.9013
+SYNGR2,whole protein,model pKa,4.85,-2.1658
+SYNGR2,whole protein,model pKa,4.9,-2.4138
+SYNGR2,whole protein,model pKa,4.95,-2.6456
+SYNGR2,whole protein,model pKa,5.0,-2.8618
+SYNGR2,whole protein,model pKa,5.05,-3.0628
+SYNGR2,whole protein,model pKa,5.1,-3.2492
+SYNGR2,whole protein,model pKa,5.15,-3.4217
+SYNGR2,whole protein,model pKa,5.2,-3.5811
+SYNGR2,whole protein,model pKa,5.25,-3.7282
+SYNGR2,whole protein,model pKa,5.3,-3.8637
+SYNGR2,whole protein,model pKa,5.35,-3.9886
+SYNGR2,whole protein,model pKa,5.4,-4.1036
+SYNGR2,whole protein,model pKa,5.45,-4.2095
+SYNGR2,whole protein,model pKa,5.5,-4.3072
+SYNGR2,whole protein,model pKa,5.55,-4.3974
+SYNGR2,whole protein,model pKa,5.6,-4.481
+SYNGR2,whole protein,model pKa,5.65,-4.5585
+SYNGR2,whole protein,model pKa,5.7,-4.6307
+SYNGR2,whole protein,model pKa,5.75,-4.6982
+SYNGR2,whole protein,model pKa,5.8,-4.7616
+SYNGR2,whole protein,model pKa,5.85,-4.8214
+SYNGR2,whole protein,model pKa,5.9,-4.8782
+SYNGR2,whole protein,model pKa,5.95,-4.9323
+SYNGR2,whole protein,model pKa,6.0,-4.9842
+SYNGR2,whole protein,model pKa,6.05,-5.0341
+SYNGR2,whole protein,model pKa,6.1,-5.0825
+SYNGR2,whole protein,model pKa,6.15,-5.1295
+SYNGR2,whole protein,model pKa,6.2,-5.1753
+SYNGR2,whole protein,model pKa,6.25,-5.2201
+SYNGR2,whole protein,model pKa,6.3,-5.2639
+SYNGR2,whole protein,model pKa,6.35,-5.3069
+SYNGR2,whole protein,model pKa,6.4,-5.3491
+SYNGR2,whole protein,model pKa,6.45,-5.3904
+SYNGR2,whole protein,model pKa,6.5,-5.4309
+SYNGR2,whole protein,model pKa,6.55,-5.4705
+SYNGR2,whole protein,model pKa,6.6,-5.5091
+SYNGR2,whole protein,model pKa,6.65,-5.5468
+SYNGR2,whole protein,model pKa,6.7,-5.5834
+SYNGR2,whole protein,model pKa,6.75,-5.6189
+SYNGR2,whole protein,model pKa,6.8,-5.6533
+SYNGR2,whole protein,model pKa,6.85,-5.6865
+SYNGR2,whole protein,model pKa,6.9,-5.7186
+SYNGR2,whole protein,model pKa,6.95,-5.7495
+SYNGR2,whole protein,model pKa,7.0,-5.7794
+SYNGR2,whole protein,model pKa,7.05,-5.8083
+SYNGR2,whole protein,model pKa,7.1,-5.8362
+SYNGR2,whole protein,model pKa,7.15,-5.8634
+SYNGR2,whole protein,model pKa,7.2,-5.8899
+SYNGR2,whole protein,model pKa,7.25,-5.9159
+SYNGR2,whole protein,model pKa,7.3,-5.9416
+SYNGR2,whole protein,model pKa,7.35,-5.9671
+SYNGR2,whole protein,model pKa,7.4,-5.9927
+SYNGR2,whole protein,model pKa,7.45,-6.0186
+SYNGR2,whole protein,model pKa,7.5,-6.045
+SYNGR2,whole protein,model pKa,7.55,-6.0722
+SYNGR2,whole protein,model pKa,7.6,-6.1004
+SYNGR2,whole protein,model pKa,7.65,-6.1301
+SYNGR2,whole protein,model pKa,7.7,-6.1613
+SYNGR2,whole protein,model pKa,7.75,-6.1946
+SYNGR2,whole protein,model pKa,7.8,-6.2303
+SYNGR2,whole protein,model pKa,7.85,-6.2686
+SYNGR2,whole protein,model pKa,7.9,-6.3101
+SYNGR2,whole protein,model pKa,7.95,-6.355
+SYNGR2,whole protein,model pKa,8.0,-6.4039
+SYNGR3,luminal face,PROPKA,4.0,2.2156
+SYNGR3,luminal face,PROPKA,4.05,2.1244
+SYNGR3,luminal face,PROPKA,4.1,2.0331
+SYNGR3,luminal face,PROPKA,4.15,1.9418
+SYNGR3,luminal face,PROPKA,4.2,1.8509
+SYNGR3,luminal face,PROPKA,4.25,1.7606
+SYNGR3,luminal face,PROPKA,4.3,1.6713
+SYNGR3,luminal face,PROPKA,4.35,1.5833
+SYNGR3,luminal face,PROPKA,4.4,1.4967
+SYNGR3,luminal face,PROPKA,4.45,1.4119
+SYNGR3,luminal face,PROPKA,4.5,1.329
+SYNGR3,luminal face,PROPKA,4.55,1.2483
+SYNGR3,luminal face,PROPKA,4.6,1.1698
+SYNGR3,luminal face,PROPKA,4.65,1.0939
+SYNGR3,luminal face,PROPKA,4.7,1.0206
+SYNGR3,luminal face,PROPKA,4.75,0.9501
+SYNGR3,luminal face,PROPKA,4.8,0.8824
+SYNGR3,luminal face,PROPKA,4.85,0.8178
+SYNGR3,luminal face,PROPKA,4.9,0.7561
+SYNGR3,luminal face,PROPKA,4.95,0.6976
+SYNGR3,luminal face,PROPKA,5.0,0.6422
+SYNGR3,luminal face,PROPKA,5.05,0.5899
+SYNGR3,luminal face,PROPKA,5.1,0.5408
+SYNGR3,luminal face,PROPKA,5.15,0.4947
+SYNGR3,luminal face,PROPKA,5.2,0.4517
+SYNGR3,luminal face,PROPKA,5.25,0.4116
+SYNGR3,luminal face,PROPKA,5.3,0.3745
+SYNGR3,luminal face,PROPKA,5.35,0.3401
+SYNGR3,luminal face,PROPKA,5.4,0.3084
+SYNGR3,luminal face,PROPKA,5.45,0.2792
+SYNGR3,luminal face,PROPKA,5.5,0.2524
+SYNGR3,luminal face,PROPKA,5.55,0.2279
+SYNGR3,luminal face,PROPKA,5.6,0.2055
+SYNGR3,luminal face,PROPKA,5.65,0.1851
+SYNGR3,luminal face,PROPKA,5.7,0.1666
+SYNGR3,luminal face,PROPKA,5.75,0.1497
+SYNGR3,luminal face,PROPKA,5.8,0.1345
+SYNGR3,luminal face,PROPKA,5.85,0.1207
+SYNGR3,luminal face,PROPKA,5.9,0.1082
+SYNGR3,luminal face,PROPKA,5.95,0.0969
+SYNGR3,luminal face,PROPKA,6.0,0.0868
+SYNGR3,luminal face,PROPKA,6.05,0.0776
+SYNGR3,luminal face,PROPKA,6.1,0.0694
+SYNGR3,luminal face,PROPKA,6.15,0.0619
+SYNGR3,luminal face,PROPKA,6.2,0.0553
+SYNGR3,luminal face,PROPKA,6.25,0.0493
+SYNGR3,luminal face,PROPKA,6.3,0.0439
+SYNGR3,luminal face,PROPKA,6.35,0.039
+SYNGR3,luminal face,PROPKA,6.4,0.0347
+SYNGR3,luminal face,PROPKA,6.45,0.0308
+SYNGR3,luminal face,PROPKA,6.5,0.0272
+SYNGR3,luminal face,PROPKA,6.55,0.024
+SYNGR3,luminal face,PROPKA,6.6,0.0212
+SYNGR3,luminal face,PROPKA,6.65,0.0186
+SYNGR3,luminal face,PROPKA,6.7,0.0162
+SYNGR3,luminal face,PROPKA,6.75,0.014
+SYNGR3,luminal face,PROPKA,6.8,0.012
+SYNGR3,luminal face,PROPKA,6.85,0.0102
+SYNGR3,luminal face,PROPKA,6.9,0.0085
+SYNGR3,luminal face,PROPKA,6.95,0.0069
+SYNGR3,luminal face,PROPKA,7.0,0.0054
+SYNGR3,luminal face,PROPKA,7.05,0.004
+SYNGR3,luminal face,PROPKA,7.1,0.0026
+SYNGR3,luminal face,PROPKA,7.15,0.0013
+SYNGR3,luminal face,PROPKA,7.2,-0.0
+SYNGR3,luminal face,PROPKA,7.25,-0.0014
+SYNGR3,luminal face,PROPKA,7.3,-0.0027
+SYNGR3,luminal face,PROPKA,7.35,-0.0041
+SYNGR3,luminal face,PROPKA,7.4,-0.0055
+SYNGR3,luminal face,PROPKA,7.45,-0.007
+SYNGR3,luminal face,PROPKA,7.5,-0.0086
+SYNGR3,luminal face,PROPKA,7.55,-0.0103
+SYNGR3,luminal face,PROPKA,7.6,-0.0121
+SYNGR3,luminal face,PROPKA,7.65,-0.0141
+SYNGR3,luminal face,PROPKA,7.7,-0.0162
+SYNGR3,luminal face,PROPKA,7.75,-0.0186
+SYNGR3,luminal face,PROPKA,7.8,-0.0212
+SYNGR3,luminal face,PROPKA,7.85,-0.024
+SYNGR3,luminal face,PROPKA,7.9,-0.0272
+SYNGR3,luminal face,PROPKA,7.95,-0.0307
+SYNGR3,luminal face,PROPKA,8.0,-0.0346
+SYNGR3,luminal face,model pKa,4.0,2.2932
+SYNGR3,luminal face,model pKa,4.05,2.1961
+SYNGR3,luminal face,model pKa,4.1,2.0982
+SYNGR3,luminal face,model pKa,4.15,2.0
+SYNGR3,luminal face,model pKa,4.2,1.9018
+SYNGR3,luminal face,model pKa,4.25,1.8039
+SYNGR3,luminal face,model pKa,4.3,1.7068
+SYNGR3,luminal face,model pKa,4.35,1.6107
+SYNGR3,luminal face,model pKa,4.4,1.5161
+SYNGR3,luminal face,model pKa,4.45,1.4233
+SYNGR3,luminal face,model pKa,4.5,1.3326
+SYNGR3,luminal face,model pKa,4.55,1.2444
+SYNGR3,luminal face,model pKa,4.6,1.1589
+SYNGR3,luminal face,model pKa,4.65,1.0765
+SYNGR3,luminal face,model pKa,4.7,0.9973
+SYNGR3,luminal face,model pKa,4.75,0.9216
+SYNGR3,luminal face,model pKa,4.8,0.8495
+SYNGR3,luminal face,model pKa,4.85,0.7811
+SYNGR3,luminal face,model pKa,4.9,0.7166
+SYNGR3,luminal face,model pKa,4.95,0.6559
+SYNGR3,luminal face,model pKa,5.0,0.5991
+SYNGR3,luminal face,model pKa,5.05,0.5461
+SYNGR3,luminal face,model pKa,5.1,0.4968
+SYNGR3,luminal face,model pKa,5.15,0.4512
+SYNGR3,luminal face,model pKa,5.2,0.4091
+SYNGR3,luminal face,model pKa,5.25,0.3703
+SYNGR3,luminal face,model pKa,5.3,0.3347
+SYNGR3,luminal face,model pKa,5.35,0.3021
+SYNGR3,luminal face,model pKa,5.4,0.2724
+SYNGR3,luminal face,model pKa,5.45,0.2452
+SYNGR3,luminal face,model pKa,5.5,0.2206
+SYNGR3,luminal face,model pKa,5.55,0.1982
+SYNGR3,luminal face,model pKa,5.6,0.1779
+SYNGR3,luminal face,model pKa,5.65,0.1596
+SYNGR3,luminal face,model pKa,5.7,0.143
+SYNGR3,luminal face,model pKa,5.75,0.1281
+SYNGR3,luminal face,model pKa,5.8,0.1146
+SYNGR3,luminal face,model pKa,5.85,0.1024
+SYNGR3,luminal face,model pKa,5.9,0.0915
+SYNGR3,luminal face,model pKa,5.95,0.0816
+SYNGR3,luminal face,model pKa,6.0,0.0727
+SYNGR3,luminal face,model pKa,6.05,0.0648
+SYNGR3,luminal face,model pKa,6.1,0.0576
+SYNGR3,luminal face,model pKa,6.15,0.0511
+SYNGR3,luminal face,model pKa,6.2,0.0453
+SYNGR3,luminal face,model pKa,6.25,0.0401
+SYNGR3,luminal face,model pKa,6.3,0.0353
+SYNGR3,luminal face,model pKa,6.35,0.031
+SYNGR3,luminal face,model pKa,6.4,0.0271
+SYNGR3,luminal face,model pKa,6.45,0.0236
+SYNGR3,luminal face,model pKa,6.5,0.0203
+SYNGR3,luminal face,model pKa,6.55,0.0173
+SYNGR3,luminal face,model pKa,6.6,0.0146
+SYNGR3,luminal face,model pKa,6.65,0.012
+SYNGR3,luminal face,model pKa,6.7,0.0096
+SYNGR3,luminal face,model pKa,6.75,0.0073
+SYNGR3,luminal face,model pKa,6.8,0.0051
+SYNGR3,luminal face,model pKa,6.85,0.0029
+SYNGR3,luminal face,model pKa,6.9,0.0008
+SYNGR3,luminal face,model pKa,6.95,-0.0012
+SYNGR3,luminal face,model pKa,7.0,-0.0033
+SYNGR3,luminal face,model pKa,7.05,-0.0055
+SYNGR3,luminal face,model pKa,7.1,-0.0077
+SYNGR3,luminal face,model pKa,7.15,-0.01
+SYNGR3,luminal face,model pKa,7.2,-0.0124
+SYNGR3,luminal face,model pKa,7.25,-0.015
+SYNGR3,luminal face,model pKa,7.3,-0.0178
+SYNGR3,luminal face,model pKa,7.35,-0.0208
+SYNGR3,luminal face,model pKa,7.4,-0.024
+SYNGR3,luminal face,model pKa,7.45,-0.0276
+SYNGR3,luminal face,model pKa,7.5,-0.0314
+SYNGR3,luminal face,model pKa,7.55,-0.0357
+SYNGR3,luminal face,model pKa,7.6,-0.0404
+SYNGR3,luminal face,model pKa,7.65,-0.0456
+SYNGR3,luminal face,model pKa,7.7,-0.0513
+SYNGR3,luminal face,model pKa,7.75,-0.0576
+SYNGR3,luminal face,model pKa,7.8,-0.0645
+SYNGR3,luminal face,model pKa,7.85,-0.0722
+SYNGR3,luminal face,model pKa,7.9,-0.0806
+SYNGR3,luminal face,model pKa,7.95,-0.0899
+SYNGR3,luminal face,model pKa,8.0,-0.1002
+SYNGR3,cytosolic face,PROPKA,4.0,9.7594
+SYNGR3,cytosolic face,PROPKA,4.05,9.6869
+SYNGR3,cytosolic face,PROPKA,4.1,9.6135
+SYNGR3,cytosolic face,PROPKA,4.15,9.5389
+SYNGR3,cytosolic face,PROPKA,4.2,9.4632
+SYNGR3,cytosolic face,PROPKA,4.25,9.3863
+SYNGR3,cytosolic face,PROPKA,4.3,9.3084
+SYNGR3,cytosolic face,PROPKA,4.35,9.2294
+SYNGR3,cytosolic face,PROPKA,4.4,9.1495
+SYNGR3,cytosolic face,PROPKA,4.45,9.0688
+SYNGR3,cytosolic face,PROPKA,4.5,8.9876
+SYNGR3,cytosolic face,PROPKA,4.55,8.9061
+SYNGR3,cytosolic face,PROPKA,4.6,8.8245
+SYNGR3,cytosolic face,PROPKA,4.65,8.7431
+SYNGR3,cytosolic face,PROPKA,4.7,8.6621
+SYNGR3,cytosolic face,PROPKA,4.75,8.5817
+SYNGR3,cytosolic face,PROPKA,4.8,8.5023
+SYNGR3,cytosolic face,PROPKA,4.85,8.424
+SYNGR3,cytosolic face,PROPKA,4.9,8.3471
+SYNGR3,cytosolic face,PROPKA,4.95,8.2717
+SYNGR3,cytosolic face,PROPKA,5.0,8.198
+SYNGR3,cytosolic face,PROPKA,5.05,8.1262
+SYNGR3,cytosolic face,PROPKA,5.1,8.0565
+SYNGR3,cytosolic face,PROPKA,5.15,7.9889
+SYNGR3,cytosolic face,PROPKA,5.2,7.9236
+SYNGR3,cytosolic face,PROPKA,5.25,7.8607
+SYNGR3,cytosolic face,PROPKA,5.3,7.8003
+SYNGR3,cytosolic face,PROPKA,5.35,7.7425
+SYNGR3,cytosolic face,PROPKA,5.4,7.6873
+SYNGR3,cytosolic face,PROPKA,5.45,7.6348
+SYNGR3,cytosolic face,PROPKA,5.5,7.585
+SYNGR3,cytosolic face,PROPKA,5.55,7.5379
+SYNGR3,cytosolic face,PROPKA,5.6,7.4936
+SYNGR3,cytosolic face,PROPKA,5.65,7.452
+SYNGR3,cytosolic face,PROPKA,5.7,7.4131
+SYNGR3,cytosolic face,PROPKA,5.75,7.3768
+SYNGR3,cytosolic face,PROPKA,5.8,7.343
+SYNGR3,cytosolic face,PROPKA,5.85,7.3118
+SYNGR3,cytosolic face,PROPKA,5.9,7.2829
+SYNGR3,cytosolic face,PROPKA,5.95,7.2563
+SYNGR3,cytosolic face,PROPKA,6.0,7.2319
+SYNGR3,cytosolic face,PROPKA,6.05,7.2095
+SYNGR3,cytosolic face,PROPKA,6.1,7.189
+SYNGR3,cytosolic face,PROPKA,6.15,7.1703
+SYNGR3,cytosolic face,PROPKA,6.2,7.1533
+SYNGR3,cytosolic face,PROPKA,6.25,7.1379
+SYNGR3,cytosolic face,PROPKA,6.3,7.1239
+SYNGR3,cytosolic face,PROPKA,6.35,7.1112
+SYNGR3,cytosolic face,PROPKA,6.4,7.0998
+SYNGR3,cytosolic face,PROPKA,6.45,7.0894
+SYNGR3,cytosolic face,PROPKA,6.5,7.0801
+SYNGR3,cytosolic face,PROPKA,6.55,7.0717
+SYNGR3,cytosolic face,PROPKA,6.6,7.0641
+SYNGR3,cytosolic face,PROPKA,6.65,7.0573
+SYNGR3,cytosolic face,PROPKA,6.7,7.0511
+SYNGR3,cytosolic face,PROPKA,6.75,7.0456
+SYNGR3,cytosolic face,PROPKA,6.8,7.0407
+SYNGR3,cytosolic face,PROPKA,6.85,7.0363
+SYNGR3,cytosolic face,PROPKA,6.9,7.0323
+SYNGR3,cytosolic face,PROPKA,6.95,7.0287
+SYNGR3,cytosolic face,PROPKA,7.0,7.0254
+SYNGR3,cytosolic face,PROPKA,7.05,7.0225
+SYNGR3,cytosolic face,PROPKA,7.1,7.0199
+SYNGR3,cytosolic face,PROPKA,7.15,7.0176
+SYNGR3,cytosolic face,PROPKA,7.2,7.0154
+SYNGR3,cytosolic face,PROPKA,7.25,7.0135
+SYNGR3,cytosolic face,PROPKA,7.3,7.0117
+SYNGR3,cytosolic face,PROPKA,7.35,7.0101
+SYNGR3,cytosolic face,PROPKA,7.4,7.0086
+SYNGR3,cytosolic face,PROPKA,7.45,7.0072
+SYNGR3,cytosolic face,PROPKA,7.5,7.006
+SYNGR3,cytosolic face,PROPKA,7.55,7.0048
+SYNGR3,cytosolic face,PROPKA,7.6,7.0036
+SYNGR3,cytosolic face,PROPKA,7.65,7.0025
+SYNGR3,cytosolic face,PROPKA,7.7,7.0015
+SYNGR3,cytosolic face,PROPKA,7.75,7.0005
+SYNGR3,cytosolic face,PROPKA,7.8,6.9994
+SYNGR3,cytosolic face,PROPKA,7.85,6.9984
+SYNGR3,cytosolic face,PROPKA,7.9,6.9973
+SYNGR3,cytosolic face,PROPKA,7.95,6.9962
+SYNGR3,cytosolic face,PROPKA,8.0,6.9951
+SYNGR3,cytosolic face,model pKa,4.0,9.3072
+SYNGR3,cytosolic face,model pKa,4.05,9.1778
+SYNGR3,cytosolic face,model pKa,4.1,9.0507
+SYNGR3,cytosolic face,model pKa,4.15,8.9263
+SYNGR3,cytosolic face,model pKa,4.2,8.8051
+SYNGR3,cytosolic face,model pKa,4.25,8.6876
+SYNGR3,cytosolic face,model pKa,4.3,8.5741
+SYNGR3,cytosolic face,model pKa,4.35,8.465
+SYNGR3,cytosolic face,model pKa,4.4,8.3603
+SYNGR3,cytosolic face,model pKa,4.45,8.2604
+SYNGR3,cytosolic face,model pKa,4.5,8.1653
+SYNGR3,cytosolic face,model pKa,4.55,8.0751
+SYNGR3,cytosolic face,model pKa,4.6,7.9899
+SYNGR3,cytosolic face,model pKa,4.65,7.9095
+SYNGR3,cytosolic face,model pKa,4.7,7.8341
+SYNGR3,cytosolic face,model pKa,4.75,7.7634
+SYNGR3,cytosolic face,model pKa,4.8,7.6974
+SYNGR3,cytosolic face,model pKa,4.85,7.636
+SYNGR3,cytosolic face,model pKa,4.9,7.579
+SYNGR3,cytosolic face,model pKa,4.95,7.5263
+SYNGR3,cytosolic face,model pKa,5.0,7.4776
+SYNGR3,cytosolic face,model pKa,5.05,7.4327
+SYNGR3,cytosolic face,model pKa,5.1,7.3915
+SYNGR3,cytosolic face,model pKa,5.15,7.3538
+SYNGR3,cytosolic face,model pKa,5.2,7.3193
+SYNGR3,cytosolic face,model pKa,5.25,7.2879
+SYNGR3,cytosolic face,model pKa,5.3,7.2592
+SYNGR3,cytosolic face,model pKa,5.35,7.2332
+SYNGR3,cytosolic face,model pKa,5.4,7.2096
+SYNGR3,cytosolic face,model pKa,5.45,7.1882
+SYNGR3,cytosolic face,model pKa,5.5,7.1688
+SYNGR3,cytosolic face,model pKa,5.55,7.1514
+SYNGR3,cytosolic face,model pKa,5.6,7.1356
+SYNGR3,cytosolic face,model pKa,5.65,7.1214
+SYNGR3,cytosolic face,model pKa,5.7,7.1086
+SYNGR3,cytosolic face,model pKa,5.75,7.097
+SYNGR3,cytosolic face,model pKa,5.8,7.0867
+SYNGR3,cytosolic face,model pKa,5.85,7.0774
+SYNGR3,cytosolic face,model pKa,5.9,7.069
+SYNGR3,cytosolic face,model pKa,5.95,7.0615
+SYNGR3,cytosolic face,model pKa,6.0,7.0547
+SYNGR3,cytosolic face,model pKa,6.05,7.0486
+SYNGR3,cytosolic face,model pKa,6.1,7.0431
+SYNGR3,cytosolic face,model pKa,6.15,7.0382
+SYNGR3,cytosolic face,model pKa,6.2,7.0338
+SYNGR3,cytosolic face,model pKa,6.25,7.0298
+SYNGR3,cytosolic face,model pKa,6.3,7.0261
+SYNGR3,cytosolic face,model pKa,6.35,7.0229
+SYNGR3,cytosolic face,model pKa,6.4,7.0199
+SYNGR3,cytosolic face,model pKa,6.45,7.0171
+SYNGR3,cytosolic face,model pKa,6.5,7.0146
+SYNGR3,cytosolic face,model pKa,6.55,7.0123
+SYNGR3,cytosolic face,model pKa,6.6,7.0101
+SYNGR3,cytosolic face,model pKa,6.65,7.0081
+SYNGR3,cytosolic face,model pKa,6.7,7.0061
+SYNGR3,cytosolic face,model pKa,6.75,7.0043
+SYNGR3,cytosolic face,model pKa,6.8,7.0025
+SYNGR3,cytosolic face,model pKa,6.85,7.0007
+SYNGR3,cytosolic face,model pKa,6.9,6.999
+SYNGR3,cytosolic face,model pKa,6.95,6.9972
+SYNGR3,cytosolic face,model pKa,7.0,6.9954
+SYNGR3,cytosolic face,model pKa,7.05,6.9936
+SYNGR3,cytosolic face,model pKa,7.1,6.9916
+SYNGR3,cytosolic face,model pKa,7.15,6.9896
+SYNGR3,cytosolic face,model pKa,7.2,6.9874
+SYNGR3,cytosolic face,model pKa,7.25,6.9851
+SYNGR3,cytosolic face,model pKa,7.3,6.9826
+SYNGR3,cytosolic face,model pKa,7.35,6.9799
+SYNGR3,cytosolic face,model pKa,7.4,6.9769
+SYNGR3,cytosolic face,model pKa,7.45,6.9736
+SYNGR3,cytosolic face,model pKa,7.5,6.97
+SYNGR3,cytosolic face,model pKa,7.55,6.9661
+SYNGR3,cytosolic face,model pKa,7.6,6.9617
+SYNGR3,cytosolic face,model pKa,7.65,6.9569
+SYNGR3,cytosolic face,model pKa,7.7,6.9517
+SYNGR3,cytosolic face,model pKa,7.75,6.9458
+SYNGR3,cytosolic face,model pKa,7.8,6.9393
+SYNGR3,cytosolic face,model pKa,7.85,6.9322
+SYNGR3,cytosolic face,model pKa,7.9,6.9243
+SYNGR3,cytosolic face,model pKa,7.95,6.9157
+SYNGR3,cytosolic face,model pKa,8.0,6.9062
+SYNGR3,cytosolic C-terminal tail,PROPKA,4.0,-1.685
+SYNGR3,cytosolic C-terminal tail,PROPKA,4.05,-1.8349
+SYNGR3,cytosolic C-terminal tail,PROPKA,4.1,-1.9881
+SYNGR3,cytosolic C-terminal tail,PROPKA,4.15,-2.1444
+SYNGR3,cytosolic C-terminal tail,PROPKA,4.2,-2.3032
+SYNGR3,cytosolic C-terminal tail,PROPKA,4.25,-2.464
+SYNGR3,cytosolic C-terminal tail,PROPKA,4.3,-2.6264
+SYNGR3,cytosolic C-terminal tail,PROPKA,4.35,-2.7896
+SYNGR3,cytosolic C-terminal tail,PROPKA,4.4,-2.9531
+SYNGR3,cytosolic C-terminal tail,PROPKA,4.45,-3.1161
+SYNGR3,cytosolic C-terminal tail,PROPKA,4.5,-3.278
+SYNGR3,cytosolic C-terminal tail,PROPKA,4.55,-3.438
+SYNGR3,cytosolic C-terminal tail,PROPKA,4.6,-3.5955
+SYNGR3,cytosolic C-terminal tail,PROPKA,4.65,-3.7497
+SYNGR3,cytosolic C-terminal tail,PROPKA,4.7,-3.9
+SYNGR3,cytosolic C-terminal tail,PROPKA,4.75,-4.0458
+SYNGR3,cytosolic C-terminal tail,PROPKA,4.8,-4.1865
+SYNGR3,cytosolic C-terminal tail,PROPKA,4.85,-4.3216
+SYNGR3,cytosolic C-terminal tail,PROPKA,4.9,-4.4507
+SYNGR3,cytosolic C-terminal tail,PROPKA,4.95,-4.5736
+SYNGR3,cytosolic C-terminal tail,PROPKA,5.0,-4.6899
+SYNGR3,cytosolic C-terminal tail,PROPKA,5.05,-4.7995
+SYNGR3,cytosolic C-terminal tail,PROPKA,5.1,-4.9025
+SYNGR3,cytosolic C-terminal tail,PROPKA,5.15,-4.9987
+SYNGR3,cytosolic C-terminal tail,PROPKA,5.2,-5.0883
+SYNGR3,cytosolic C-terminal tail,PROPKA,5.25,-5.1714
+SYNGR3,cytosolic C-terminal tail,PROPKA,5.3,-5.2483
+SYNGR3,cytosolic C-terminal tail,PROPKA,5.35,-5.3191
+SYNGR3,cytosolic C-terminal tail,PROPKA,5.4,-5.3842
+SYNGR3,cytosolic C-terminal tail,PROPKA,5.45,-5.4438
+SYNGR3,cytosolic C-terminal tail,PROPKA,5.5,-5.4983
+SYNGR3,cytosolic C-terminal tail,PROPKA,5.55,-5.548
+SYNGR3,cytosolic C-terminal tail,PROPKA,5.6,-5.5933
+SYNGR3,cytosolic C-terminal tail,PROPKA,5.65,-5.6343
+SYNGR3,cytosolic C-terminal tail,PROPKA,5.7,-5.6715
+SYNGR3,cytosolic C-terminal tail,PROPKA,5.75,-5.7052
+SYNGR3,cytosolic C-terminal tail,PROPKA,5.8,-5.7356
+SYNGR3,cytosolic C-terminal tail,PROPKA,5.85,-5.7631
+SYNGR3,cytosolic C-terminal tail,PROPKA,5.9,-5.7878
+SYNGR3,cytosolic C-terminal tail,PROPKA,5.95,-5.8101
+SYNGR3,cytosolic C-terminal tail,PROPKA,6.0,-5.8301
+SYNGR3,cytosolic C-terminal tail,PROPKA,6.05,-5.8481
+SYNGR3,cytosolic C-terminal tail,PROPKA,6.1,-5.8643
+SYNGR3,cytosolic C-terminal tail,PROPKA,6.15,-5.8789
+SYNGR3,cytosolic C-terminal tail,PROPKA,6.2,-5.8919
+SYNGR3,cytosolic C-terminal tail,PROPKA,6.25,-5.9036
+SYNGR3,cytosolic C-terminal tail,PROPKA,6.3,-5.9141
+SYNGR3,cytosolic C-terminal tail,PROPKA,6.35,-5.9235
+SYNGR3,cytosolic C-terminal tail,PROPKA,6.4,-5.9319
+SYNGR3,cytosolic C-terminal tail,PROPKA,6.45,-5.9395
+SYNGR3,cytosolic C-terminal tail,PROPKA,6.5,-5.9463
+SYNGR3,cytosolic C-terminal tail,PROPKA,6.55,-5.9524
+SYNGR3,cytosolic C-terminal tail,PROPKA,6.6,-5.9579
+SYNGR3,cytosolic C-terminal tail,PROPKA,6.65,-5.9629
+SYNGR3,cytosolic C-terminal tail,PROPKA,6.7,-5.9674
+SYNGR3,cytosolic C-terminal tail,PROPKA,6.75,-5.9715
+SYNGR3,cytosolic C-terminal tail,PROPKA,6.8,-5.9752
+SYNGR3,cytosolic C-terminal tail,PROPKA,6.85,-5.9785
+SYNGR3,cytosolic C-terminal tail,PROPKA,6.9,-5.9816
+SYNGR3,cytosolic C-terminal tail,PROPKA,6.95,-5.9845
+SYNGR3,cytosolic C-terminal tail,PROPKA,7.0,-5.9871
+SYNGR3,cytosolic C-terminal tail,PROPKA,7.05,-5.9896
+SYNGR3,cytosolic C-terminal tail,PROPKA,7.1,-5.9919
+SYNGR3,cytosolic C-terminal tail,PROPKA,7.15,-5.9941
+SYNGR3,cytosolic C-terminal tail,PROPKA,7.2,-5.9963
+SYNGR3,cytosolic C-terminal tail,PROPKA,7.25,-5.9984
+SYNGR3,cytosolic C-terminal tail,PROPKA,7.3,-6.0005
+SYNGR3,cytosolic C-terminal tail,PROPKA,7.35,-6.0026
+SYNGR3,cytosolic C-terminal tail,PROPKA,7.4,-6.0047
+SYNGR3,cytosolic C-terminal tail,PROPKA,7.45,-6.0069
+SYNGR3,cytosolic C-terminal tail,PROPKA,7.5,-6.0092
+SYNGR3,cytosolic C-terminal tail,PROPKA,7.55,-6.0116
+SYNGR3,cytosolic C-terminal tail,PROPKA,7.6,-6.0141
+SYNGR3,cytosolic C-terminal tail,PROPKA,7.65,-6.0169
+SYNGR3,cytosolic C-terminal tail,PROPKA,7.7,-6.0198
+SYNGR3,cytosolic C-terminal tail,PROPKA,7.75,-6.0231
+SYNGR3,cytosolic C-terminal tail,PROPKA,7.8,-6.0266
+SYNGR3,cytosolic C-terminal tail,PROPKA,7.85,-6.0304
+SYNGR3,cytosolic C-terminal tail,PROPKA,7.9,-6.0347
+SYNGR3,cytosolic C-terminal tail,PROPKA,7.95,-6.0394
+SYNGR3,cytosolic C-terminal tail,PROPKA,8.0,-6.0446
+SYNGR3,cytosolic C-terminal tail,model pKa,4.0,-2.0505
+SYNGR3,cytosolic C-terminal tail,model pKa,4.05,-2.2039
+SYNGR3,cytosolic C-terminal tail,model pKa,4.1,-2.3595
+SYNGR3,cytosolic C-terminal tail,model pKa,4.15,-2.5167
+SYNGR3,cytosolic C-terminal tail,model pKa,4.2,-2.675
+SYNGR3,cytosolic C-terminal tail,model pKa,4.25,-2.8341
+SYNGR3,cytosolic C-terminal tail,model pKa,4.3,-2.9934
+SYNGR3,cytosolic C-terminal tail,model pKa,4.35,-3.1522
+SYNGR3,cytosolic C-terminal tail,model pKa,4.4,-3.3099
+SYNGR3,cytosolic C-terminal tail,model pKa,4.45,-3.4659
+SYNGR3,cytosolic C-terminal tail,model pKa,4.5,-3.6196
+SYNGR3,cytosolic C-terminal tail,model pKa,4.55,-3.7703
+SYNGR3,cytosolic C-terminal tail,model pKa,4.6,-3.9174
+SYNGR3,cytosolic C-terminal tail,model pKa,4.65,-4.0602
+SYNGR3,cytosolic C-terminal tail,model pKa,4.7,-4.1983
+SYNGR3,cytosolic C-terminal tail,model pKa,4.75,-4.3311
+SYNGR3,cytosolic C-terminal tail,model pKa,4.8,-4.4583
+SYNGR3,cytosolic C-terminal tail,model pKa,4.85,-4.5794
+SYNGR3,cytosolic C-terminal tail,model pKa,4.9,-4.6943
+SYNGR3,cytosolic C-terminal tail,model pKa,4.95,-4.8028
+SYNGR3,cytosolic C-terminal tail,model pKa,5.0,-4.9047
+SYNGR3,cytosolic C-terminal tail,model pKa,5.05,-5.0002
+SYNGR3,cytosolic C-terminal tail,model pKa,5.1,-5.0891
+SYNGR3,cytosolic C-terminal tail,model pKa,5.15,-5.1718
+SYNGR3,cytosolic C-terminal tail,model pKa,5.2,-5.2483
+SYNGR3,cytosolic C-terminal tail,model pKa,5.25,-5.3188
+SYNGR3,cytosolic C-terminal tail,model pKa,5.3,-5.3837
+SYNGR3,cytosolic C-terminal tail,model pKa,5.35,-5.4432
+SYNGR3,cytosolic C-terminal tail,model pKa,5.4,-5.4976
+SYNGR3,cytosolic C-terminal tail,model pKa,5.45,-5.5472
+SYNGR3,cytosolic C-terminal tail,model pKa,5.5,-5.5924
+SYNGR3,cytosolic C-terminal tail,model pKa,5.55,-5.6335
+SYNGR3,cytosolic C-terminal tail,model pKa,5.6,-5.6707
+SYNGR3,cytosolic C-terminal tail,model pKa,5.65,-5.7044
+SYNGR3,cytosolic C-terminal tail,model pKa,5.7,-5.7348
+SYNGR3,cytosolic C-terminal tail,model pKa,5.75,-5.7623
+SYNGR3,cytosolic C-terminal tail,model pKa,5.8,-5.7871
+SYNGR3,cytosolic C-terminal tail,model pKa,5.85,-5.8094
+SYNGR3,cytosolic C-terminal tail,model pKa,5.9,-5.8295
+SYNGR3,cytosolic C-terminal tail,model pKa,5.95,-5.8476
+SYNGR3,cytosolic C-terminal tail,model pKa,6.0,-5.8638
+SYNGR3,cytosolic C-terminal tail,model pKa,6.05,-5.8784
+SYNGR3,cytosolic C-terminal tail,model pKa,6.1,-5.8914
+SYNGR3,cytosolic C-terminal tail,model pKa,6.15,-5.9031
+SYNGR3,cytosolic C-terminal tail,model pKa,6.2,-5.9137
+SYNGR3,cytosolic C-terminal tail,model pKa,6.25,-5.9231
+SYNGR3,cytosolic C-terminal tail,model pKa,6.3,-5.9316
+SYNGR3,cytosolic C-terminal tail,model pKa,6.35,-5.9391
+SYNGR3,cytosolic C-terminal tail,model pKa,6.4,-5.946
+SYNGR3,cytosolic C-terminal tail,model pKa,6.45,-5.9521
+SYNGR3,cytosolic C-terminal tail,model pKa,6.5,-5.9576
+SYNGR3,cytosolic C-terminal tail,model pKa,6.55,-5.9626
+SYNGR3,cytosolic C-terminal tail,model pKa,6.6,-5.967
+SYNGR3,cytosolic C-terminal tail,model pKa,6.65,-5.9711
+SYNGR3,cytosolic C-terminal tail,model pKa,6.7,-5.9748
+SYNGR3,cytosolic C-terminal tail,model pKa,6.75,-5.9781
+SYNGR3,cytosolic C-terminal tail,model pKa,6.8,-5.9812
+SYNGR3,cytosolic C-terminal tail,model pKa,6.85,-5.984
+SYNGR3,cytosolic C-terminal tail,model pKa,6.9,-5.9866
+SYNGR3,cytosolic C-terminal tail,model pKa,6.95,-5.989
+SYNGR3,cytosolic C-terminal tail,model pKa,7.0,-5.9913
+SYNGR3,cytosolic C-terminal tail,model pKa,7.05,-5.9935
+SYNGR3,cytosolic C-terminal tail,model pKa,7.1,-5.9955
+SYNGR3,cytosolic C-terminal tail,model pKa,7.15,-5.9976
+SYNGR3,cytosolic C-terminal tail,model pKa,7.2,-5.9996
+SYNGR3,cytosolic C-terminal tail,model pKa,7.25,-6.0015
+SYNGR3,cytosolic C-terminal tail,model pKa,7.3,-6.0035
+SYNGR3,cytosolic C-terminal tail,model pKa,7.35,-6.0056
+SYNGR3,cytosolic C-terminal tail,model pKa,7.4,-6.0077
+SYNGR3,cytosolic C-terminal tail,model pKa,7.45,-6.01
+SYNGR3,cytosolic C-terminal tail,model pKa,7.5,-6.0123
+SYNGR3,cytosolic C-terminal tail,model pKa,7.55,-6.0148
+SYNGR3,cytosolic C-terminal tail,model pKa,7.6,-6.0176
+SYNGR3,cytosolic C-terminal tail,model pKa,7.65,-6.0205
+SYNGR3,cytosolic C-terminal tail,model pKa,7.7,-6.0237
+SYNGR3,cytosolic C-terminal tail,model pKa,7.75,-6.0272
+SYNGR3,cytosolic C-terminal tail,model pKa,7.8,-6.0311
+SYNGR3,cytosolic C-terminal tail,model pKa,7.85,-6.0354
+SYNGR3,cytosolic C-terminal tail,model pKa,7.9,-6.0401
+SYNGR3,cytosolic C-terminal tail,model pKa,7.95,-6.0454
+SYNGR3,cytosolic C-terminal tail,model pKa,8.0,-6.0513
+SYNGR3,whole protein,PROPKA,4.0,10.2899
+SYNGR3,whole protein,PROPKA,4.05,9.9765
+SYNGR3,whole protein,PROPKA,4.1,9.6584
+SYNGR3,whole protein,PROPKA,4.15,9.3363
+SYNGR3,whole protein,PROPKA,4.2,9.0109
+SYNGR3,whole protein,PROPKA,4.25,8.6829
+SYNGR3,whole protein,PROPKA,4.3,8.3533
+SYNGR3,whole protein,PROPKA,4.35,8.0231
+SYNGR3,whole protein,PROPKA,4.4,7.6931
+SYNGR3,whole protein,PROPKA,4.45,7.3646
+SYNGR3,whole protein,PROPKA,4.5,7.0387
+SYNGR3,whole protein,PROPKA,4.55,6.7164
+SYNGR3,whole protein,PROPKA,4.6,6.3989
+SYNGR3,whole protein,PROPKA,4.65,6.0873
+SYNGR3,whole protein,PROPKA,4.7,5.7827
+SYNGR3,whole protein,PROPKA,4.75,5.486
+SYNGR3,whole protein,PROPKA,4.8,5.1983
+SYNGR3,whole protein,PROPKA,4.85,4.9202
+SYNGR3,whole protein,PROPKA,4.9,4.6525
+SYNGR3,whole protein,PROPKA,4.95,4.3957
+SYNGR3,whole protein,PROPKA,5.0,4.1503
+SYNGR3,whole protein,PROPKA,5.05,3.9166
+SYNGR3,whole protein,PROPKA,5.1,3.6947
+SYNGR3,whole protein,PROPKA,5.15,3.4849
+SYNGR3,whole protein,PROPKA,5.2,3.287
+SYNGR3,whole protein,PROPKA,5.25,3.101
+SYNGR3,whole protein,PROPKA,5.3,2.9265
+SYNGR3,whole protein,PROPKA,5.35,2.7635
+SYNGR3,whole protein,PROPKA,5.4,2.6115
+SYNGR3,whole protein,PROPKA,5.45,2.4702
+SYNGR3,whole protein,PROPKA,5.5,2.3391
+SYNGR3,whole protein,PROPKA,5.55,2.2178
+SYNGR3,whole protein,PROPKA,5.6,2.1059
+SYNGR3,whole protein,PROPKA,5.65,2.0028
+SYNGR3,whole protein,PROPKA,5.7,1.9081
+SYNGR3,whole protein,PROPKA,5.75,1.8213
+SYNGR3,whole protein,PROPKA,5.8,1.7419
+SYNGR3,whole protein,PROPKA,5.85,1.6694
+SYNGR3,whole protein,PROPKA,5.9,1.6033
+SYNGR3,whole protein,PROPKA,5.95,1.5431
+SYNGR3,whole protein,PROPKA,6.0,1.4885
+SYNGR3,whole protein,PROPKA,6.05,1.4389
+SYNGR3,whole protein,PROPKA,6.1,1.394
+SYNGR3,whole protein,PROPKA,6.15,1.3534
+SYNGR3,whole protein,PROPKA,6.2,1.3167
+SYNGR3,whole protein,PROPKA,6.25,1.2836
+SYNGR3,whole protein,PROPKA,6.3,1.2537
+SYNGR3,whole protein,PROPKA,6.35,1.2268
+SYNGR3,whole protein,PROPKA,6.4,1.2025
+SYNGR3,whole protein,PROPKA,6.45,1.1807
+SYNGR3,whole protein,PROPKA,6.5,1.161
+SYNGR3,whole protein,PROPKA,6.55,1.1433
+SYNGR3,whole protein,PROPKA,6.6,1.1273
+SYNGR3,whole protein,PROPKA,6.65,1.1129
+SYNGR3,whole protein,PROPKA,6.7,1.0999
+SYNGR3,whole protein,PROPKA,6.75,1.0882
+SYNGR3,whole protein,PROPKA,6.8,1.0776
+SYNGR3,whole protein,PROPKA,6.85,1.0679
+SYNGR3,whole protein,PROPKA,6.9,1.0592
+SYNGR3,whole protein,PROPKA,6.95,1.0511
+SYNGR3,whole protein,PROPKA,7.0,1.0438
+SYNGR3,whole protein,PROPKA,7.05,1.037
+SYNGR3,whole protein,PROPKA,7.1,1.0306
+SYNGR3,whole protein,PROPKA,7.15,1.0247
+SYNGR3,whole protein,PROPKA,7.2,1.0191
+SYNGR3,whole protein,PROPKA,7.25,1.0137
+SYNGR3,whole protein,PROPKA,7.3,1.0085
+SYNGR3,whole protein,PROPKA,7.35,1.0034
+SYNGR3,whole protein,PROPKA,7.4,0.9984
+SYNGR3,whole protein,PROPKA,7.45,0.9934
+SYNGR3,whole protein,PROPKA,7.5,0.9882
+SYNGR3,whole protein,PROPKA,7.55,0.9829
+SYNGR3,whole protein,PROPKA,7.6,0.9774
+SYNGR3,whole protein,PROPKA,7.65,0.9716
+SYNGR3,whole protein,PROPKA,7.7,0.9654
+SYNGR3,whole protein,PROPKA,7.75,0.9588
+SYNGR3,whole protein,PROPKA,7.8,0.9517
+SYNGR3,whole protein,PROPKA,7.85,0.9439
+SYNGR3,whole protein,PROPKA,7.9,0.9354
+SYNGR3,whole protein,PROPKA,7.95,0.9261
+SYNGR3,whole protein,PROPKA,8.0,0.9159
+SYNGR3,whole protein,model pKa,4.0,9.5499
+SYNGR3,whole protein,model pKa,4.05,9.17
+SYNGR3,whole protein,model pKa,4.1,8.7894
+SYNGR3,whole protein,model pKa,4.15,8.4096
+SYNGR3,whole protein,model pKa,4.2,8.0318
+SYNGR3,whole protein,model pKa,4.25,7.6574
+SYNGR3,whole protein,model pKa,4.3,7.2875
+SYNGR3,whole protein,model pKa,4.35,6.9235
+SYNGR3,whole protein,model pKa,4.4,6.5665
+SYNGR3,whole protein,model pKa,4.45,6.2178
+SYNGR3,whole protein,model pKa,4.5,5.8783
+SYNGR3,whole protein,model pKa,4.55,5.5492
+SYNGR3,whole protein,model pKa,4.6,5.2315
+SYNGR3,whole protein,model pKa,4.65,4.9258
+SYNGR3,whole protein,model pKa,4.7,4.6331
+SYNGR3,whole protein,model pKa,4.75,4.3539
+SYNGR3,whole protein,model pKa,4.8,4.0886
+SYNGR3,whole protein,model pKa,4.85,3.8377
+SYNGR3,whole protein,model pKa,4.9,3.6013
+SYNGR3,whole protein,model pKa,4.95,3.3794
+SYNGR3,whole protein,model pKa,5.0,3.1719
+SYNGR3,whole protein,model pKa,5.05,2.9786
+SYNGR3,whole protein,model pKa,5.1,2.7992
+SYNGR3,whole protein,model pKa,5.15,2.6332
+SYNGR3,whole protein,model pKa,5.2,2.4801
+SYNGR3,whole protein,model pKa,5.25,2.3393
+SYNGR3,whole protein,model pKa,5.3,2.2102
+SYNGR3,whole protein,model pKa,5.35,2.0921
+SYNGR3,whole protein,model pKa,5.4,1.9843
+SYNGR3,whole protein,model pKa,5.45,1.8862
+SYNGR3,whole protein,model pKa,5.5,1.797
+SYNGR3,whole protein,model pKa,5.55,1.7161
+SYNGR3,whole protein,model pKa,5.6,1.6428
+SYNGR3,whole protein,model pKa,5.65,1.5766
+SYNGR3,whole protein,model pKa,5.7,1.5167
+SYNGR3,whole protein,model pKa,5.75,1.4628
+SYNGR3,whole protein,model pKa,5.8,1.4141
+SYNGR3,whole protein,model pKa,5.85,1.3703
+SYNGR3,whole protein,model pKa,5.9,1.3309
+SYNGR3,whole protein,model pKa,5.95,1.2955
+SYNGR3,whole protein,model pKa,6.0,1.2637
+SYNGR3,whole protein,model pKa,6.05,1.235
+SYNGR3,whole protein,model pKa,6.1,1.2093
+SYNGR3,whole protein,model pKa,6.15,1.1862
+SYNGR3,whole protein,model pKa,6.2,1.1654
+SYNGR3,whole protein,model pKa,6.25,1.1467
+SYNGR3,whole protein,model pKa,6.3,1.1299
+SYNGR3,whole protein,model pKa,6.35,1.1147
+SYNGR3,whole protein,model pKa,6.4,1.101
+SYNGR3,whole protein,model pKa,6.45,1.0886
+SYNGR3,whole protein,model pKa,6.5,1.0773
+SYNGR3,whole protein,model pKa,6.55,1.067
+SYNGR3,whole protein,model pKa,6.6,1.0576
+SYNGR3,whole protein,model pKa,6.65,1.049
+SYNGR3,whole protein,model pKa,6.7,1.0409
+SYNGR3,whole protein,model pKa,6.75,1.0335
+SYNGR3,whole protein,model pKa,6.8,1.0264
+SYNGR3,whole protein,model pKa,6.85,1.0197
+SYNGR3,whole protein,model pKa,6.9,1.0132
+SYNGR3,whole protein,model pKa,6.95,1.007
+SYNGR3,whole protein,model pKa,7.0,1.0008
+SYNGR3,whole protein,model pKa,7.05,0.9946
+SYNGR3,whole protein,model pKa,7.1,0.9884
+SYNGR3,whole protein,model pKa,7.15,0.982
+SYNGR3,whole protein,model pKa,7.2,0.9754
+SYNGR3,whole protein,model pKa,7.25,0.9685
+SYNGR3,whole protein,model pKa,7.3,0.9613
+SYNGR3,whole protein,model pKa,7.35,0.9535
+SYNGR3,whole protein,model pKa,7.4,0.9451
+SYNGR3,whole protein,model pKa,7.45,0.9361
+SYNGR3,whole protein,model pKa,7.5,0.9263
+SYNGR3,whole protein,model pKa,7.55,0.9155
+SYNGR3,whole protein,model pKa,7.6,0.9038
+SYNGR3,whole protein,model pKa,7.65,0.8909
+SYNGR3,whole protein,model pKa,7.7,0.8767
+SYNGR3,whole protein,model pKa,7.75,0.861
+SYNGR3,whole protein,model pKa,7.8,0.8437
+SYNGR3,whole protein,model pKa,7.85,0.8247
+SYNGR3,whole protein,model pKa,7.9,0.8036
+SYNGR3,whole protein,model pKa,7.95,0.7804
+SYNGR3,whole protein,model pKa,8.0,0.7547
+SYNGR4,luminal face,PROPKA,4.0,2.4523
+SYNGR4,luminal face,PROPKA,4.05,2.3879
+SYNGR4,luminal face,PROPKA,4.1,2.3236
+SYNGR4,luminal face,PROPKA,4.15,2.2598
+SYNGR4,luminal face,PROPKA,4.2,2.1964
+SYNGR4,luminal face,PROPKA,4.25,2.1337
+SYNGR4,luminal face,PROPKA,4.3,2.0719
+SYNGR4,luminal face,PROPKA,4.35,2.0109
+SYNGR4,luminal face,PROPKA,4.4,1.9511
+SYNGR4,luminal face,PROPKA,4.45,1.8925
+SYNGR4,luminal face,PROPKA,4.5,1.8351
+SYNGR4,luminal face,PROPKA,4.55,1.7793
+SYNGR4,luminal face,PROPKA,4.6,1.725
+SYNGR4,luminal face,PROPKA,4.65,1.6724
+SYNGR4,luminal face,PROPKA,4.7,1.6216
+SYNGR4,luminal face,PROPKA,4.75,1.5725
+SYNGR4,luminal face,PROPKA,4.8,1.5254
+SYNGR4,luminal face,PROPKA,4.85,1.4802
+SYNGR4,luminal face,PROPKA,4.9,1.437
+SYNGR4,luminal face,PROPKA,4.95,1.3957
+SYNGR4,luminal face,PROPKA,5.0,1.3563
+SYNGR4,luminal face,PROPKA,5.05,1.3188
+SYNGR4,luminal face,PROPKA,5.1,1.2831
+SYNGR4,luminal face,PROPKA,5.15,1.249
+SYNGR4,luminal face,PROPKA,5.2,1.2165
+SYNGR4,luminal face,PROPKA,5.25,1.1855
+SYNGR4,luminal face,PROPKA,5.3,1.1557
+SYNGR4,luminal face,PROPKA,5.35,1.127
+SYNGR4,luminal face,PROPKA,5.4,1.0992
+SYNGR4,luminal face,PROPKA,5.45,1.0722
+SYNGR4,luminal face,PROPKA,5.5,1.0458
+SYNGR4,luminal face,PROPKA,5.55,1.0197
+SYNGR4,luminal face,PROPKA,5.6,0.9938
+SYNGR4,luminal face,PROPKA,5.65,0.9678
+SYNGR4,luminal face,PROPKA,5.7,0.9416
+SYNGR4,luminal face,PROPKA,5.75,0.915
+SYNGR4,luminal face,PROPKA,5.8,0.8877
+SYNGR4,luminal face,PROPKA,5.85,0.8596
+SYNGR4,luminal face,PROPKA,5.9,0.8305
+SYNGR4,luminal face,PROPKA,5.95,0.8002
+SYNGR4,luminal face,PROPKA,6.0,0.7687
+SYNGR4,luminal face,PROPKA,6.05,0.7357
+SYNGR4,luminal face,PROPKA,6.1,0.7011
+SYNGR4,luminal face,PROPKA,6.15,0.6649
+SYNGR4,luminal face,PROPKA,6.2,0.627
+SYNGR4,luminal face,PROPKA,6.25,0.5873
+SYNGR4,luminal face,PROPKA,6.3,0.5458
+SYNGR4,luminal face,PROPKA,6.35,0.5026
+SYNGR4,luminal face,PROPKA,6.4,0.4577
+SYNGR4,luminal face,PROPKA,6.45,0.4111
+SYNGR4,luminal face,PROPKA,6.5,0.3631
+SYNGR4,luminal face,PROPKA,6.55,0.3136
+SYNGR4,luminal face,PROPKA,6.6,0.2629
+SYNGR4,luminal face,PROPKA,6.65,0.2112
+SYNGR4,luminal face,PROPKA,6.7,0.1586
+SYNGR4,luminal face,PROPKA,6.75,0.1054
+SYNGR4,luminal face,PROPKA,6.8,0.0518
+SYNGR4,luminal face,PROPKA,6.85,-0.002
+SYNGR4,luminal face,PROPKA,6.9,-0.0557
+SYNGR4,luminal face,PROPKA,6.95,-0.1091
+SYNGR4,luminal face,PROPKA,7.0,-0.162
+SYNGR4,luminal face,PROPKA,7.05,-0.2141
+SYNGR4,luminal face,PROPKA,7.1,-0.2652
+SYNGR4,luminal face,PROPKA,7.15,-0.3151
+SYNGR4,luminal face,PROPKA,7.2,-0.3637
+SYNGR4,luminal face,PROPKA,7.25,-0.4107
+SYNGR4,luminal face,PROPKA,7.3,-0.4561
+SYNGR4,luminal face,PROPKA,7.35,-0.4996
+SYNGR4,luminal face,PROPKA,7.4,-0.5414
+SYNGR4,luminal face,PROPKA,7.45,-0.5811
+SYNGR4,luminal face,PROPKA,7.5,-0.619
+SYNGR4,luminal face,PROPKA,7.55,-0.6549
+SYNGR4,luminal face,PROPKA,7.6,-0.6889
+SYNGR4,luminal face,PROPKA,7.65,-0.7211
+SYNGR4,luminal face,PROPKA,7.7,-0.7514
+SYNGR4,luminal face,PROPKA,7.75,-0.7801
+SYNGR4,luminal face,PROPKA,7.8,-0.8072
+SYNGR4,luminal face,PROPKA,7.85,-0.8329
+SYNGR4,luminal face,PROPKA,7.9,-0.8572
+SYNGR4,luminal face,PROPKA,7.95,-0.8804
+SYNGR4,luminal face,PROPKA,8.0,-0.9027
+SYNGR4,luminal face,model pKa,4.0,2.9
+SYNGR4,luminal face,model pKa,4.05,2.8291
+SYNGR4,luminal face,model pKa,4.1,2.7564
+SYNGR4,luminal face,model pKa,4.15,2.6823
+SYNGR4,luminal face,model pKa,4.2,2.607
+SYNGR4,luminal face,model pKa,4.25,2.5308
+SYNGR4,luminal face,model pKa,4.3,2.454
+SYNGR4,luminal face,model pKa,4.35,2.3768
+SYNGR4,luminal face,model pKa,4.4,2.2996
+SYNGR4,luminal face,model pKa,4.45,2.2227
+SYNGR4,luminal face,model pKa,4.5,2.1465
+SYNGR4,luminal face,model pKa,4.55,2.0712
+SYNGR4,luminal face,model pKa,4.6,1.9973
+SYNGR4,luminal face,model pKa,4.65,1.9249
+SYNGR4,luminal face,model pKa,4.7,1.8543
+SYNGR4,luminal face,model pKa,4.75,1.7857
+SYNGR4,luminal face,model pKa,4.8,1.7194
+SYNGR4,luminal face,model pKa,4.85,1.6555
+SYNGR4,luminal face,model pKa,4.9,1.594
+SYNGR4,luminal face,model pKa,4.95,1.535
+SYNGR4,luminal face,model pKa,5.0,1.4784
+SYNGR4,luminal face,model pKa,5.05,1.4243
+SYNGR4,luminal face,model pKa,5.1,1.3725
+SYNGR4,luminal face,model pKa,5.15,1.3229
+SYNGR4,luminal face,model pKa,5.2,1.2753
+SYNGR4,luminal face,model pKa,5.25,1.2295
+SYNGR4,luminal face,model pKa,5.3,1.1853
+SYNGR4,luminal face,model pKa,5.35,1.1425
+SYNGR4,luminal face,model pKa,5.4,1.1007
+SYNGR4,luminal face,model pKa,5.45,1.0597
+SYNGR4,luminal face,model pKa,5.5,1.0192
+SYNGR4,luminal face,model pKa,5.55,0.979
+SYNGR4,luminal face,model pKa,5.6,0.9387
+SYNGR4,luminal face,model pKa,5.65,0.8981
+SYNGR4,luminal face,model pKa,5.7,0.8569
+SYNGR4,luminal face,model pKa,5.75,0.815
+SYNGR4,luminal face,model pKa,5.8,0.7719
+SYNGR4,luminal face,model pKa,5.85,0.7277
+SYNGR4,luminal face,model pKa,5.9,0.682
+SYNGR4,luminal face,model pKa,5.95,0.6348
+SYNGR4,luminal face,model pKa,6.0,0.5859
+SYNGR4,luminal face,model pKa,6.05,0.5353
+SYNGR4,luminal face,model pKa,6.1,0.483
+SYNGR4,luminal face,model pKa,6.15,0.4291
+SYNGR4,luminal face,model pKa,6.2,0.3735
+SYNGR4,luminal face,model pKa,6.25,0.3165
+SYNGR4,luminal face,model pKa,6.3,0.2583
+SYNGR4,luminal face,model pKa,6.35,0.1991
+SYNGR4,luminal face,model pKa,6.4,0.1391
+SYNGR4,luminal face,model pKa,6.45,0.0787
+SYNGR4,luminal face,model pKa,6.5,0.0181
+SYNGR4,luminal face,model pKa,6.55,-0.0422
+SYNGR4,luminal face,model pKa,6.6,-0.1019
+SYNGR4,luminal face,model pKa,6.65,-0.1607
+SYNGR4,luminal face,model pKa,6.7,-0.2183
+SYNGR4,luminal face,model pKa,6.75,-0.2743
+SYNGR4,luminal face,model pKa,6.8,-0.3286
+SYNGR4,luminal face,model pKa,6.85,-0.3809
+SYNGR4,luminal face,model pKa,6.9,-0.431
+SYNGR4,luminal face,model pKa,6.95,-0.4787
+SYNGR4,luminal face,model pKa,7.0,-0.5241
+SYNGR4,luminal face,model pKa,7.05,-0.567
+SYNGR4,luminal face,model pKa,7.1,-0.6075
+SYNGR4,luminal face,model pKa,7.15,-0.6455
+SYNGR4,luminal face,model pKa,7.2,-0.6811
+SYNGR4,luminal face,model pKa,7.25,-0.7145
+SYNGR4,luminal face,model pKa,7.3,-0.7457
+SYNGR4,luminal face,model pKa,7.35,-0.7749
+SYNGR4,luminal face,model pKa,7.4,-0.8022
+SYNGR4,luminal face,model pKa,7.45,-0.8278
+SYNGR4,luminal face,model pKa,7.5,-0.8518
+SYNGR4,luminal face,model pKa,7.55,-0.8744
+SYNGR4,luminal face,model pKa,7.6,-0.8958
+SYNGR4,luminal face,model pKa,7.65,-0.9162
+SYNGR4,luminal face,model pKa,7.7,-0.9358
+SYNGR4,luminal face,model pKa,7.75,-0.9547
+SYNGR4,luminal face,model pKa,7.8,-0.973
+SYNGR4,luminal face,model pKa,7.85,-0.9911
+SYNGR4,luminal face,model pKa,7.9,-1.009
+SYNGR4,luminal face,model pKa,7.95,-1.027
+SYNGR4,luminal face,model pKa,8.0,-1.0451
+SYNGR4,cytosolic face,PROPKA,4.0,8.2666
+SYNGR4,cytosolic face,PROPKA,4.05,8.1682
+SYNGR4,cytosolic face,PROPKA,4.1,8.0663
+SYNGR4,cytosolic face,PROPKA,4.15,7.9607
+SYNGR4,cytosolic face,PROPKA,4.2,7.8517
+SYNGR4,cytosolic face,PROPKA,4.25,7.7392
+SYNGR4,cytosolic face,PROPKA,4.3,7.6235
+SYNGR4,cytosolic face,PROPKA,4.35,7.5047
+SYNGR4,cytosolic face,PROPKA,4.4,7.3831
+SYNGR4,cytosolic face,PROPKA,4.45,7.259
+SYNGR4,cytosolic face,PROPKA,4.5,7.1327
+SYNGR4,cytosolic face,PROPKA,4.55,7.0048
+SYNGR4,cytosolic face,PROPKA,4.6,6.8754
+SYNGR4,cytosolic face,PROPKA,4.65,6.7451
+SYNGR4,cytosolic face,PROPKA,4.7,6.6144
+SYNGR4,cytosolic face,PROPKA,4.75,6.4837
+SYNGR4,cytosolic face,PROPKA,4.8,6.3533
+SYNGR4,cytosolic face,PROPKA,4.85,6.2239
+SYNGR4,cytosolic face,PROPKA,4.9,6.0957
+SYNGR4,cytosolic face,PROPKA,4.95,5.9693
+SYNGR4,cytosolic face,PROPKA,5.0,5.8449
+SYNGR4,cytosolic face,PROPKA,5.05,5.723
+SYNGR4,cytosolic face,PROPKA,5.1,5.6038
+SYNGR4,cytosolic face,PROPKA,5.15,5.4876
+SYNGR4,cytosolic face,PROPKA,5.2,5.3746
+SYNGR4,cytosolic face,PROPKA,5.25,5.2651
+SYNGR4,cytosolic face,PROPKA,5.3,5.1592
+SYNGR4,cytosolic face,PROPKA,5.35,5.057
+SYNGR4,cytosolic face,PROPKA,5.4,4.9585
+SYNGR4,cytosolic face,PROPKA,5.45,4.8638
+SYNGR4,cytosolic face,PROPKA,5.5,4.7728
+SYNGR4,cytosolic face,PROPKA,5.55,4.6855
+SYNGR4,cytosolic face,PROPKA,5.6,4.6018
+SYNGR4,cytosolic face,PROPKA,5.65,4.5215
+SYNGR4,cytosolic face,PROPKA,5.7,4.4444
+SYNGR4,cytosolic face,PROPKA,5.75,4.3704
+SYNGR4,cytosolic face,PROPKA,5.8,4.2993
+SYNGR4,cytosolic face,PROPKA,5.85,4.2309
+SYNGR4,cytosolic face,PROPKA,5.9,4.1649
+SYNGR4,cytosolic face,PROPKA,5.95,4.1012
+SYNGR4,cytosolic face,PROPKA,6.0,4.0396
+SYNGR4,cytosolic face,PROPKA,6.05,3.9798
+SYNGR4,cytosolic face,PROPKA,6.1,3.9218
+SYNGR4,cytosolic face,PROPKA,6.15,3.8655
+SYNGR4,cytosolic face,PROPKA,6.2,3.8106
+SYNGR4,cytosolic face,PROPKA,6.25,3.7571
+SYNGR4,cytosolic face,PROPKA,6.3,3.7051
+SYNGR4,cytosolic face,PROPKA,6.35,3.6543
+SYNGR4,cytosolic face,PROPKA,6.4,3.6049
+SYNGR4,cytosolic face,PROPKA,6.45,3.5567
+SYNGR4,cytosolic face,PROPKA,6.5,3.5098
+SYNGR4,cytosolic face,PROPKA,6.55,3.4641
+SYNGR4,cytosolic face,PROPKA,6.6,3.4197
+SYNGR4,cytosolic face,PROPKA,6.65,3.3766
+SYNGR4,cytosolic face,PROPKA,6.7,3.3346
+SYNGR4,cytosolic face,PROPKA,6.75,3.2938
+SYNGR4,cytosolic face,PROPKA,6.8,3.254
+SYNGR4,cytosolic face,PROPKA,6.85,3.2153
+SYNGR4,cytosolic face,PROPKA,6.9,3.1774
+SYNGR4,cytosolic face,PROPKA,6.95,3.1403
+SYNGR4,cytosolic face,PROPKA,7.0,3.1039
+SYNGR4,cytosolic face,PROPKA,7.05,3.0679
+SYNGR4,cytosolic face,PROPKA,7.1,3.0323
+SYNGR4,cytosolic face,PROPKA,7.15,2.9968
+SYNGR4,cytosolic face,PROPKA,7.2,2.9613
+SYNGR4,cytosolic face,PROPKA,7.25,2.9257
+SYNGR4,cytosolic face,PROPKA,7.3,2.8898
+SYNGR4,cytosolic face,PROPKA,7.35,2.8534
+SYNGR4,cytosolic face,PROPKA,7.4,2.8163
+SYNGR4,cytosolic face,PROPKA,7.45,2.7786
+SYNGR4,cytosolic face,PROPKA,7.5,2.74
+SYNGR4,cytosolic face,PROPKA,7.55,2.7005
+SYNGR4,cytosolic face,PROPKA,7.6,2.6601
+SYNGR4,cytosolic face,PROPKA,7.65,2.6186
+SYNGR4,cytosolic face,PROPKA,7.7,2.5761
+SYNGR4,cytosolic face,PROPKA,7.75,2.5326
+SYNGR4,cytosolic face,PROPKA,7.8,2.4882
+SYNGR4,cytosolic face,PROPKA,7.85,2.4428
+SYNGR4,cytosolic face,PROPKA,7.9,2.3965
+SYNGR4,cytosolic face,PROPKA,7.95,2.3494
+SYNGR4,cytosolic face,PROPKA,8.0,2.3016
+SYNGR4,cytosolic face,model pKa,4.0,7.5832
+SYNGR4,cytosolic face,model pKa,4.05,7.3885
+SYNGR4,cytosolic face,model pKa,4.1,7.1923
+SYNGR4,cytosolic face,model pKa,4.15,6.9954
+SYNGR4,cytosolic face,model pKa,4.2,6.7984
+SYNGR4,cytosolic face,model pKa,4.25,6.602
+SYNGR4,cytosolic face,model pKa,4.3,6.4071
+SYNGR4,cytosolic face,model pKa,4.35,6.2142
+SYNGR4,cytosolic face,model pKa,4.4,6.0241
+SYNGR4,cytosolic face,model pKa,4.45,5.8375
+SYNGR4,cytosolic face,model pKa,4.5,5.6551
+SYNGR4,cytosolic face,model pKa,4.55,5.4774
+SYNGR4,cytosolic face,model pKa,4.6,5.3051
+SYNGR4,cytosolic face,model pKa,4.65,5.1387
+SYNGR4,cytosolic face,model pKa,4.7,4.9786
+SYNGR4,cytosolic face,model pKa,4.75,4.8252
+SYNGR4,cytosolic face,model pKa,4.8,4.6788
+SYNGR4,cytosolic face,model pKa,4.85,4.5397
+SYNGR4,cytosolic face,model pKa,4.9,4.4079
+SYNGR4,cytosolic face,model pKa,4.95,4.2836
+SYNGR4,cytosolic face,model pKa,5.0,4.1666
+SYNGR4,cytosolic face,model pKa,5.05,4.0569
+SYNGR4,cytosolic face,model pKa,5.1,3.9543
+SYNGR4,cytosolic face,model pKa,5.15,3.8584
+SYNGR4,cytosolic face,model pKa,5.2,3.769
+SYNGR4,cytosolic face,model pKa,5.25,3.6858
+SYNGR4,cytosolic face,model pKa,5.3,3.6083
+SYNGR4,cytosolic face,model pKa,5.35,3.5361
+SYNGR4,cytosolic face,model pKa,5.4,3.4689
+SYNGR4,cytosolic face,model pKa,5.45,3.4061
+SYNGR4,cytosolic face,model pKa,5.5,3.3474
+SYNGR4,cytosolic face,model pKa,5.55,3.2924
+SYNGR4,cytosolic face,model pKa,5.6,3.2405
+SYNGR4,cytosolic face,model pKa,5.65,3.1914
+SYNGR4,cytosolic face,model pKa,5.7,3.1447
+SYNGR4,cytosolic face,model pKa,5.75,3.1001
+SYNGR4,cytosolic face,model pKa,5.8,3.0571
+SYNGR4,cytosolic face,model pKa,5.85,3.0156
+SYNGR4,cytosolic face,model pKa,5.9,2.9751
+SYNGR4,cytosolic face,model pKa,5.95,2.9354
+SYNGR4,cytosolic face,model pKa,6.0,2.8963
+SYNGR4,cytosolic face,model pKa,6.05,2.8577
+SYNGR4,cytosolic face,model pKa,6.1,2.8193
+SYNGR4,cytosolic face,model pKa,6.15,2.781
+SYNGR4,cytosolic face,model pKa,6.2,2.7428
+SYNGR4,cytosolic face,model pKa,6.25,2.7045
+SYNGR4,cytosolic face,model pKa,6.3,2.6662
+SYNGR4,cytosolic face,model pKa,6.35,2.6279
+SYNGR4,cytosolic face,model pKa,6.4,2.5896
+SYNGR4,cytosolic face,model pKa,6.45,2.5513
+SYNGR4,cytosolic face,model pKa,6.5,2.5131
+SYNGR4,cytosolic face,model pKa,6.55,2.4752
+SYNGR4,cytosolic face,model pKa,6.6,2.4375
+SYNGR4,cytosolic face,model pKa,6.65,2.4002
+SYNGR4,cytosolic face,model pKa,6.7,2.3633
+SYNGR4,cytosolic face,model pKa,6.75,2.3268
+SYNGR4,cytosolic face,model pKa,6.8,2.2909
+SYNGR4,cytosolic face,model pKa,6.85,2.2556
+SYNGR4,cytosolic face,model pKa,6.9,2.2208
+SYNGR4,cytosolic face,model pKa,6.95,2.1864
+SYNGR4,cytosolic face,model pKa,7.0,2.1526
+SYNGR4,cytosolic face,model pKa,7.05,2.1192
+SYNGR4,cytosolic face,model pKa,7.1,2.0861
+SYNGR4,cytosolic face,model pKa,7.15,2.0532
+SYNGR4,cytosolic face,model pKa,7.2,2.0204
+SYNGR4,cytosolic face,model pKa,7.25,1.9876
+SYNGR4,cytosolic face,model pKa,7.3,1.9546
+SYNGR4,cytosolic face,model pKa,7.35,1.9213
+SYNGR4,cytosolic face,model pKa,7.4,1.8877
+SYNGR4,cytosolic face,model pKa,7.45,1.8534
+SYNGR4,cytosolic face,model pKa,7.5,1.8186
+SYNGR4,cytosolic face,model pKa,7.55,1.783
+SYNGR4,cytosolic face,model pKa,7.6,1.7465
+SYNGR4,cytosolic face,model pKa,7.65,1.7092
+SYNGR4,cytosolic face,model pKa,7.7,1.671
+SYNGR4,cytosolic face,model pKa,7.75,1.6317
+SYNGR4,cytosolic face,model pKa,7.8,1.5916
+SYNGR4,cytosolic face,model pKa,7.85,1.5504
+SYNGR4,cytosolic face,model pKa,7.9,1.5084
+SYNGR4,cytosolic face,model pKa,7.95,1.4655
+SYNGR4,cytosolic face,model pKa,8.0,1.4217
+SYNGR4,cytosolic C-terminal tail,PROPKA,4.0,1.8734
+SYNGR4,cytosolic C-terminal tail,PROPKA,4.05,1.7859
+SYNGR4,cytosolic C-terminal tail,PROPKA,4.1,1.699
+SYNGR4,cytosolic C-terminal tail,PROPKA,4.15,1.613
+SYNGR4,cytosolic C-terminal tail,PROPKA,4.2,1.5282
+SYNGR4,cytosolic C-terminal tail,PROPKA,4.25,1.4448
+SYNGR4,cytosolic C-terminal tail,PROPKA,4.3,1.3631
+SYNGR4,cytosolic C-terminal tail,PROPKA,4.35,1.2832
+SYNGR4,cytosolic C-terminal tail,PROPKA,4.4,1.2054
+SYNGR4,cytosolic C-terminal tail,PROPKA,4.45,1.1299
+SYNGR4,cytosolic C-terminal tail,PROPKA,4.5,1.0567
+SYNGR4,cytosolic C-terminal tail,PROPKA,4.55,0.9861
+SYNGR4,cytosolic C-terminal tail,PROPKA,4.6,0.9182
+SYNGR4,cytosolic C-terminal tail,PROPKA,4.65,0.853
+SYNGR4,cytosolic C-terminal tail,PROPKA,4.7,0.7906
+SYNGR4,cytosolic C-terminal tail,PROPKA,4.75,0.7312
+SYNGR4,cytosolic C-terminal tail,PROPKA,4.8,0.6748
+SYNGR4,cytosolic C-terminal tail,PROPKA,4.85,0.6213
+SYNGR4,cytosolic C-terminal tail,PROPKA,4.9,0.5709
+SYNGR4,cytosolic C-terminal tail,PROPKA,4.95,0.5234
+SYNGR4,cytosolic C-terminal tail,PROPKA,5.0,0.4789
+SYNGR4,cytosolic C-terminal tail,PROPKA,5.05,0.4374
+SYNGR4,cytosolic C-terminal tail,PROPKA,5.1,0.3987
+SYNGR4,cytosolic C-terminal tail,PROPKA,5.15,0.3628
+SYNGR4,cytosolic C-terminal tail,PROPKA,5.2,0.3295
+SYNGR4,cytosolic C-terminal tail,PROPKA,5.25,0.2988
+SYNGR4,cytosolic C-terminal tail,PROPKA,5.3,0.2706
+SYNGR4,cytosolic C-terminal tail,PROPKA,5.35,0.2446
+SYNGR4,cytosolic C-terminal tail,PROPKA,5.4,0.2209
+SYNGR4,cytosolic C-terminal tail,PROPKA,5.45,0.1992
+SYNGR4,cytosolic C-terminal tail,PROPKA,5.5,0.1794
+SYNGR4,cytosolic C-terminal tail,PROPKA,5.55,0.1614
+SYNGR4,cytosolic C-terminal tail,PROPKA,5.6,0.1451
+SYNGR4,cytosolic C-terminal tail,PROPKA,5.65,0.1303
+SYNGR4,cytosolic C-terminal tail,PROPKA,5.7,0.1168
+SYNGR4,cytosolic C-terminal tail,PROPKA,5.75,0.1047
+SYNGR4,cytosolic C-terminal tail,PROPKA,5.8,0.0937
+SYNGR4,cytosolic C-terminal tail,PROPKA,5.85,0.0838
+SYNGR4,cytosolic C-terminal tail,PROPKA,5.9,0.0749
+SYNGR4,cytosolic C-terminal tail,PROPKA,5.95,0.0669
+SYNGR4,cytosolic C-terminal tail,PROPKA,6.0,0.0596
+SYNGR4,cytosolic C-terminal tail,PROPKA,6.05,0.0531
+SYNGR4,cytosolic C-terminal tail,PROPKA,6.1,0.0472
+SYNGR4,cytosolic C-terminal tail,PROPKA,6.15,0.0419
+SYNGR4,cytosolic C-terminal tail,PROPKA,6.2,0.0371
+SYNGR4,cytosolic C-terminal tail,PROPKA,6.25,0.0328
+SYNGR4,cytosolic C-terminal tail,PROPKA,6.3,0.0289
+SYNGR4,cytosolic C-terminal tail,PROPKA,6.35,0.0253
+SYNGR4,cytosolic C-terminal tail,PROPKA,6.4,0.0221
+SYNGR4,cytosolic C-terminal tail,PROPKA,6.45,0.0192
+SYNGR4,cytosolic C-terminal tail,PROPKA,6.5,0.0165
+SYNGR4,cytosolic C-terminal tail,PROPKA,6.55,0.014
+SYNGR4,cytosolic C-terminal tail,PROPKA,6.6,0.0116
+SYNGR4,cytosolic C-terminal tail,PROPKA,6.65,0.0095
+SYNGR4,cytosolic C-terminal tail,PROPKA,6.7,0.0074
+SYNGR4,cytosolic C-terminal tail,PROPKA,6.75,0.0055
+SYNGR4,cytosolic C-terminal tail,PROPKA,6.8,0.0036
+SYNGR4,cytosolic C-terminal tail,PROPKA,6.85,0.0018
+SYNGR4,cytosolic C-terminal tail,PROPKA,6.9,-0.0
+SYNGR4,cytosolic C-terminal tail,PROPKA,6.95,-0.0018
+SYNGR4,cytosolic C-terminal tail,PROPKA,7.0,-0.0037
+SYNGR4,cytosolic C-terminal tail,PROPKA,7.05,-0.0055
+SYNGR4,cytosolic C-terminal tail,PROPKA,7.1,-0.0075
+SYNGR4,cytosolic C-terminal tail,PROPKA,7.15,-0.0095
+SYNGR4,cytosolic C-terminal tail,PROPKA,7.2,-0.0117
+SYNGR4,cytosolic C-terminal tail,PROPKA,7.25,-0.014
+SYNGR4,cytosolic C-terminal tail,PROPKA,7.3,-0.0165
+SYNGR4,cytosolic C-terminal tail,PROPKA,7.35,-0.0192
+SYNGR4,cytosolic C-terminal tail,PROPKA,7.4,-0.0222
+SYNGR4,cytosolic C-terminal tail,PROPKA,7.45,-0.0254
+SYNGR4,cytosolic C-terminal tail,PROPKA,7.5,-0.0289
+SYNGR4,cytosolic C-terminal tail,PROPKA,7.55,-0.0328
+SYNGR4,cytosolic C-terminal tail,PROPKA,7.6,-0.0372
+SYNGR4,cytosolic C-terminal tail,PROPKA,7.65,-0.0419
+SYNGR4,cytosolic C-terminal tail,PROPKA,7.7,-0.0472
+SYNGR4,cytosolic C-terminal tail,PROPKA,7.75,-0.0531
+SYNGR4,cytosolic C-terminal tail,PROPKA,7.8,-0.0596
+SYNGR4,cytosolic C-terminal tail,PROPKA,7.85,-0.0668
+SYNGR4,cytosolic C-terminal tail,PROPKA,7.9,-0.0748
+SYNGR4,cytosolic C-terminal tail,PROPKA,7.95,-0.0836
+SYNGR4,cytosolic C-terminal tail,PROPKA,8.0,-0.0934
+SYNGR4,cytosolic C-terminal tail,model pKa,4.0,1.6703
+SYNGR4,cytosolic C-terminal tail,model pKa,4.05,1.5817
+SYNGR4,cytosolic C-terminal tail,model pKa,4.1,1.4948
+SYNGR4,cytosolic C-terminal tail,model pKa,4.15,1.4096
+SYNGR4,cytosolic C-terminal tail,model pKa,4.2,1.3265
+SYNGR4,cytosolic C-terminal tail,model pKa,4.25,1.2457
+SYNGR4,cytosolic C-terminal tail,model pKa,4.3,1.1672
+SYNGR4,cytosolic C-terminal tail,model pKa,4.35,1.0913
+SYNGR4,cytosolic C-terminal tail,model pKa,4.4,1.0182
+SYNGR4,cytosolic C-terminal tail,model pKa,4.45,0.9478
+SYNGR4,cytosolic C-terminal tail,model pKa,4.5,0.8804
+SYNGR4,cytosolic C-terminal tail,model pKa,4.55,0.8159
+SYNGR4,cytosolic C-terminal tail,model pKa,4.6,0.7545
+SYNGR4,cytosolic C-terminal tail,model pKa,4.65,0.6963
+SYNGR4,cytosolic C-terminal tail,model pKa,4.7,0.6411
+SYNGR4,cytosolic C-terminal tail,model pKa,4.75,0.589
+SYNGR4,cytosolic C-terminal tail,model pKa,4.8,0.5401
+SYNGR4,cytosolic C-terminal tail,model pKa,4.85,0.4942
+SYNGR4,cytosolic C-terminal tail,model pKa,4.9,0.4514
+SYNGR4,cytosolic C-terminal tail,model pKa,4.95,0.4115
+SYNGR4,cytosolic C-terminal tail,model pKa,5.0,0.3744
+SYNGR4,cytosolic C-terminal tail,model pKa,5.05,0.3401
+SYNGR4,cytosolic C-terminal tail,model pKa,5.1,0.3085
+SYNGR4,cytosolic C-terminal tail,model pKa,5.15,0.2794
+SYNGR4,cytosolic C-terminal tail,model pKa,5.2,0.2526
+SYNGR4,cytosolic C-terminal tail,model pKa,5.25,0.2281
+SYNGR4,cytosolic C-terminal tail,model pKa,5.3,0.2057
+SYNGR4,cytosolic C-terminal tail,model pKa,5.35,0.1853
+SYNGR4,cytosolic C-terminal tail,model pKa,5.4,0.1668
+SYNGR4,cytosolic C-terminal tail,model pKa,5.45,0.1499
+SYNGR4,cytosolic C-terminal tail,model pKa,5.5,0.1346
+SYNGR4,cytosolic C-terminal tail,model pKa,5.55,0.1208
+SYNGR4,cytosolic C-terminal tail,model pKa,5.6,0.1083
+SYNGR4,cytosolic C-terminal tail,model pKa,5.65,0.0969
+SYNGR4,cytosolic C-terminal tail,model pKa,5.7,0.0867
+SYNGR4,cytosolic C-terminal tail,model pKa,5.75,0.0775
+SYNGR4,cytosolic C-terminal tail,model pKa,5.8,0.0692
+SYNGR4,cytosolic C-terminal tail,model pKa,5.85,0.0618
+SYNGR4,cytosolic C-terminal tail,model pKa,5.9,0.055
+SYNGR4,cytosolic C-terminal tail,model pKa,5.95,0.049
+SYNGR4,cytosolic C-terminal tail,model pKa,6.0,0.0435
+SYNGR4,cytosolic C-terminal tail,model pKa,6.05,0.0386
+SYNGR4,cytosolic C-terminal tail,model pKa,6.1,0.0341
+SYNGR4,cytosolic C-terminal tail,model pKa,6.15,0.0301
+SYNGR4,cytosolic C-terminal tail,model pKa,6.2,0.0265
+SYNGR4,cytosolic C-terminal tail,model pKa,6.25,0.0232
+SYNGR4,cytosolic C-terminal tail,model pKa,6.3,0.0202
+SYNGR4,cytosolic C-terminal tail,model pKa,6.35,0.0174
+SYNGR4,cytosolic C-terminal tail,model pKa,6.4,0.0149
+SYNGR4,cytosolic C-terminal tail,model pKa,6.45,0.0126
+SYNGR4,cytosolic C-terminal tail,model pKa,6.5,0.0104
+SYNGR4,cytosolic C-terminal tail,model pKa,6.55,0.0084
+SYNGR4,cytosolic C-terminal tail,model pKa,6.6,0.0064
+SYNGR4,cytosolic C-terminal tail,model pKa,6.65,0.0046
+SYNGR4,cytosolic C-terminal tail,model pKa,6.7,0.0028
+SYNGR4,cytosolic C-terminal tail,model pKa,6.75,0.001
+SYNGR4,cytosolic C-terminal tail,model pKa,6.8,-0.0007
+SYNGR4,cytosolic C-terminal tail,model pKa,6.85,-0.0024
+SYNGR4,cytosolic C-terminal tail,model pKa,6.9,-0.0042
+SYNGR4,cytosolic C-terminal tail,model pKa,6.95,-0.0061
+SYNGR4,cytosolic C-terminal tail,model pKa,7.0,-0.008
+SYNGR4,cytosolic C-terminal tail,model pKa,7.05,-0.01
+SYNGR4,cytosolic C-terminal tail,model pKa,7.1,-0.0121
+SYNGR4,cytosolic C-terminal tail,model pKa,7.15,-0.0144
+SYNGR4,cytosolic C-terminal tail,model pKa,7.2,-0.0169
+SYNGR4,cytosolic C-terminal tail,model pKa,7.25,-0.0196
+SYNGR4,cytosolic C-terminal tail,model pKa,7.3,-0.0225
+SYNGR4,cytosolic C-terminal tail,model pKa,7.35,-0.0257
+SYNGR4,cytosolic C-terminal tail,model pKa,7.4,-0.0293
+SYNGR4,cytosolic C-terminal tail,model pKa,7.45,-0.0332
+SYNGR4,cytosolic C-terminal tail,model pKa,7.5,-0.0375
+SYNGR4,cytosolic C-terminal tail,model pKa,7.55,-0.0423
+SYNGR4,cytosolic C-terminal tail,model pKa,7.6,-0.0476
+SYNGR4,cytosolic C-terminal tail,model pKa,7.65,-0.0535
+SYNGR4,cytosolic C-terminal tail,model pKa,7.7,-0.06
+SYNGR4,cytosolic C-terminal tail,model pKa,7.75,-0.0672
+SYNGR4,cytosolic C-terminal tail,model pKa,7.8,-0.0752
+SYNGR4,cytosolic C-terminal tail,model pKa,7.85,-0.084
+SYNGR4,cytosolic C-terminal tail,model pKa,7.9,-0.0938
+SYNGR4,cytosolic C-terminal tail,model pKa,7.95,-0.1047
+SYNGR4,cytosolic C-terminal tail,model pKa,8.0,-0.1166
+SYNGR4,whole protein,PROPKA,4.0,12.5923
+SYNGR4,whole protein,PROPKA,4.05,12.342
+SYNGR4,whole protein,PROPKA,4.1,12.0889
+SYNGR4,whole protein,PROPKA,4.15,11.8335
+SYNGR4,whole protein,PROPKA,4.2,11.5763
+SYNGR4,whole protein,PROPKA,4.25,11.3177
+SYNGR4,whole protein,PROPKA,4.3,11.0584
+SYNGR4,whole protein,PROPKA,4.35,10.7988
+SYNGR4,whole protein,PROPKA,4.4,10.5396
+SYNGR4,whole protein,PROPKA,4.45,10.2813
+SYNGR4,whole protein,PROPKA,4.5,10.0246
+SYNGR4,whole protein,PROPKA,4.55,9.7702
+SYNGR4,whole protein,PROPKA,4.6,9.5186
+SYNGR4,whole protein,PROPKA,4.65,9.2705
+SYNGR4,whole protein,PROPKA,4.7,9.0266
+SYNGR4,whole protein,PROPKA,4.75,8.7874
+SYNGR4,whole protein,PROPKA,4.8,8.5535
+SYNGR4,whole protein,PROPKA,4.85,8.3255
+SYNGR4,whole protein,PROPKA,4.9,8.1036
+SYNGR4,whole protein,PROPKA,4.95,7.8884
+SYNGR4,whole protein,PROPKA,5.0,7.6802
+SYNGR4,whole protein,PROPKA,5.05,7.4792
+SYNGR4,whole protein,PROPKA,5.1,7.2855
+SYNGR4,whole protein,PROPKA,5.15,7.0993
+SYNGR4,whole protein,PROPKA,5.2,6.9206
+SYNGR4,whole protein,PROPKA,5.25,6.7494
+SYNGR4,whole protein,PROPKA,5.3,6.5854
+SYNGR4,whole protein,PROPKA,5.35,6.4286
+SYNGR4,whole protein,PROPKA,5.4,6.2786
+SYNGR4,whole protein,PROPKA,5.45,6.1352
+SYNGR4,whole protein,PROPKA,5.5,5.998
+SYNGR4,whole protein,PROPKA,5.55,5.8667
+SYNGR4,whole protein,PROPKA,5.6,5.7407
+SYNGR4,whole protein,PROPKA,5.65,5.6195
+SYNGR4,whole protein,PROPKA,5.7,5.5029
+SYNGR4,whole protein,PROPKA,5.75,5.3901
+SYNGR4,whole protein,PROPKA,5.8,5.2807
+SYNGR4,whole protein,PROPKA,5.85,5.1743
+SYNGR4,whole protein,PROPKA,5.9,5.0703
+SYNGR4,whole protein,PROPKA,5.95,4.9683
+SYNGR4,whole protein,PROPKA,6.0,4.8679
+SYNGR4,whole protein,PROPKA,6.05,4.7686
+SYNGR4,whole protein,PROPKA,6.1,4.6701
+SYNGR4,whole protein,PROPKA,6.15,4.5723
+SYNGR4,whole protein,PROPKA,6.2,4.4747
+SYNGR4,whole protein,PROPKA,6.25,4.3772
+SYNGR4,whole protein,PROPKA,6.3,4.2798
+SYNGR4,whole protein,PROPKA,6.35,4.1823
+SYNGR4,whole protein,PROPKA,6.4,4.0847
+SYNGR4,whole protein,PROPKA,6.45,3.987
+SYNGR4,whole protein,PROPKA,6.5,3.8893
+SYNGR4,whole protein,PROPKA,6.55,3.7917
+SYNGR4,whole protein,PROPKA,6.6,3.6943
+SYNGR4,whole protein,PROPKA,6.65,3.5973
+SYNGR4,whole protein,PROPKA,6.7,3.5007
+SYNGR4,whole protein,PROPKA,6.75,3.4047
+SYNGR4,whole protein,PROPKA,6.8,3.3095
+SYNGR4,whole protein,PROPKA,6.85,3.2151
+SYNGR4,whole protein,PROPKA,6.9,3.1217
+SYNGR4,whole protein,PROPKA,6.95,3.0294
+SYNGR4,whole protein,PROPKA,7.0,2.9382
+SYNGR4,whole protein,PROPKA,7.05,2.8483
+SYNGR4,whole protein,PROPKA,7.1,2.7596
+SYNGR4,whole protein,PROPKA,7.15,2.6721
+SYNGR4,whole protein,PROPKA,7.2,2.586
+SYNGR4,whole protein,PROPKA,7.25,2.501
+SYNGR4,whole protein,PROPKA,7.3,2.4172
+SYNGR4,whole protein,PROPKA,7.35,2.3345
+SYNGR4,whole protein,PROPKA,7.4,2.2528
+SYNGR4,whole protein,PROPKA,7.45,2.1721
+SYNGR4,whole protein,PROPKA,7.5,2.0921
+SYNGR4,whole protein,PROPKA,7.55,2.0128
+SYNGR4,whole protein,PROPKA,7.6,1.934
+SYNGR4,whole protein,PROPKA,7.65,1.8556
+SYNGR4,whole protein,PROPKA,7.7,1.7775
+SYNGR4,whole protein,PROPKA,7.75,1.6995
+SYNGR4,whole protein,PROPKA,7.8,1.6214
+SYNGR4,whole protein,PROPKA,7.85,1.5431
+SYNGR4,whole protein,PROPKA,7.9,1.4645
+SYNGR4,whole protein,PROPKA,7.95,1.3853
+SYNGR4,whole protein,PROPKA,8.0,1.3054
+SYNGR4,whole protein,model pKa,4.0,12.1535
+SYNGR4,whole protein,model pKa,4.05,11.7993
+SYNGR4,whole protein,model pKa,4.1,11.4435
+SYNGR4,whole protein,model pKa,4.15,11.0873
+SYNGR4,whole protein,model pKa,4.2,10.7319
+SYNGR4,whole protein,model pKa,4.25,10.3785
+SYNGR4,whole protein,model pKa,4.3,10.0282
+SYNGR4,whole protein,model pKa,4.35,9.6823
+SYNGR4,whole protein,model pKa,4.4,9.3419
+SYNGR4,whole protein,model pKa,4.45,9.0081
+SYNGR4,whole protein,model pKa,4.5,8.682
+SYNGR4,whole protein,model pKa,4.55,8.3646
+SYNGR4,whole protein,model pKa,4.6,8.0569
+SYNGR4,whole protein,model pKa,4.65,7.7598
+SYNGR4,whole protein,model pKa,4.7,7.4739
+SYNGR4,whole protein,model pKa,4.75,7.2
+SYNGR4,whole protein,model pKa,4.8,6.9383
+SYNGR4,whole protein,model pKa,4.85,6.6894
+SYNGR4,whole protein,model pKa,4.9,6.4533
+SYNGR4,whole protein,model pKa,4.95,6.2301
+SYNGR4,whole protein,model pKa,5.0,6.0195
+SYNGR4,whole protein,model pKa,5.05,5.8214
+SYNGR4,whole protein,model pKa,5.1,5.6353
+SYNGR4,whole protein,model pKa,5.15,5.4607
+SYNGR4,whole protein,model pKa,5.2,5.2969
+SYNGR4,whole protein,model pKa,5.25,5.1434
+SYNGR4,whole protein,model pKa,5.3,4.9993
+SYNGR4,whole protein,model pKa,5.35,4.8639
+SYNGR4,whole protein,model pKa,5.4,4.7363
+SYNGR4,whole protein,model pKa,5.45,4.6157
+SYNGR4,whole protein,model pKa,5.5,4.5013
+SYNGR4,whole protein,model pKa,5.55,4.3921
+SYNGR4,whole protein,model pKa,5.6,4.2874
+SYNGR4,whole protein,model pKa,5.65,4.1865
+SYNGR4,whole protein,model pKa,5.7,4.0884
+SYNGR4,whole protein,model pKa,5.75,3.9926
+SYNGR4,whole protein,model pKa,5.8,3.8983
+SYNGR4,whole protein,model pKa,5.85,3.805
+SYNGR4,whole protein,model pKa,5.9,3.7121
+SYNGR4,whole protein,model pKa,5.95,3.6192
+SYNGR4,whole protein,model pKa,6.0,3.5258
+SYNGR4,whole protein,model pKa,6.05,3.4316
+SYNGR4,whole protein,model pKa,6.1,3.3365
+SYNGR4,whole protein,model pKa,6.15,3.2402
+SYNGR4,whole protein,model pKa,6.2,3.1428
+SYNGR4,whole protein,model pKa,6.25,3.0442
+SYNGR4,whole protein,model pKa,6.3,2.9447
+SYNGR4,whole protein,model pKa,6.35,2.8444
+SYNGR4,whole protein,model pKa,6.4,2.7435
+SYNGR4,whole protein,model pKa,6.45,2.6425
+SYNGR4,whole protein,model pKa,6.5,2.5417
+SYNGR4,whole protein,model pKa,6.55,2.4414
+SYNGR4,whole protein,model pKa,6.6,2.342
+SYNGR4,whole protein,model pKa,6.65,2.2441
+SYNGR4,whole protein,model pKa,6.7,2.1478
+SYNGR4,whole protein,model pKa,6.75,2.0536
+SYNGR4,whole protein,model pKa,6.8,1.9616
+SYNGR4,whole protein,model pKa,6.85,1.8723
+SYNGR4,whole protein,model pKa,6.9,1.7856
+SYNGR4,whole protein,model pKa,6.95,1.7017
+SYNGR4,whole protein,model pKa,7.0,1.6206
+SYNGR4,whole protein,model pKa,7.05,1.5422
+SYNGR4,whole protein,model pKa,7.1,1.4665
+SYNGR4,whole protein,model pKa,7.15,1.3933
+SYNGR4,whole protein,model pKa,7.2,1.3223
+SYNGR4,whole protein,model pKa,7.25,1.2535
+SYNGR4,whole protein,model pKa,7.3,1.1863
+SYNGR4,whole protein,model pKa,7.35,1.1207
+SYNGR4,whole protein,model pKa,7.4,1.0562
+SYNGR4,whole protein,model pKa,7.45,0.9925
+SYNGR4,whole protein,model pKa,7.5,0.9293
+SYNGR4,whole protein,model pKa,7.55,0.8663
+SYNGR4,whole protein,model pKa,7.6,0.8031
+SYNGR4,whole protein,model pKa,7.65,0.7395
+SYNGR4,whole protein,model pKa,7.7,0.6752
+SYNGR4,whole protein,model pKa,7.75,0.6099
+SYNGR4,whole protein,model pKa,7.8,0.5433
+SYNGR4,whole protein,model pKa,7.85,0.4753
+SYNGR4,whole protein,model pKa,7.9,0.4055
+SYNGR4,whole protein,model pKa,7.95,0.3338
+SYNGR4,whole protein,model pKa,8.0,0.26

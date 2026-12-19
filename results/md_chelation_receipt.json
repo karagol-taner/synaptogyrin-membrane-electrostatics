@@ -1,0 +1,592 @@
+{
+  "per_build_moieties": [
+    {
+      "run": "SYNGR1-A",
+      "iso": "SYNGR1",
+      "build": "A",
+      "frames_post_burn": 808,
+      "cyto_sops_hbonds_per_frame": 3.128713,
+      "chem_Arg_sidechain_per_frame": 0.0,
+      "chem_Lys_sidechain_per_frame": 0.938119,
+      "chem_AspGlu_sidechain_per_frame": 0.216584,
+      "chem_polar_sidechain_per_frame": 1.736386,
+      "chem_backbone_per_frame": 0.237624,
+      "moiety_serine_carboxylate_per_frame": 0.360149,
+      "moiety_phosphate_per_frame": 1.846535,
+      "moiety_serine_ammonium_per_frame": 0.258663,
+      "moiety_glycerol_ester_per_frame": 0.663366,
+      "moiety_other_per_frame": 0.0,
+      "hbonded_sops_mol_frames": 1509,
+      "multidentate_ge2_frac": 0.56395,
+      "tridentate_ge3_frac": 0.096753,
+      "same_res_bidentate_frac": 0.101392,
+      "multi_res_bridge_frac": 0.534129
+    },
+    {
+      "run": "SYNGR1-B",
+      "iso": "SYNGR1",
+      "build": "B",
+      "frames_post_burn": 808,
+      "cyto_sops_hbonds_per_frame": 1.813119,
+      "chem_Arg_sidechain_per_frame": 0.269802,
+      "chem_Lys_sidechain_per_frame": 1.315594,
+      "chem_AspGlu_sidechain_per_frame": 0.106436,
+      "chem_polar_sidechain_per_frame": 0.12005,
+      "chem_backbone_per_frame": 0.001238,
+      "moiety_serine_carboxylate_per_frame": 1.32302,
+      "moiety_phosphate_per_frame": 0.257426,
+      "moiety_serine_ammonium_per_frame": 0.106436,
+      "moiety_glycerol_ester_per_frame": 0.126238,
+      "moiety_other_per_frame": 0.0,
+      "hbonded_sops_mol_frames": 874,
+      "multidentate_ge2_frac": 0.51373,
+      "tridentate_ge3_frac": 0.146453,
+      "same_res_bidentate_frac": 0.254005,
+      "multi_res_bridge_frac": 0.39016
+    },
+    {
+      "run": "SYNGR1-C",
+      "iso": "SYNGR1",
+      "build": "C",
+      "frames_post_burn": 808,
+      "cyto_sops_hbonds_per_frame": 0.0,
+      "chem_Arg_sidechain_per_frame": 0.0,
+      "chem_Lys_sidechain_per_frame": 0.0,
+      "chem_AspGlu_sidechain_per_frame": 0.0,
+      "chem_polar_sidechain_per_frame": 0.0,
+      "chem_backbone_per_frame": 0.0,
+      "moiety_serine_carboxylate_per_frame": 0.0,
+      "moiety_phosphate_per_frame": 0.0,
+      "moiety_serine_ammonium_per_frame": 0.0,
+      "moiety_glycerol_ester_per_frame": 0.0,
+      "moiety_other_per_frame": 0.0,
+      "hbonded_sops_mol_frames": 0,
+      "multidentate_ge2_frac": 0.0,
+      "tridentate_ge3_frac": 0.0,
+      "same_res_bidentate_frac": 0.0,
+      "multi_res_bridge_frac": 0.0
+    },
+    {
+      "run": "SYNGR3-A",
+      "iso": "SYNGR3",
+      "build": "A",
+      "frames_post_burn": 808,
+      "cyto_sops_hbonds_per_frame": 4.282178,
+      "chem_Arg_sidechain_per_frame": 3.596535,
+      "chem_Lys_sidechain_per_frame": 0.0,
+      "chem_AspGlu_sidechain_per_frame": 0.003713,
+      "chem_polar_sidechain_per_frame": 0.662129,
+      "chem_backbone_per_frame": 0.019802,
+      "moiety_serine_carboxylate_per_frame": 0.806931,
+      "moiety_phosphate_per_frame": 2.758663,
+      "moiety_serine_ammonium_per_frame": 0.030941,
+      "moiety_glycerol_ester_per_frame": 0.685644,
+      "moiety_other_per_frame": 0.0,
+      "hbonded_sops_mol_frames": 1903,
+      "multidentate_ge2_frac": 0.600105,
+      "tridentate_ge3_frac": 0.20021,
+      "same_res_bidentate_frac": 0.533368,
+      "multi_res_bridge_frac": 0.215975
+    },
+    {
+      "run": "SYNGR3-B",
+      "iso": "SYNGR3",
+      "build": "B",
+      "frames_post_burn": 808,
+      "cyto_sops_hbonds_per_frame": 3.409653,
+      "chem_Arg_sidechain_per_frame": 3.409653,
+      "chem_Lys_sidechain_per_frame": 0.0,
+      "chem_AspGlu_sidechain_per_frame": 0.0,
+      "chem_polar_sidechain_per_frame": 0.0,
+      "chem_backbone_per_frame": 0.0,
+      "moiety_serine_carboxylate_per_frame": 1.324257,
+      "moiety_phosphate_per_frame": 1.956683,
+      "moiety_serine_ammonium_per_frame": 0.001238,
+      "moiety_glycerol_ester_per_frame": 0.127475,
+      "moiety_other_per_frame": 0.0,
+      "hbonded_sops_mol_frames": 1079,
+      "multidentate_ge2_frac": 0.848934,
+      "tridentate_ge3_frac": 0.468953,
+      "same_res_bidentate_frac": 0.757183,
+      "multi_res_bridge_frac": 0.46988
+    },
+    {
+      "run": "SYNGR3-C",
+      "iso": "SYNGR3",
+      "build": "C",
+      "frames_post_burn": 808,
+      "cyto_sops_hbonds_per_frame": 3.850248,
+      "chem_Arg_sidechain_per_frame": 2.736386,
+      "chem_Lys_sidechain_per_frame": 0.0,
+      "chem_AspGlu_sidechain_per_frame": 0.905941,
+      "chem_polar_sidechain_per_frame": 0.207921,
+      "chem_backbone_per_frame": 0.0,
+      "moiety_serine_carboxylate_per_frame": 2.537129,
+      "moiety_phosphate_per_frame": 0.076733,
+      "moiety_serine_ammonium_per_frame": 0.908416,
+      "moiety_glycerol_ester_per_frame": 0.32797,
+      "moiety_other_per_frame": 0.0,
+      "hbonded_sops_mol_frames": 1746,
+      "multidentate_ge2_frac": 0.58992,
+      "tridentate_ge3_frac": 0.180412,
+      "same_res_bidentate_frac": 0.447308,
+      "multi_res_bridge_frac": 0.17583
+    }
+  ],
+  "isoform_summaries": {
+    "SYNGR1": {
+      "total_cyto_sops_hbonds_mean": 1.6473,
+      "basic_RK_cyto_sops_hbonds_mean": 0.8412,
+      "basic_RK_cyto_sops_hbonds_pct": 51.06,
+      "acquired_RK_cyto_sops_hbonds_mean": 0.0,
+      "acquired_RK_cyto_sops_hbonds_pct": 0.0,
+      "conserved_RK_cyto_sops_hbonds_mean": 0.8412,
+      "conserved_RK_cyto_sops_hbonds_pct": 51.06,
+      "cyto_basic_RK_residue_count": 8,
+      "cyto_acquired_basic_RK_residue_count": 0,
+      "chem_breakdown": {
+        "Arg_sidechain": {
+          "per_frame_mean": 0.0899,
+          "per_frame_sd": 0.1558,
+          "share_pct": 5.46
+        },
+        "Lys_sidechain": {
+          "per_frame_mean": 0.7512,
+          "per_frame_sd": 0.6774,
+          "share_pct": 45.6
+        },
+        "AspGlu_sidechain": {
+          "per_frame_mean": 0.1077,
+          "per_frame_sd": 0.1083,
+          "share_pct": 6.54
+        },
+        "polar_sidechain": {
+          "per_frame_mean": 0.6188,
+          "per_frame_sd": 0.9697,
+          "share_pct": 37.57
+        },
+        "backbone": {
+          "per_frame_mean": 0.0796,
+          "per_frame_sd": 0.1368,
+          "share_pct": 4.83
+        }
+      },
+      "moiety_breakdown": {
+        "serine_carboxylate": {
+          "per_frame_mean": 0.5611,
+          "per_frame_sd": 0.684,
+          "share_pct": 34.06
+        },
+        "phosphate": {
+          "per_frame_mean": 0.7013,
+          "per_frame_sd": 1.0001,
+          "share_pct": 42.57
+        },
+        "serine_ammonium": {
+          "per_frame_mean": 0.1217,
+          "per_frame_sd": 0.13,
+          "share_pct": 7.39
+        },
+        "glycerol_ester": {
+          "per_frame_mean": 0.2632,
+          "per_frame_sd": 0.3523,
+          "share_pct": 15.98
+        }
+      },
+      "multidentate_ge2_pct_mean_active_builds": 53.88,
+      "multidentate_ge2_pct_min_active": 51.37,
+      "multidentate_ge2_pct_max_active": 56.39,
+      "tridentate_ge3_pct_mean_active_builds": 12.16,
+      "same_res_bidentate_pct_mean_active_builds": 17.77,
+      "multi_res_bridge_pct_mean_active_builds": 46.21,
+      "segment_ca_rmsf_A": {
+        "TM_core": {
+          "n_residues": 89,
+          "mean_A": 0.3765,
+          "sd_A": 0.0061
+        },
+        "EL1_disulfide_loop": {
+          "n_residues": 27,
+          "mean_A": 1.1498,
+          "sd_A": 0.1279
+        },
+        "EL2_loop": {
+          "n_residues": 21,
+          "mean_A": 1.1917,
+          "sd_A": 0.3347
+        },
+        "IL1_loop": {
+          "n_residues": 12,
+          "mean_A": 0.6606,
+          "sd_A": 0.0251
+        },
+        "NT_segment": {
+          "n_residues": 20,
+          "mean_A": 1.6874,
+          "sd_A": 0.3444
+        },
+        "CT_core_segment": {
+          "n_residues": 8,
+          "mean_A": 1.0874,
+          "sd_A": 0.3234
+        },
+        "extramembranous_all": {
+          "n_residues": 88,
+          "mean_A": 1.2096,
+          "sd_A": 0.2087
+        }
+      },
+      "top_cytosolic_sops_residues": [
+        {
+          "label": "K102",
+          "resnr": 102,
+          "segment": "IL1",
+          "msa_col": 102,
+          "homolog_in_pair": "R102",
+          "is_pair_acquired_basic": false,
+          "sops_hbonds_mean": 0.592,
+          "sops_hbonds_sd": 0.5127,
+          "sops_occupancy_mean": 0.5813,
+          "anionic_hbonds_mean": 0.592
+        },
+        {
+          "label": "Y172",
+          "resnr": 172,
+          "segment": "CT_core",
+          "msa_col": 172,
+          "homolog_in_pair": "F171",
+          "is_pair_acquired_basic": false,
+          "sops_hbonds_mean": 0.3016,
+          "sops_hbonds_sd": 0.5223,
+          "sops_occupancy_mean": 0.3313,
+          "anionic_hbonds_mean": 0.3016
+        },
+        {
+          "label": "Q170",
+          "resnr": 170,
+          "segment": "CT_core",
+          "msa_col": 170,
+          "homolog_in_pair": "Q169",
+          "is_pair_acquired_basic": false,
+          "sops_hbonds_mean": 0.2768,
+          "sops_hbonds_sd": 0.3803,
+          "sops_occupancy_mean": 0.5784,
+          "anionic_hbonds_mean": 0.2768
+        },
+        {
+          "label": "K99",
+          "resnr": 99,
+          "segment": "IL1",
+          "msa_col": 99,
+          "homolog_in_pair": "R99",
+          "is_pair_acquired_basic": false,
+          "sops_hbonds_mean": 0.158,
+          "sops_hbonds_sd": 0.2341,
+          "sops_occupancy_mean": 0.1683,
+          "anionic_hbonds_mean": 0.1778
+        },
+        {
+          "label": "R22",
+          "resnr": 22,
+          "segment": "TM1",
+          "msa_col": 22,
+          "homolog_in_pair": "R22",
+          "is_pair_acquired_basic": false,
+          "sops_hbonds_mean": 0.0899,
+          "sops_hbonds_sd": 0.1558,
+          "sops_occupancy_mean": 0.0718,
+          "anionic_hbonds_mean": 0.0899
+        },
+        {
+          "label": "E2",
+          "resnr": 2,
+          "segment": "NT",
+          "msa_col": 2,
+          "homolog_in_pair": "E2",
+          "is_pair_acquired_basic": false,
+          "sops_hbonds_mean": 0.0854,
+          "sops_hbonds_sd": 0.0968,
+          "sops_occupancy_mean": 0.1143,
+          "anionic_hbonds_mean": 0.0854
+        },
+        {
+          "label": "G13",
+          "resnr": 13,
+          "segment": "NT",
+          "msa_col": 13,
+          "homolog_in_pair": "A13",
+          "is_pair_acquired_basic": false,
+          "sops_hbonds_mean": 0.0322,
+          "sops_hbonds_sd": 0.0557,
+          "sops_occupancy_mean": 0.0891,
+          "anionic_hbonds_mean": 0.0421
+        },
+        {
+          "label": "F15",
+          "resnr": 15,
+          "segment": "NT",
+          "msa_col": 15,
+          "homolog_in_pair": "L15",
+          "is_pair_acquired_basic": false,
+          "sops_hbonds_mean": 0.0248,
+          "sops_hbonds_sd": 0.0429,
+          "sops_occupancy_mean": 0.1246,
+          "anionic_hbonds_mean": 0.0961
+        },
+        {
+          "label": "Q173",
+          "resnr": 173,
+          "segment": "CT_core",
+          "msa_col": 173,
+          "homolog_in_pair": "R172",
+          "is_pair_acquired_basic": false,
+          "sops_hbonds_mean": 0.0227,
+          "sops_hbonds_sd": 0.0393,
+          "sops_occupancy_mean": 0.1101,
+          "anionic_hbonds_mean": 0.0598
+        },
+        {
+          "label": "D177",
+          "resnr": 177,
+          "segment": "CT_core",
+          "msa_col": 177,
+          "homolog_in_pair": "D176",
+          "is_pair_acquired_basic": false,
+          "sops_hbonds_mean": 0.0223,
+          "sops_hbonds_sd": 0.0207,
+          "sops_occupancy_mean": 0.0623,
+          "anionic_hbonds_mean": 0.0223
+        }
+      ]
+    },
+    "SYNGR3": {
+      "total_cyto_sops_hbonds_mean": 3.8474,
+      "basic_RK_cyto_sops_hbonds_mean": 3.2492,
+      "basic_RK_cyto_sops_hbonds_pct": 84.45,
+      "acquired_RK_cyto_sops_hbonds_mean": 0.8432,
+      "acquired_RK_cyto_sops_hbonds_pct": 21.92,
+      "conserved_RK_cyto_sops_hbonds_mean": 2.4059,
+      "conserved_RK_cyto_sops_hbonds_pct": 62.53,
+      "cyto_basic_RK_residue_count": 12,
+      "cyto_acquired_basic_RK_residue_count": 4,
+      "chem_breakdown": {
+        "Arg_sidechain": {
+          "per_frame_mean": 3.2475,
+          "per_frame_sd": 0.4524,
+          "share_pct": 84.41
+        },
+        "Lys_sidechain": {
+          "per_frame_mean": 0.0,
+          "per_frame_sd": 0.0,
+          "share_pct": 0.0
+        },
+        "AspGlu_sidechain": {
+          "per_frame_mean": 0.3032,
+          "per_frame_sd": 0.522,
+          "share_pct": 7.88
+        },
+        "polar_sidechain": {
+          "per_frame_mean": 0.29,
+          "per_frame_sd": 0.3386,
+          "share_pct": 7.54
+        },
+        "backbone": {
+          "per_frame_mean": 0.0066,
+          "per_frame_sd": 0.0114,
+          "share_pct": 0.17
+        }
+      },
+      "moiety_breakdown": {
+        "serine_carboxylate": {
+          "per_frame_mean": 1.5561,
+          "per_frame_sd": 0.8881,
+          "share_pct": 40.45
+        },
+        "phosphate": {
+          "per_frame_mean": 1.5974,
+          "per_frame_sd": 1.3766,
+          "share_pct": 41.52
+        },
+        "serine_ammonium": {
+          "per_frame_mean": 0.3135,
+          "per_frame_sd": 0.5154,
+          "share_pct": 8.15
+        },
+        "glycerol_ester": {
+          "per_frame_mean": 0.3804,
+          "per_frame_sd": 0.2827,
+          "share_pct": 9.89
+        }
+      },
+      "multidentate_ge2_pct_mean_active_builds": 67.97,
+      "multidentate_ge2_pct_min_active": 58.99,
+      "multidentate_ge2_pct_max_active": 84.89,
+      "tridentate_ge3_pct_mean_active_builds": 28.32,
+      "same_res_bidentate_pct_mean_active_builds": 57.93,
+      "multi_res_bridge_pct_mean_active_builds": 28.72,
+      "segment_ca_rmsf_A": {
+        "TM_core": {
+          "n_residues": 86,
+          "mean_A": 0.4146,
+          "sd_A": 0.0429
+        },
+        "EL1_disulfide_loop": {
+          "n_residues": 25,
+          "mean_A": 1.1948,
+          "sd_A": 0.0418
+        },
+        "EL2_loop": {
+          "n_residues": 20,
+          "mean_A": 0.8437,
+          "sd_A": 0.0933
+        },
+        "IL1_loop": {
+          "n_residues": 16,
+          "mean_A": 0.7032,
+          "sd_A": 0.0424
+        },
+        "NT_segment": {
+          "n_residues": 20,
+          "mean_A": 1.2978,
+          "sd_A": 0.1223
+        },
+        "CT_core_segment": {
+          "n_residues": 8,
+          "mean_A": 0.8186,
+          "sd_A": 0.0861
+        },
+        "extramembranous_all": {
+          "n_residues": 89,
+          "mean_A": 1.0168,
+          "sd_A": 0.0172
+        }
+      },
+      "top_cytosolic_sops_residues": [
+        {
+          "label": "R99",
+          "resnr": 99,
+          "segment": "IL1",
+          "msa_col": 99,
+          "homolog_in_pair": "K99",
+          "is_pair_acquired_basic": false,
+          "sops_hbonds_mean": 0.8127,
+          "sops_hbonds_sd": 0.9226,
+          "sops_occupancy_mean": 0.5639,
+          "anionic_hbonds_mean": 0.8271
+        },
+        {
+          "label": "R22",
+          "resnr": 22,
+          "segment": "TM1",
+          "msa_col": 22,
+          "homolog_in_pair": "R22",
+          "is_pair_acquired_basic": false,
+          "sops_hbonds_mean": 0.5899,
+          "sops_hbonds_sd": 0.544,
+          "sops_occupancy_mean": 0.4658,
+          "anionic_hbonds_mean": 0.6353
+        },
+        {
+          "label": "R102",
+          "resnr": 102,
+          "segment": "IL1",
+          "msa_col": 102,
+          "homolog_in_pair": "K102",
+          "is_pair_acquired_basic": false,
+          "sops_hbonds_mean": 0.5367,
+          "sops_hbonds_sd": 0.5861,
+          "sops_occupancy_mean": 0.4592,
+          "anionic_hbonds_mean": 0.7838
+        },
+        {
+          "label": "R103",
+          "resnr": 103,
+          "segment": "IL1",
+          "msa_col": 103,
+          "homolog_in_pair": "K103",
+          "is_pair_acquired_basic": false,
+          "sops_hbonds_mean": 0.4666,
+          "sops_hbonds_sd": 0.4635,
+          "sops_occupancy_mean": 0.446,
+          "anionic_hbonds_mean": 0.4666
+        },
+        {
+          "label": "R91",
+          "resnr": 91,
+          "segment": "IL1",
+          "msa_col": 91,
+          "homolog_in_pair": "Y91",
+          "is_pair_acquired_basic": true,
+          "sops_hbonds_mean": 0.4286,
+          "sops_hbonds_sd": 0.7424,
+          "sops_occupancy_mean": 0.2166,
+          "anionic_hbonds_mean": 0.4286
+        },
+        {
+          "label": "R172",
+          "resnr": 172,
+          "segment": "CT_core",
+          "msa_col": 173,
+          "homolog_in_pair": "Q173",
+          "is_pair_acquired_basic": true,
+          "sops_hbonds_mean": 0.4146,
+          "sops_hbonds_sd": 0.7181,
+          "sops_occupancy_mean": 0.3024,
+          "anionic_hbonds_mean": 0.5821
+        },
+        {
+          "label": "D100",
+          "resnr": 100,
+          "segment": "IL1",
+          "msa_col": 100,
+          "homolog_in_pair": "D100",
+          "is_pair_acquired_basic": false,
+          "sops_hbonds_mean": 0.302,
+          "sops_hbonds_sd": 0.523,
+          "sops_occupancy_mean": 0.2979,
+          "anionic_hbonds_mean": 0.328
+        },
+        {
+          "label": "Q169",
+          "resnr": 169,
+          "segment": "CT_core",
+          "msa_col": 170,
+          "homolog_in_pair": "Q170",
+          "is_pair_acquired_basic": false,
+          "sops_hbonds_mean": 0.1762,
+          "sops_hbonds_sd": 0.3051,
+          "sops_occupancy_mean": 0.2611,
+          "anionic_hbonds_mean": 0.1762
+        },
+        {
+          "label": "S97",
+          "resnr": 97,
+          "segment": "IL1",
+          "msa_col": 97,
+          "homolog_in_pair": "S97",
+          "is_pair_acquired_basic": false,
+          "sops_hbonds_mean": 0.0677,
+          "sops_hbonds_sd": 0.1172,
+          "sops_occupancy_mean": 0.1729,
+          "anionic_hbonds_mean": 0.0726
+        },
+        {
+          "label": "Q94",
+          "resnr": 94,
+          "segment": "IL1",
+          "msa_col": 94,
+          "homolog_in_pair": "Q94",
+          "is_pair_acquired_basic": false,
+          "sops_hbonds_mean": 0.0272,
+          "sops_hbonds_sd": 0.0472,
+          "sops_occupancy_mean": 0.1254,
+          "anionic_hbonds_mean": 0.0285
+        }
+      ]
+    }
+  },
+  "comparisons": {
+    "arg_hbonds_SYNGR3_vs_SYNGR1_welch_p": 0.0034,
+    "multidentate_ge2_SYNGR3_vs_SYNGR1_active_welch_p": 0.2343
+  }
+}

@@ -1,0 +1,5 @@
+exposure_class,n_human_residues,mean_rsasa,clinvar_missense_n,clinvar_am_mean,clinvar_am_median,clinvar_am_likely_pathogenic_n,clinvar_am_likely_pathogenic_pct,clinvar_phylop_mean,gnomad_missense_n,gnomad_missense_per_residue,gnomad_charge_changing_n,gnomad_charge_changing_pct,gnomad_ultra_rare_ac1_pct
+TM_buried,165,0.0691,19,0.5263,0.4481,9,47.37,0.44,221,1.3394,40,18.1,46.15
+TM_lipid_exposed,190,0.3701,20,0.2456,0.1356,2,10.53,-1.319,252,1.3263,30,11.9,48.81
+Extramembranous_core,344,0.3934,49,0.2851,0.1625,9,18.75,-0.108,551,1.6017,225,40.83,42.83
+CT_tail_disordered,221,,32,0.2572,0.1471,4,12.5,-0.205,306,1.3846,76,24.84,46.73

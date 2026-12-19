@@ -1,0 +1,55 @@
+{
+  "shared_tm_core_columns": 80,
+  "pairwise_tm_ca_rmsd_A": {
+    "SYNGR1_vs_SYNGR2": {
+      "rmsd_A": 0.478,
+      "n_ca": 89
+    },
+    "SYNGR1_vs_SYNGR3": {
+      "rmsd_A": 0.453,
+      "n_ca": 84
+    },
+    "SYNGR1_vs_SYNGR4": {
+      "rmsd_A": 0.512,
+      "n_ca": 85
+    },
+    "SYNGR2_vs_SYNGR3": {
+      "rmsd_A": 0.326,
+      "n_ca": 84
+    },
+    "SYNGR2_vs_SYNGR4": {
+      "rmsd_A": 0.442,
+      "n_ca": 87
+    },
+    "SYNGR3_vs_SYNGR4": {
+      "rmsd_A": 0.425,
+      "n_ca": 80
+    }
+  },
+  "whole_core_super_rmsd_A": {
+    "SYNGR1_vs_SYNGR2": {
+      "rmsd_A": 0.595,
+      "n_aligned": 152
+    },
+    "SYNGR1_vs_SYNGR3": {
+      "rmsd_A": 0.543,
+      "n_aligned": 156
+    },
+    "SYNGR1_vs_SYNGR4": {
+      "rmsd_A": 0.512,
+      "n_aligned": 111
+    },
+    "SYNGR2_vs_SYNGR3": {
+      "rmsd_A": 0.35,
+      "n_aligned": 142
+    },
+    "SYNGR2_vs_SYNGR4": {
+      "rmsd_A": 0.458,
+      "n_aligned": 135
+    },
+    "SYNGR3_vs_SYNGR4": {
+      "rmsd_A": 0.4,
+      "n_aligned": 137
+    }
+  }
+}

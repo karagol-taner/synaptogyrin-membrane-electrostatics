@@ -1,0 +1,105 @@
+{
+  "motifs": {
+    "SYNGR1": {
+      "compara_total": 244,
+      "one2one_raw": 135,
+      "one2one_qc": 128,
+      "disulfide_CC_frac": 0.9844,
+      "zero_luminal_his_frac": 0.8125,
+      "any_luminal_his_frac": 0.1875,
+      "zero_luminal_his_with_indels_frac": 0.7812,
+      "lum_q_pH5.5_median": -2.51,
+      "lum_q_pH7.25_median": -3.03,
+      "cyto_q_pH7.25_median": 2.13,
+      "cyto_q_pH7.25_iqr_low": 2.12,
+      "cyto_q_pH7.25_iqr_high": 3.13,
+      "tail_q_pH7.25_median": -8.0,
+      "focal_his_retention": {
+        "His25": 0.6562
+      }
+    },
+    "SYNGR2": {
+      "compara_total": 271,
+      "one2one_raw": 121,
+      "one2one_qc": 110,
+      "disulfide_CC_frac": 0.9909,
+      "zero_luminal_his_frac": 0.0636,
+      "any_luminal_his_frac": 0.9364,
+      "zero_luminal_his_with_indels_frac": 0.0455,
+      "lum_q_pH5.5_median": -0.73,
+      "lum_q_pH7.25_median": -1.89,
+      "cyto_q_pH7.25_median": 0.98,
+      "cyto_q_pH7.25_iqr_low": 0.13,
+      "cyto_q_pH7.25_iqr_high": 0.99,
+      "tail_q_pH7.25_median": -6.01,
+      "focal_his_retention": {
+        "His52": 0.7
+      }
+    },
+    "SYNGR3": {
+      "compara_total": 253,
+      "one2one_raw": 104,
+      "one2one_qc": 99,
+      "disulfide_CC_frac": 0.9798,
+      "zero_luminal_his_frac": 0.7071,
+      "any_luminal_his_frac": 0.2929,
+      "zero_luminal_his_with_indels_frac": 0.697,
+      "lum_q_pH5.5_median": 0.22,
+      "lum_q_pH7.25_median": -0.01,
+      "cyto_q_pH7.25_median": 6.97,
+      "cyto_q_pH7.25_iqr_low": 4.13,
+      "cyto_q_pH7.25_iqr_high": 6.99,
+      "tail_q_pH7.25_median": -6.0,
+      "focal_his_retention": {}
+    },
+    "SYNGR4": {
+      "compara_total": 115,
+      "one2one_raw": 105,
+      "one2one_qc": 95,
+      "disulfide_CC_frac": 1.0,
+      "zero_luminal_his_frac": 0.0316,
+      "any_luminal_his_frac": 0.9684,
+      "zero_luminal_his_with_indels_frac": 0.0316,
+      "lum_q_pH5.5_median": 3.0,
+      "lum_q_pH7.25_median": 1.28,
+      "cyto_q_pH7.25_median": 0.16,
+      "cyto_q_pH7.25_iqr_low": -0.79,
+      "cyto_q_pH7.25_iqr_high": 1.16,
+      "tail_q_pH7.25_median": -0.0,
+      "focal_his_retention": {
+        "His2": 0.7474,
+        "His56": 0.7789,
+        "His130": 0.6842
+      }
+    }
+  },
+  "msa_columns_total": 242,
+  "aligned_disulfide_columns": [
+    {
+      "msa_col": 59,
+      "residues": {
+        "SYNGR1": 59,
+        "SYNGR2": 59,
+        "SYNGR3": 59,
+        "SYNGR4": 57
+      }
+    },
+    {
+      "msa_col": 68,
+      "residues": {
+        "SYNGR1": 68,
+        "SYNGR2": 68,
+        "SYNGR3": 68,
+        "SYNGR4": 66
+      }
+    }
+  ],
+  "confound_checks_SYNGR1_vs_SYNGR3_20AA": {
+    "rho_vs_mean_abundance_spearman": 0.6752,
+    "rho_vs_mean_abundance_p": 0.0011,
+    "rho_vs_nonzero_columns_spearman": 0.2574,
+    "rho_vs_nonzero_columns_p": 0.2732,
+    "rho_vs_blosum62_diag_spearman": -0.3401,
+    "rho_vs_blosum62_diag_p": 0.1423
+  }
+}
